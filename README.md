@@ -1,8 +1,14 @@
 # CTMU Audit
 
-[Phase 11 report](CTMU-Telic.pdf) · [Phase 10 report](CTMU-Explanation.pdf) · [Original report](CTMU-Findings.pdf) · [Verification log](verification.txt) · [Licenses](LICENSE.md)
+[Phase 12 report](CTMU-Identification.pdf) · [Phase 11 report](CTMU-Telic.pdf) · [Phase 10 report](CTMU-Explanation.pdf) · [Original report](CTMU-Findings.pdf) · [Verification log](verification.txt) · [Licenses](LICENSE.md)
 
 This project examines arguments from Christopher Langan’s Cognitive-Theoretic Model of the Universe using Lean, Z3, cvc5 and SWI-Prolog. It draws on his publications and [Curt Jaimungal’s interview](https://www.youtube.com/watch?v=N-bRM1kYuNA). AI agents helped research, write and test the reconstructions.
+
+## What does self-identification determine?
+
+**Two systems can both recognize themselves and still disagree about the outcome of self-application.** Phase 12 starts with the 36 rules from phase 11. Sixteen pass one explicit test for distinguishing self from nonself. Five produce the winning state on self-application and eleven produce a different state. Two sets of stronger requirements force opposite answers. The cited passages leave the choice between them open.
+
+The [four-page report](CTMU-Identification.pdf) shows how a single extra observation can decide the question in the model. The [technical study](studies/IdentificationTests.md) distinguishes what an internal observer can learn from what the assumptions force. The [source analysis](studies/IdentificationSources.md) explains which identity Langan’s equations refer to.
 
 ## Can a system generate its own rules?
 
@@ -36,6 +42,7 @@ The numbers in the first column denote the research phases. C1 through C5 are th
 | 9 | [Cosmological scaling](studies/Scale.md) | One precise conditional prediction for finite increases. No numerical Λ inferred or observational data fitted. |
 | 10 | [Explanatory adequacy](studies/Explanation.md), [selection](studies/Adequacy.lean), [prerequisites](studies/Support.lean), [symmetry](studies/Symmetry.lean), [self-application](studies/Identification.lean) | The whole can be adequate, indispensable or selected by a specific rule. The three claims require different evidence. |
 | 11 | [Telic recursion](studies/Telic.md), [domain generation](studies/TelicGeneration.lean), [feedback](studies/TelicEquilibrium.lean), [utility](studies/TelicUtility.lean) | Unique selection can coexist with incompatible generating rules. Explicit order assumptions guarantee an equilibrium and allow a test for uniqueness. |
+| 12 | [Self-identification](studies/IdentificationTests.md), [observations](studies/IdentityObservation.lean), [alternative assumptions](studies/IdentificationFork.lean), [typed models](studies/TypedIdentification.lean) | A reciprocal test permits both outcomes. With a fixed pairing of laws and states, restricting admissible codes to the exact image can force recovery. |
 
 The [comparison with Scott](baseline/ScottA3.lean) is separate. With fixed domains, symmetric accessibility and A1, A2, A4 and A5 at every world, A3 and the necessary instantiation of Godlikeness are equivalent. The three-individual majority example shows the remaining four postulates allow the conclusion to fail. No premise migrates from Scott into the CTMU.
 
@@ -56,7 +63,9 @@ The complete run is in [verification.txt](verification.txt). The runner also acc
 
 **Reading the output.** In the challenge table, the three solver columns mean premises alone, premises plus the proposed conclusion, and premises plus its negation. A countermodel matters only if it satisfies the premises. UNSAT is restricted to the chosen encoding and bounds. Lean proves statements over the types specified in each file. The names in its axiom reports are logical dependencies. Philosophical premises are often ordinary theorem parameters and do not appear there.
 
-The independent review uses a distinct finite encoding. Its four questions, three internal grounds plus one excluded candidate, two sample times and all-pairs-between-distinct-terms test differ from the Lean examples. C3’s graph search counts support edges at a self-explaining node, whereas Lean stops reducing there. The arguments overlap without relying on identical witnesses. The nine Python programs, Prolog examples and Lean proofs require no source downloads after installing the listed tools and dependencies.
+The independent review uses a distinct finite encoding. Its four questions, three internal grounds plus one excluded candidate, two sample times and all-pairs-between-distinct-terms test differ from the Lean examples. C3’s graph search counts support edges at a self-explaining node, whereas Lean stops reducing there. The arguments overlap without relying on identical witnesses. The eleven Python programs, Prolog examples and Lean proofs require no source downloads after installing the listed tools and dependencies.
+
+Phase 12 adds 74 Lean theorem declarations. The [phase 12 commands](studies/IdentificationTests.md#reproduce) include [structural checks](studies/identification_search.py) and [observation tests](studies/identity_probes.py). The [phase 11 snapshot](https://github.com/talbert/ctmu-audit/tree/5a0f319dbdfa571a17ea5f76d7ca4fb79d10116a) preserves its log.
 
 Phase 11 adds 57 Lean theorem declarations across three files. The [phase 11 commands](studies/Telic.md#reproduce) also run three standard-library Python checks on [domains](studies/telic_domains.py), [feedback tables](studies/telic_search.py) and [alternative assumptions](studies/telic_review.py). The [phase 10 snapshot](https://github.com/talbert/ctmu-audit/tree/b17552c06226af3a10b85dd0f7c00439c54c5f4a) preserves its log.
 

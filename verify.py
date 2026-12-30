@@ -46,6 +46,7 @@ def main():
         "baseline/earlier/ctmu_premises.py", "studies/adequacy.py",
         "studies/review_adequacy.py", "studies/telic_domains.py",
         "studies/telic_search.py", "studies/telic_review.py",
+        "studies/identification_search.py", "studies/identity_probes.py",
     )
     for path in programs:
         run([sys.executable, path], path)

@@ -66,6 +66,51 @@ swi(9,2,9,[])
 'CTMU.Identification.restriction' does not depend on any axioms
 'CTMU.Identification.reads_rule' does not depend on any axioms
 
+== studies/IdentificationFork.lean ==
+'CTMU.IdentificationFork.specify' depends on axioms: [propext, Quot.sound]
+'CTMU.IdentificationFork.columns' depends on axioms: [propext, Quot.sound]
+'CTMU.IdentificationFork.ext' depends on axioms: [Quot.sound]
+'CTMU.IdentificationFork.classify_CD' depends on axioms: [propext, Quot.sound]
+'CTMU.IdentificationFork.classify_CE' depends on axioms: [propext, Quot.sound]
+'CTMU.IdentificationFork.with_N' depends on axioms: [propext, Quot.sound]
+'CTMU.IdentificationFork.with_E' depends on axioms: [propext, Quot.sound]
+'CTMU.IdentificationFork.opposite' depends on axioms: [propext]
+'CTMU.IdentificationFork.incompatible' depends on axioms: [propext, Quot.sound]
+'CTMU.IdentificationFork.domain' depends on axioms: [propext]
+'CTMU.IdentificationFork.full_CD' depends on axioms: [propext, Quot.sound]
+'CTMU.IdentificationFork.without_D' depends on axioms: [propext, Quot.sound]
+'CTMU.IdentificationFork.alternatives_CE' depends on axioms: [propext]
+'CTMU.IdentificationFork.without_C' depends on axioms: [propext]
+'CTMU.IdentificationFork.alternatives_CN' depends on axioms: [propext]
+
+== studies/IdentityObservation.lean ==
+'CTMU.IdentityObservation.singleton_lift' does not depend on any axioms
+'CTMU.IdentityObservation.system_lift_iff' does not depend on any axioms
+'CTMU.IdentityObservation.fixed_singleton' depends on axioms: [propext, Quot.sound]
+'CTMU.IdentityObservation.decoder_iff' does not depend on any axioms
+'CTMU.IdentityObservation.collision' does not depend on any axioms
+'CTMU.IdentityObservation.feature_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.IdentityObservation.rows_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.IdentityObservation.recover_operation' depends on axioms: [Quot.sound]
+'CTMU.IdentityObservation.two_bits' depends on axioms: [Quot.sound]
+'CTMU.IdentityObservation.second_iff' does not depend on any axioms
+'CTMU.IdentityObservation.matrix' depends on axioms: [propext]
+'CTMU.IdentityObservation.equal_F' depends on axioms: [propext]
+'CTMU.IdentityObservation.separates' depends on axioms: [propext]
+'CTMU.IdentityObservation.full_exact' depends on axioms: [propext]
+'CTMU.IdentityObservation.forces_full' depends on axioms: [propext]
+'CTMU.IdentityObservation.no_local_fixed' depends on axioms: [propext]
+'CTMU.IdentityObservation.no_raw_test' depends on axioms: [propext]
+'CTMU.IdentityObservation.reciprocal' depends on axioms: [propext]
+'CTMU.IdentityObservation.quotient_step' depends on axioms: [propext]
+'CTMU.IdentityObservation.same_experiment' depends on axioms: [propext]
+'CTMU.IdentityObservation.opposite' depends on axioms: [propext]
+'CTMU.IdentityObservation.probe' depends on axioms: [propext]
+'CTMU.IdentityObservation.no_isomorphism' depends on axioms: [propext]
+'CTMU.IdentityObservation.realizes_known' depends on axioms: [propext]
+'CTMU.IdentityObservation.known_separates' depends on axioms: [propext]
+'CTMU.IdentityObservation.target_iff' depends on axioms: [propext]
+
 == studies/Regress.lean ==
 'CTMU.C3.Scheme.progress_iff' does not depend on any axioms
 'CTMU.C3.Scheme.ends_are_self' does not depend on any axioms
@@ -216,6 +261,41 @@ swi(9,2,9,[])
 'CTMU.TelicUtility.common_scale' depends on axioms: [propext, Quot.sound]
 'CTMU.TelicUtility.robust_iff' depends on axioms: [propext, Quot.sound]
 'CTMU.TelicUtility.same_units_reversal' does not depend on any axioms
+
+== studies/TypedIdentification.lean ==
+'CTMU.TypedIdentification.pair_iff' does not depend on any axioms
+'CTMU.TypedIdentification.unique_iff_one_fixed' does not depend on any axioms
+'CTMU.TypedIdentification.pair_after' does not depend on any axioms
+'CTMU.TypedIdentification.unique_iff_constant' depends on axioms: [propext]
+'CTMU.TypedIdentification.retract_iff_all_states' does not depend on any axioms
+'CTMU.TypedIdentification.retract_projects' does not depend on any axioms
+'CTMU.TypedIdentification.retract_unique_iff' does not depend on any axioms
+'CTMU.TypedIdentification.singleton_iff' does not depend on any axioms
+'CTMU.TypedIdentification.image_round_trip' does not depend on any axioms
+'CTMU.TypedIdentification.identity_on_domain' does not depend on any axioms
+'CTMU.TypedIdentification.both_on_domains' does not depend on any axioms
+'CTMU.TypedIdentification.exact_from_fixed' does not depend on any axioms
+'CTMU.TypedIdentification.exact_iff' depends on axioms: [propext, Quot.sound]
+'CTMU.TypedIdentification.unique_domains_iff' depends on axioms: [propext, Quot.sound]
+'CTMU.TypedIdentification.DomainExamples.swap' depends on axioms: [propext, Quot.sound]
+'CTMU.TypedIdentification.DomainExamples.asymmetric' does not depend on any axioms
+'CTMU.TypedIdentification.DomainExamples.projections' depends on axioms: [propext]
+'CTMU.TypedIdentification.DomainExamples.one_retraction' does not depend on any axioms
+'CTMU.TypedIdentification.DomainExamples.inverse_many' does not depend on any axioms
+'CTMU.TypedIdentification.possible_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.TypedIdentification.local_uniqueness_iff' does not depend on any axioms
+'CTMU.TypedIdentification.encoded_recovery' does not depend on any axioms
+'CTMU.TypedIdentification.inverse_recovery' does not depend on any axioms
+'CTMU.TypedIdentification.supported_recovery' does not depend on any axioms
+'CTMU.TypedIdentification.projection_model' does not depend on any axioms
+'CTMU.TypedIdentification.TokenExamples.two_sections' depends on axioms: [propext]
+'CTMU.TypedIdentification.TokenExamples.codes_outside' depends on axioms: [propext]
+'CTMU.TypedIdentification.TokenExamples.edited_row' depends on axioms: [propext]
+'CTMU.TypedIdentification.TokenExamples.edited_rivals' depends on axioms: [propext]
+'CTMU.TypedIdentification.TokenExamples.encoding_changes_result' depends on axioms: [propext]
+'CTMU.TypedIdentification.TokenExamples.without_idempotence' depends on axioms: [propext]
+'CTMU.TypedIdentification.TokenExamples.without_conservation' does not depend on any axioms
+'CTMU.TypedIdentification.TokenExamples.without_stationarity' does not depend on any axioms
 
 == studies/Ultimate.lean ==
 'CTMU.Ultimate.common_point' does not depend on any axioms
@@ -434,6 +514,64 @@ Each of 6 shared strict orders: 48 tables with one equilibrium, 16 with two.
 Comparing across equilibria gives one best history in every table.
 Rival generators: same unique equilibrium 0, held law at row 1 maps 2 to 0 vs 1.
 
+== studies/identification_search.py ==
+X = full set is the sole nonempty exact domain. F = preservation data. R = X and F.
+R1/R2 split R by 0*0. 120/201 restrict R by diagonal. A/B flags follow.
+C = injective columns, D = injective diagonal, N = no constant row.
+Test                     All     X    F    R   R1   R2  120  201   A B
+All                    19683  3888   64   36   14   22    8    8   1 1
+Distinct rows          17550  3550   64   36   14   22    8    8   1 1
+Distinct columns       17550  3550   56   32   14   18    8    6   1 1
+Active lines            8868  1922   44   28   14   14    8    4   1 1
+Injective rows           216    52    0    0    0    0    0    0   0 0
+Left identity           2107     0    0    0    0    0    0    0   0 0
+Right identity          2107     0    0    0    0    0    0    0   0 0
+Two-sided identity       243     0    0    0    0    0    0    0   0 0
+Fixed code d(0) = 0     6561     0    0    0    0    0    0    0   0 0
+Some d(x) = x          13851     0    0    0    0    0    0    0   0 0
+All d(x) = x             729     0    0    0    0    0    0    0   0 0
+Idempotent d            7290     0    0    0    0    0    0    0   0 0
+Some idempotent row    14770  1816   64   36   14   22    8    8   1 1
+One idempotent row      8670  1488   48   30   14   16    8    4   1 1
+Two idempotent rows     5100   312   16    6    0    6    0    4   0 0
+All rows idempotent     1000    16    0    0    0    0    0    0   0 0
+Row squares coded       2002    70    2    1    0    1    0    1   0 0
+Coded by d(a)            519     0    0    0    0    0    0    0   0 0
+All composites coded     796     2    0    0    0    0    0    0   0 0
+Coded by a*b             113     0    0    0    0    0    0    0   0 0
+Column squares coded    2002    70    1    1    0    1    0    0   0 0
+C                        216    52    8    6    2    4    1    1   0 0
+D                       4374  1458   16   16    8    8    8    8   1 0
+N                      13824  2896   48   30   14   16    8    4   1 1
+CD                        48    16    2    2    1    1    1    1   0 0
+CN                       156    38    6    5    2    3    1    0   0 0
+DN                      3072  1024   12   12    8    4    8    4   1 0
+CDN                       24     8    1    1    1    0    1    0   0 0
+Row squares select 212/000/121. Column squares select 212/020/101.
+C + D leaves 112/021/200 and 212/000/121. N keeps the first.
+Controls outside F: maximum, active retractions, two constant-row cycles.
+
+== studies/identity_probes.py ==
+Counts (target 1, target 2, diagonal 120, diagonal 201).
+Full family: 36 (14, 22, 8, 8)
+Own output: 0 (0, 0, 0, 0)
+Reverse output: 6 (2, 4, 1, 1)
+Two outputs with operator: 24 (12, 12, 6, 3)
+Two outputs alone: 18 (6, 12, 3, 3)
+Test equality of outputs: 16 (5, 11, 3, 3)
+Output and reply with operator: 36 (14, 22, 8, 8)
+Reciprocal preservation flag: 10 (10, 0, 4, 0)
+Any preserved input flag: 10 (0, 10, 0, 0)
+Direct preservation flag: 15 (7, 8, 4, 2)
+Distinct operators on every input + equality: 3 (0, 3, 0, 1)
+Each row of the square survivor satisfies f^3 = f.
+Allowing a separate action type gives 5-27 maps. Minimum for target 1 is 11.
+Depths 1-6 (vertex classes, table classes, mixed table classes): [(2, 1, 1), (5, 15, 7), (28, 33, 1), (61, 33, 1), (69, 33, 1), (69, 33, 1)]
+Final table classes: 31 singletons, one pair, one triple. Only triple mixed.
+Only reset 0: 24 classes, 10 mixed. Reciprocal subgroup: 15 classes, 1 mixed.
+Reusing output on original input distinguishes 36 of 36 tables.
+Four-code controls have the same two-bit data and distinct diagonals.
+
 == Prolog demo and checks ==
 Same goal, different resources
   Pantry stocked. Plan [open_pantry,eat_at_home]. Effort 2.
@@ -449,4 +587,4 @@ Is a recognizing quantum conscious?
   omit the extra rule. Conscious? yes.
   require the extra rule. Conscious? yes.
 
-PASS. 21 Lean files, 9 Python programs and the Prolog checks.
+PASS. 24 Lean files, 11 Python programs and the Prolog checks.
