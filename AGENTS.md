@@ -1,10 +1,10 @@
 # Continuing the CTMU audit
 
-Read README.md, studies/Operators.md and studies/IndependentReview.md, then rerun python verify.py. The historical task list in baseline/initial-queue.md is superseded. The report describes a first pass through phases 0–9, with the most detail on C1–C5.
+Read README.md, studies/Explanation.md and studies/ExplanationSources.md, then rerun python verify.py. The original report covers phases 0–9. CTMU-Explanation.pdf covers phase 10, which tests the explanatory adequacy of a whole, its uniqueness and whether the explanation operation returns it. The historical task list in baseline/initial-queue.md is superseded.
 
 ## Highest-value open question
 
-What criterion of explanatory adequacy for the whole would independently justify E(L) = L? Compare the 2002 paper pp. 20–21, 32–33 and note 33, the 2017 paper pp. 321–322, and FAQ 95. Start with a relation giving all admissible explanations, allowing zero or multiple grounds. Test existence of any ground, internality, adequacy of the whole, uniqueness, and whether a selector returns the whole. Distinguish an adequate network from any single node. Include the 2017 reading that the operator, argument and result coincide. Check which extra laws can be justified without assuming a fixed point.
+Can the choice of a law and the space of candidate laws be explained together? Compare the 2002 paper pp. 35–38 and p. 55 note 35, the 2017 paper pp. 321–327, and the 2020 paper pp. 478–481. Separate selecting a history under fixed rules from determining why these rules, alternatives and selection criterion obtain. Exhibit at least two candidate systems before applying constraints. Justify any restriction on the rival systems independently. Treat simple relabelings as equivalent unless a distinction can be given operational meaning. Check existence as well as uniqueness. Preserve examples in which admitting another plausible rule changes the result. A solution within the candidate class leaves a question about the class itself.
 
 ## Work allocation
 

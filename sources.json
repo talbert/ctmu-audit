@@ -12,7 +12,7 @@
     "key": "metaphysics2017",
     "year": 2017,
     "title": "An Introduction to Mathematical Metaphysics",
-    "page": "319, 321–327",
+    "page": "318–319, 321–327, especially E.2 and E.4–E.6",
     "link": "https://cosmosandhistory.org/index.php/journal/article/view/618",
     "pdf": "https://cosmosandhistory.org/index.php/journal/article/download/618/1040/2741",
     "author": "Christopher Langan"
@@ -21,7 +21,7 @@
     "key": "metaformal2018",
     "year": 2018,
     "title": "The Metaformal System: Completing the Theory of Language",
-    "page": "217–219, 224–225",
+    "page": "216–219, 224–225",
     "link": "https://cosmosandhistory.org/index.php/journal/article/view/740",
     "pdf": "https://cosmosandhistory.org/index.php/journal/article/download/740/1214/3174",
     "author": "Christopher Langan"
@@ -51,7 +51,7 @@
     "key": "rss",
     "title": "The Reality Self-Simulation Principle",
     "link": "https://cosmosandhistory.org/index.php/journal/article/download/867/1477/3748",
-    "page": "Printed pp. 473–474, 484–485"
+    "page": "Printed pp. 473–474, 478–481 (E.12), 484–485"
   },
   {
     "key": "faq",
@@ -106,5 +106,12 @@
     "title": "Stanford Encyclopedia of Philosophy, Gödel’s Incompleteness Theorems",
     "link": "https://plato.stanford.edu/entries/goedel-incompleteness/",
     "page": "Conditions for the first theorem"
+  },
+  {
+    "key": "faq2",
+    "title": "FAQs About Reality, Book Two (excerpt)",
+    "author": "Christopher Langan",
+    "link": "https://megafoundation.substack.com/p/faqs-about-reality-chris-langans-ba6",
+    "page": "The One True Ontology (May 2, 2019), opening argument, and Is Reality Arbitrary? (July 28, 2019), opening proof. Consulted in the 2025 republication."
   }
 ]

@@ -41,10 +41,14 @@ def main():
             if out.count("depend") < src.count("#print axioms"):
                 raise SystemExit(f"Missing axiom reports in {path}")
             checked += 1
-    for path in ('studies/challenge.py','studies/choice.py','baseline/check_map.py',
-                 'baseline/earlier/ctmu_premises.py'):
+    programs = (
+        "studies/challenge.py", "studies/choice.py", "baseline/check_map.py",
+        "baseline/earlier/ctmu_premises.py", "studies/adequacy.py",
+        "studies/review_adequacy.py",
+    )
+    for path in programs:
         run([sys.executable, path], path)
     run([SWIPL, "-q", "-s", "baseline/earlier/ctmu.pl", "-g", "demo", "-t", "halt"], "Prolog demo and checks")
-    print(f"\nPASS. {checked} Lean files, four Python programs and the Prolog checks.")
+    print(f"\nPASS. {checked} Lean files, {len(programs)} Python programs and the Prolog checks.")
 if __name__ == "__main__":
     main()

@@ -6,6 +6,24 @@ Lean (version 4.15.0, x86_64-unknown-linux-gnu, commit 11651562caae, Release)
 == SWI-Prolog ==
 swi(9,2,9,[])
 
+== studies/Adequacy.lean ==
+'CTMU.Adequacy.selectable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Adequacy.some_fix_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Adequacy.all_fix_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Adequacy.self_at_output' does not depend on any axioms
+'CTMU.Adequacy.idempotent_pick_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Adequacy.idempotent_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Adequacy.all_idempotent_fix_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Adequacy.whole_suffices' does not depend on any axioms
+'CTMU.Adequacy.extension_iff' does not depend on any axioms
+'CTMU.Adequacy.minimal_whole_iff' does not depend on any axioms
+'CTMU.Adequacy.all_fix_iff_minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Adequacy.Examples.vacuity' depends on axioms: [propext]
+'CTMU.Adequacy.Examples.unique_internal_part' depends on axioms: [propext, Quot.sound]
+'CTMU.Adequacy.Examples.two_selectors' depends on axioms: [propext, Quot.sound]
+'CTMU.Adequacy.Examples.whole_without_upward' depends on axioms: [propext, Quot.sound]
+'CTMU.Adequacy.Examples.forced_without_transitivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
 == studies/Distinctions.lean ==
 'CTMU.C2.Network.definitional_partner' does not depend on any axioms
 'CTMU.C2.Network.pairing_iff' does not depend on any axioms
@@ -29,6 +47,24 @@ swi(9,2,9,[])
 'CTMU.Grounding.grounded' does not depend on any axioms
 'CTMU.Grounding.bivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CTMU.Grounding.bivalent_with_a_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+== studies/Identification.lean ==
+'CTMU.Identification.preserves_of_decoder' does not depend on any axioms
+'CTMU.Identification.stable_preserves_iff' does not depend on any axioms
+'CTMU.Identification.self_profile' does not depend on any axioms
+'CTMU.Identification.self_code' does not depend on any axioms
+'CTMU.Identification.includes_program' does not depend on any axioms
+'CTMU.Identification.local_trace_iff' does not depend on any axioms
+'CTMU.Identification.erased' does not depend on any axioms
+'CTMU.Identification.reversible' does not depend on any axioms
+'CTMU.Identification.respects_roles' does not depend on any axioms
+'CTMU.Identification.same_profile_different_code' does not depend on any axioms
+'CTMU.Identification.fixed_without_preservation' does not depend on any axioms
+'CTMU.Identification.transfer' does not depend on any axioms
+'CTMU.Identification.refuter_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Identification.mutual_coupling' does not depend on any axioms
+'CTMU.Identification.restriction' does not depend on any axioms
+'CTMU.Identification.reads_rule' does not depend on any axioms
 
 == studies/Regress.lean ==
 'CTMU.C3.Scheme.progress_iff' does not depend on any axioms
@@ -71,6 +107,24 @@ swi(9,2,9,[])
 'CTMU.SelfModel.fixed_structure' depends on axioms: [propext]
 'CTMU.SelfModel.local_bridge' depends on axioms: [propext]
 
+== studies/Support.lean ==
+'CTMU.Support.inherits' does not depend on any axioms
+'CTMU.Support.avoid_closed' does not depend on any axioms
+'CTMU.Support.avoids_own' does not depend on any axioms
+'CTMU.Support.avoid_maximal' does not depend on any axioms
+'CTMU.Support.exists_iff' does not depend on any axioms
+'CTMU.Support.unique_iff_deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Support.linked_suffices' depends on axioms: [propext, Quot.sound]
+'CTMU.Support.linked_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Support.cover_mono' does not depend on any axioms
+'CTMU.Support.pool_iff' does not depend on any axioms
+'CTMU.Support.unique_iff_contrasts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Support.computed_whole' does not depend on any axioms
+'CTMU.Support.output_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Support.both_linked' does not depend on any axioms
+'CTMU.Support.rules_hidden' does not depend on any axioms
+'CTMU.Support.no_edges_needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+
 == studies/Survival.lean ==
 'CTMU.Survival.no_site_no_recall' does not depend on any axioms
 'CTMU.Survival.shared_projection' does not depend on any axioms
@@ -83,6 +137,22 @@ swi(9,2,9,[])
 'CTMU.Survival.copied_history' does not depend on any axioms
 'CTMU.Survival.silent_tracking' does not depend on any axioms
 'CTMU.Survival.no_retrieval' does not depend on any axioms
+
+== studies/Symmetry.lean ==
+'CTMU.Symmetry.fixed' depends on axioms: [propext, Quot.sound]
+'CTMU.Symmetry.adequate_whole' depends on axioms: [propext, Quot.sound]
+'CTMU.Symmetry.no_minimal' depends on axioms: [propext, Quot.sound]
+'CTMU.Symmetry.local_invariance_iff' depends on axioms: [propext, Quot.sound]
+'CTMU.Symmetry.involved_all' depends on axioms: [propext, Quot.sound]
+'CTMU.Symmetry.none_mandatory' does not depend on any axioms
+'CTMU.Symmetry.duplicate_records' depends on axioms: [propext, Quot.sound]
+'CTMU.Symmetry.exchange' does not depend on any axioms
+'CTMU.Symmetry.proper_one' does not depend on any axioms
+'CTMU.Symmetry.pool_example' depends on axioms: [propext, Quot.sound]
+'CTMU.Symmetry.drop_symmetry' depends on axioms: [propext, Quot.sound]
+'CTMU.Symmetry.drop_transitivity' depends on axioms: [propext, Quot.sound]
+'CTMU.Symmetry.drop_use' does not depend on any axioms
+'CTMU.Symmetry.converse_fails' depends on axioms: [propext, Quot.sound]
 
 == studies/Ultimate.lean ==
 'CTMU.Ultimate.common_point' does not depend on any axioms
@@ -248,6 +318,27 @@ B, C           | true or false
 A, B, C        | true only
 Minimal sufficient subsets among these choices: [['A', 'B']]
 
+== studies/adequacy.py ==
+Two sources, three questions. Monotone includes additive. Gap = locals only.
+Family    total locals gap full | minimal covers: AB / A or B / A and B | full + private
+additive     64     36   9   27 |                 12       14          1 |             12
+monotone    125     80  16   64 |                 49       14          1 |             18
+Avoidance test: 500 table/graph pairs, 244 with no account, 225 forcing AB.
+AB forced (no edges, B->A, A->B, both): 49 56 56 64
+Records over 16 alternatives per case. Questions answered by A / B / AB.
+Rule missing     x / y / xy      minima = none
+Network needed   x / yr / xyr    minima = AB
+A suffices       xyr / y / xyr   minima = A
+Either suffices  xyr / xyr / xyr minima = A,B
+Compare flags    xy / xy / xyr   minima = AB
+
+== studies/review_adequacy.py ==
+512 relations on three items, 27 functions per relation.
+343 admit a sound selector. 256 admit a sound idempotent selector.
+Among those 256, dropping transitivity breaks the simpler range test in 16.
+23,104 cases = 64 directed graphs on three resources x 19 x 19 question tables.
+2,368 lack an account. 13,508 force the whole. 7,228 allow a proper account.
+
 == Prolog demo and checks ==
 Same goal, different resources
   Pantry stocked. Plan [open_pantry,eat_at_home]. Effort 2.
@@ -263,4 +354,4 @@ Is a recognizing quantum conscious?
   omit the extra rule. Conscious? yes.
   require the extra rule. Conscious? yes.
 
-PASS. 14 Lean files, four Python programs and the Prolog checks.
+PASS. 18 Lean files, 6 Python programs and the Prolog checks.

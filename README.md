@@ -1,12 +1,14 @@
 # CTMU Audit
 
-[Read the report](CTMU-Findings.pdf) · [Verification log](verification.txt) · [Licenses](LICENSE.md)
+[Phase 10 report](CTMU-Explanation.pdf) · [Original report](CTMU-Findings.pdf) · [Verification log](verification.txt) · [Licenses](LICENSE.md)
 
 This project examines arguments from Christopher Langan’s Cognitive-Theoretic Model of the Universe using Lean, Z3, cvc5 and SWI-Prolog. It draws on his publications and [Curt Jaimungal’s interview](https://www.youtube.com/watch?v=N-bRM1kYuNA). AI agents helped research, write and test the reconstructions.
 
 ## Does a closed reality explain itself?
 
 **The tested arguments do not establish that it does.** Closure places restrictions on where an explanation could come from. Langan explicitly requires every meaningful question about essential structure to have an answer. That requirement establishes existence in the first reconstruction. Even a complete system of internal explanations can select a part when asked to explain the whole.
+
+**Phase 10 examines what it would take to derive E(L) = L.** If a deterministic operation treats interchangeable resources alike, it can be forced to return the whole even when either of two identical archives would suffice. Proving that its output answers why reality exists requires an additional argument. Read the [four-page report](CTMU-Explanation.pdf), [derivations and objections](studies/Explanation.md) and [primary passages](studies/ExplanationSources.md).
 
 The studies below give the precise readings, counterexamples and alternative assumptions. [sources.json](sources.json) lists source locations. The [later source notes](studies/later_sources.md) distinguish the research papers, author commentary and interviews. The four original pilot studies and prior exercises are in [baseline](baseline/README.md). Primary texts remain with their publishers.
 
@@ -26,6 +28,7 @@ The numbers in the first column denote the research phases. C1 through C5 are th
 | 7 | C5. [Global operator and deity](studies/Operators.md), [fixed points](studies/Ultimate.lean) | Under the unique containment assumption, the proposed ultimate witness exists exactly when explanation fixes the whole. |
 | 8 | [Ethics](studies/Ethics.md), [survival](studies/Survival.md) | A preferred history can contain a cost. Preserving the record does not uniquely identify a survivor. |
 | 9 | [Cosmological scaling](studies/Scale.md) | One precise conditional prediction for finite increases. No numerical Λ inferred or observational data fitted. |
+| 10 | [Explanatory adequacy](studies/Explanation.md), [selection](studies/Adequacy.lean), [prerequisites](studies/Support.lean), [symmetry](studies/Symmetry.lean), [self-application](studies/Identification.lean) | The whole can be adequate, indispensable or selected by a specific rule. The three claims require different evidence. |
 
 The [comparison with Scott](baseline/ScottA3.lean) is separate. With fixed domains, symmetric accessibility and A1, A2, A4 and A5 at every world, A3 and the necessary instantiation of Godlikeness are equivalent. The three-individual majority example shows the remaining four postulates allow the conclusion to fail. No premise migrates from Scott into the CTMU.
 
@@ -46,7 +49,9 @@ The complete run is in [verification.txt](verification.txt). The runner also acc
 
 **Reading the output.** In the challenge table, the three solver columns mean premises alone, premises plus the proposed conclusion, and premises plus its negation. A countermodel matters only if it satisfies the premises. UNSAT is restricted to the chosen encoding and bounds. Lean proves statements over the types specified in each file. The names in its axiom reports are logical dependencies. Philosophical premises are often ordinary theorem parameters and do not appear there.
 
-The independent review uses a distinct finite encoding. Its four questions, three internal grounds plus one excluded candidate, two sample times and all-pairs-between-distinct-terms test differ from the Lean examples. C3’s graph search counts support edges at a self-explaining node, whereas Lean stops reducing there. The arguments overlap without relying on identical witnesses. The four Python programs, Prolog examples and Lean proofs are self-contained. [AGENTS.md](AGENTS.md) records how to continue.
+The independent review uses a distinct finite encoding. Its four questions, three internal grounds plus one excluded candidate, two sample times and all-pairs-between-distinct-terms test differ from the Lean examples. C3’s graph search counts support edges at a self-explaining node, whereas Lean stops reducing there. The arguments overlap without relying on identical witnesses. The six Python programs, Prolog examples and Lean proofs require no source downloads after installing the listed tools and dependencies.
+
+For phase 10 alone, run Lean on the four files linked in row 10. Run `python3 studies/adequacy.py` and `python3 studies/review_adequacy.py` with the standard library. These studies add 62 Lean theorem declarations. They test selection on three items, contrastive questions, and which records survive loss of a prerequisite. The [original release](https://github.com/talbert/ctmu-audit/tree/70abb7164ae5055d42a0a213c5e3a72ccb356056) preserves the previous log and report. [AGENTS.md](AGENTS.md) records how to continue.
 
 ## Reuse
 
