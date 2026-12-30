@@ -44,7 +44,8 @@ def main():
     programs = (
         "studies/challenge.py", "studies/choice.py", "baseline/check_map.py",
         "baseline/earlier/ctmu_premises.py", "studies/adequacy.py",
-        "studies/review_adequacy.py",
+        "studies/review_adequacy.py", "studies/telic_domains.py",
+        "studies/telic_search.py", "studies/telic_review.py",
     )
     for path in programs:
         run([sys.executable, path], path)

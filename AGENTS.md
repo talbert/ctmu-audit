@@ -1,10 +1,10 @@
 # Continuing the CTMU audit
 
-Read README.md, studies/Explanation.md and studies/ExplanationSources.md, then rerun python verify.py. The original report covers phases 0–9. CTMU-Explanation.pdf covers phase 10, which tests the explanatory adequacy of a whole, its uniqueness and whether the explanation operation returns it. The historical task list in baseline/initial-queue.md is superseded.
+Read README.md, studies/Telic.md and studies/TelicSources.md, then rerun python verify.py. The original report covers phases 0–9. CTMU-Explanation.pdf covers phase 10 on explanatory adequacy. CTMU-Telic.pdf covers phase 11 on selection, domain generation and utility. The historical task list in baseline/initial-queue.md is superseded.
 
 ## Highest-value open question
 
-Can the choice of a law and the space of candidate laws be explained together? Compare the 2002 paper pp. 35–38 and p. 55 note 35, the 2017 paper pp. 321–327, and the 2020 paper pp. 478–481. Separate selecting a history under fixed rules from determining why these rules, alternatives and selection criterion obtain. Exhibit at least two candidate systems before applying constraints. Justify any restriction on the rival systems independently. Treat simple relabelings as equivalent unless a distinction can be given operational meaning. Check existence as well as uniqueness. Preserve examples in which admitting another plausible rule changes the result. A solution within the candidate class leaves a question about the class itself.
+Which distinctions among self-applications does the CTMU actually require? Study identification and self-processing in the 2002 paper pp. 42–46, the 2017 paper E.4–E.6, the 2018 Metaformal System and the 2020 paper E.12 and §VII. Decide which applications are meaningful and which outcomes must be distinguishable. Separate general structure, realized observations and counterfactual tests. State the source argument for a new constraint independently of which rival it favors. Then test the 36 remaining operations from phase 11, including the two three-cycle families. If the constraint rules out the entire family, exhibit a consistent model or label existence open. Do not assume the winning law applied to itself must yield the selected state. Compare a typed account if law and state may have different roles. Preserve intermediate counts, scope limits and the equivalence relation used to identify rivals.
 
 ## Work allocation
 

@@ -154,6 +154,69 @@ swi(9,2,9,[])
 'CTMU.Symmetry.drop_use' does not depend on any axioms
 'CTMU.Symmetry.converse_fails' depends on axioms: [propext, Quot.sound]
 
+== studies/TelicEquilibrium.lean ==
+'CTMU.Telic.Problem.uniqueBest_sameReturn' does not depend on any axioms
+'CTMU.Telic.Problem.uniquePair_iff' does not depend on any axioms
+'CTMU.Telic.Problem.law_equilibrium_iff' does not depend on any axioms
+'CTMU.Telic.Problem.selected_eq' does not depend on any axioms
+'CTMU.Telic.Problem.equilibrium_context_iff' does not depend on any axioms
+'CTMU.Telic.Problem.local_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Telic.run_fixed' does not depend on any axioms
+'CTMU.Telic.run_ordered' does not depend on any axioms
+'CTMU.Telic.run_stops' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Telic.Problem.equilibrium_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Telic.Problem.uniqueContext_iff_meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Telic.Problem.swap_best' depends on axioms: [propext, Quot.sound]
+'CTMU.Telic.Problem.ordered_step' depends on axioms: [propext, Quot.sound]
+'CTMU.Telic.Problem.finite_bound' depends on axioms: [propext, Quot.sound]
+'CTMU.Telic.Problem.extreme_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Telic.Problem.lower_bound' depends on axioms: [propext, Quot.sound]
+'CTMU.Telic.Problem.upper_bound' depends on axioms: [propext, Quot.sound]
+'CTMU.Telic.Problem.equilibrium_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Telic.Problem.uniqueContext_iff_extremes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Telic.Examples.target_best' depends on axioms: [propext]
+'CTMU.Telic.Examples.realizes_any_map' depends on axioms: [propext]
+'CTMU.Telic.Examples.target_eq' depends on axioms: [propext]
+'CTMU.Telic.Examples.no_equilibrium' depends on axioms: [propext]
+'CTMU.Telic.Examples.two_equilibria' depends on axioms: [propext]
+'CTMU.Telic.Examples.unique_with_cycle' depends on axioms: [propext, Quot.sound]
+'CTMU.Telic.Examples.ties_hide_equilibria' does not depend on any axioms
+'CTMU.Telic.Examples.unique_context_many_histories' does not depend on any axioms
+
+== studies/TelicGeneration.lean ==
+'CTMU.TelicGeneration.Total.core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.TelicGeneration.Total.only_full_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.TelicGeneration.Total.infinite_limit' depends on axioms: [propext, Quot.sound]
+'CTMU.TelicGeneration.built_exact' does not depend on any axioms
+'CTMU.TelicGeneration.least' does not depend on any axioms
+'CTMU.TelicGeneration.no_seed_no_build' does not depend on any axioms
+'CTMU.TelicGeneration.ranked_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.TelicGeneration.small_viable' does not depend on any axioms
+'CTMU.TelicGeneration.full_viable' does not depend on any axioms
+'CTMU.TelicGeneration.closed' does not depend on any axioms
+'CTMU.TelicGeneration.has_s' does not depend on any axioms
+'CTMU.TelicGeneration.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.TelicGeneration.extended_exists' does not depend on any axioms
+'CTMU.TelicGeneration.extension_forces_full' does not depend on any axioms
+'CTMU.TelicGeneration.different_choices' depends on axioms: [propext]
+'CTMU.TelicGeneration.Rivals.reaches' depends on axioms: [propext]
+'CTMU.TelicGeneration.Rivals.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.TelicGeneration.Rivals.identical' depends on axioms: [propext]
+'CTMU.TelicGeneration.Rivals.dominates' depends on axioms: [propext]
+'CTMU.TelicGeneration.Rivals.wins' depends on axioms: [propext, Quot.sound]
+'CTMU.TelicGeneration.Rivals.weight_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.TelicGeneration.Rivals.different_self_application' depends on axioms: [propext]
+'CTMU.TelicGeneration.Rivals.no_renaming' depends on axioms: [propext]
+
+== studies/TelicUtility.lean ==
+'CTMU.TelicUtility.across_within' does not depend on any axioms
+'CTMU.TelicUtility.offset_preserves' depends on axioms: [propext, Quot.sound]
+'CTMU.TelicUtility.same_feedback' depends on axioms: [propext, Quot.sound]
+'CTMU.TelicUtility.can_favor' depends on axioms: [propext, Quot.sound]
+'CTMU.TelicUtility.common_scale' depends on axioms: [propext, Quot.sound]
+'CTMU.TelicUtility.robust_iff' depends on axioms: [propext, Quot.sound]
+'CTMU.TelicUtility.same_units_reversal' does not depend on any axioms
+
 == studies/Ultimate.lean ==
 'CTMU.Ultimate.common_point' does not depend on any axioms
 'CTMU.Ultimate.existence_iff' does not depend on any axioms
@@ -339,6 +402,38 @@ Among those 256, dropping transitivity breaks the simpler range test in 16.
 23,104 cases = 64 directed graphs on three resources x 19 x 19 question tables.
 2,368 lack an account. 13,508 force the whole. 7,228 allow a proper account.
 
+== studies/telic_domains.py ==
+Nonempty exact domains for 19683 operations / 3330 classes.
+sole domain of size 1: 189 / 32
+sole domain of size 2: 384 / 64
+sole domain of size 3: 3888 / 654
+multiple including X: 14262 / 2420
+multiple excluding X: 960 / 160
+Singleton criterion verified. Of those with X alone, 108 / 20 commute.
+One changed entry preserves X alone and breaks commutativity.
+Rivals: 64 distinct operations match all nine tests, 36 force X.
+Distinct, nonconstant rows and columns: 28. Commutative: 0. Associative: 0.
+Winning law applied to itself gives state 1 vs 2: 14/22. Cyclic diagonals: 8/8.
+
+== studies/telic_search.py ==
+Counts by number of equilibria (0, 1, 2, 3). Classes identify state renamings.
+All: 6434856 labeled (4410944, 1775136, 238128, 10648), 1072538 classes (735212, 295856, 39688, 1782)
+Varying and improving: 32856 labeled (7854, 13044, 9660, 2298), 5476 classes (1309, 2174, 1610, 383)
+Also reaches top: 2016 labeled (486, 774, 606, 150), 336 classes (81, 129, 101, 25)
+Examples: cycle (), unique (0,), rivals (0, 1).
+Rivals under all renamings: sensor 1/1 at rest, 1/0 after reset, recovery 1/2.
+
+== studies/telic_review.py ==
+Binary tables by number of equilibrium contexts (0, 1, 2):
+All hypotheses: (0, 224, 49)
+Fails only crossing feasibility: (13, 86, 0)
+Fails only increasing differences: (1, 14, 0)
+Fails only ordered regeneration: (25, 62, 4)
+Per history, 22/186 rows pass both tests. 22 more pass only if filtered first.
+Each of 6 shared strict orders: 48 tables with one equilibrium, 16 with two.
+Comparing across equilibria gives one best history in every table.
+Rival generators: same unique equilibrium 0, held law at row 1 maps 2 to 0 vs 1.
+
 == Prolog demo and checks ==
 Same goal, different resources
   Pantry stocked. Plan [open_pantry,eat_at_home]. Effort 2.
@@ -354,4 +449,4 @@ Is a recognizing quantum conscious?
   omit the extra rule. Conscious? yes.
   require the extra rule. Conscious? yes.
 
-PASS. 18 Lean files, 6 Python programs and the Prolog checks.
+PASS. 21 Lean files, 9 Python programs and the Prolog checks.
