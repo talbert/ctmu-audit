@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Five steps to find one hidden result · CTMU Audit</title>
+<!--
+MIT License
+
+Copyright (c) 2026 talbert (https://github.com/talbert) and contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style>
+:root{--ink:#132D35;--teal:#00645F;--paper:#FFFEFA;--pale:#E3EFEB;--line:#BED1CB;--muted:#415D61;--rust:#973A21}
+*{box-sizing:border-box}
+body{margin:0 auto;padding:0 5vw;color:var(--ink);background:var(--paper);max-width:1110px;font:1rem/1.5 system-ui,sans-serif}
+header,footer,.actions,.readings,.setup,.numbers,.heading{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+header,footer,.heading,.numbers{justify-content:space-between}
+header{border-bottom:1px solid var(--line);padding:1.25rem 0 .75rem}
+header,.label{font-weight:750;font-size:.8rem;letter-spacing:.09em;text-transform:uppercase;color:var(--teal)}
+h1,h2,p{margin:0}
+h1{font:700 clamp(2rem,5vw,3.6rem)/1.05 Georgia,serif;letter-spacing:-.03em;margin:1.5rem 0 .6rem}
+h2{font-size:1.1rem}
+.intro{max-width:48em;color:var(--muted);font-size:1.06rem}
+.setup{margin:1.4rem 0;gap:.65rem}
+select,button{font:inherit;font-weight:650;min-height:2.75rem;padding:.45rem .95rem;border-radius:4px;cursor:pointer;border:1px solid var(--teal);color:var(--teal);background:var(--paper)}
+button:hover,select:hover{background:var(--pale)}
+button.primary{background:var(--teal);color:white}
+button.primary:hover{background:var(--ink)}
+:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+.grid{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(1.25rem,3.5vw,3rem);align-items:start}
+.panel{background:var(--pale);padding:clamp(1rem,2.2vw,1.6rem);border-left:4px solid var(--teal)}
+#result{font:700 1.95rem/1.13 Georgia,serif;margin:.4rem 0 .65rem}
+.numbers{gap:.5rem;font-variant-numeric:tabular-nums;font-size:.9rem}
+.numbers span:last-child{color:var(--rust)}
+.bar{display:flex;height:.7rem;overflow:hidden;background:var(--rust);margin:.4rem 0 .25rem;border-radius:2px}
+#share{background:var(--teal)}
+#reason{font-size:.96rem;margin:.95rem 0}
+.heading{margin:.5rem 0 .7rem}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:.92rem;font-variant-numeric:tabular-nums}
+th,td{padding:.7rem .55rem;border-bottom:1px solid var(--line)}
+thead{color:var(--paper);background:var(--ink)}
+thead th{font-size:.82rem}
+tbody th,.match{color:var(--teal);font-weight:700}
+.different{color:var(--rust);font-weight:650}
+tr:nth-child(even){background:#EFF5F2}
+#empty{color:var(--muted);text-align:center;padding:1.5rem .5rem}
+#proof{border-top:1px solid var(--line);padding:1.2rem 0 0;margin-top:1rem}
+#proof h2{margin:0 0 .5rem}
+#proof p{margin:.7rem 0}
+#rule td,#rule th{text-align:center}
+#rule td:first-of-type{font-weight:600}
+#rule tbody tr:first-child td:first-of-type{background:var(--teal);color:white}
+#trace{font-family:ui-monospace,monospace;font-size:1.05rem;font-weight:650;color:var(--teal)}
+details{border-top:1px solid var(--line);margin-top:1.6rem;padding-top:1rem}
+summary{font-weight:700;color:var(--teal);cursor:pointer}
+details p,.limit{max-width:76ch;margin-top:.8rem}
+.limit,footer{font-size:.9rem;color:var(--muted)}
+.readings{margin-top:1.1rem;gap:.7rem}
+#testLog{font-weight:650;color:var(--teal);font-size:.94rem}
+a{color:var(--teal);text-underline-offset:.15em}
+footer{margin:1.3rem 0 1.8rem;border-top:1px solid var(--line);padding-top:.85rem;gap:.3rem}
+[hidden]{display:none!important}
+@media(max-width:720px){
+ .grid{grid-template-columns:1fr;gap:.9rem}
+ header{gap:.3rem;font-size:.7rem}
+ .setup{margin:1rem 0;font-size:.95rem}
+ .setup button,.setup select{padding:.35rem .65rem}
+ .heading{gap:.4rem}
+ th,td{padding:.55rem .35rem}
+ .intro{font-size:1rem}
+ h1{margin-top:1rem}
+}
+</style>
+</head>
+<body>
+<header><span>CTMU Audit &nbsp; / &nbsp; Phase 13</span><span>Observability</span></header>
+<main>
+<h1>Five steps to find one hidden result</h1>
+<p class="intro">A hidden rule tells each of three actions how to change a state. What would action 0 do to state 0? Find out using just one question per move, starting on move two. <strong>Does the new state match the one two moves ago?</strong></p>
+<noscript>This experiment needs JavaScript enabled. It runs entirely on this device.</noscript>
+<div class="setup">
+  <label for="start">Start at</label>
+  <select id="start" aria-label="Starting state"><option value="1">1</option><option value="2">2</option></select>
+  <button id="reset">New hidden rule</button>
+</div>
+<div class="grid">
+  <section class="panel" aria-label="Deductions">
+    <div role="status" aria-atomic="true">
+      <p class="label" id="count"></p>
+      <h2 id="result"></h2>
+      <div class="bar" aria-hidden="true"><div id="share"></div></div>
+      <div class="numbers"><span id="ones"></span><span id="twos"></span></div>
+      <p id="reason"></p>
+    </div>
+    <div class="actions">
+      <button class="primary" id="go">Apply action 1</button>
+    </div>
+  </section>
+  <section aria-labelledby="record">
+    <div class="heading"><h2 id="record">Your observations</h2><span id="progress" class="label"></span></div>
+    <table aria-label="Actions and answers">
+      <thead><tr><th scope="col">Move</th><th scope="col">Action</th><th scope="col">Compare to</th><th scope="col">Match?</th></tr></thead>
+      <tbody id="log"></tbody>
+    </table>
+    <p id="empty">Apply the first action to begin.</p>
+  </section>
+</div>
+<section id="proof" hidden tabindex="-1">
+  <div class="grid">
+    <div><h2>The hidden rule</h2>
+      <table id="rule" aria-label="Output for each action and input">
+        <thead><tr><th scope="col">Action</th><th scope="col">Input 0</th><th scope="col">Input 1</th><th scope="col">Input 2</th></tr></thead>
+        <tbody id="table"></tbody>
+      </table>
+    </div>
+    <div><h2>Check the path</h2><p id="trace"></p>
+      <p>Start at the left. For each move, read the row for the action and the column for the current state. That entry gives the next state.</p>
+      <p id="check"></p>
+    </div>
+  </div>
+</section>
+<details>
+  <summary>Why can this work?</summary>
+  <p>Here 0 · 0 means the output in row 0, column 0. Each row is an action. Each column is an input. The 36 rules from phase 12 agree that action 0 preserves exactly inputs 1 and 2, action 1 preserves only 0, and action 2 changes every input. They also reproduce all three states when applied to one another. No smaller nonempty set reproduces exactly itself.</p>
+  <p>After each move, we replay the actions under every remaining rule. A rule drops out if it would have given a different answer to the comparison. The next action depends only on your known start and previous answers. Once all survivors agree about 0 · 0, the question is settled even if several rules remain.</p>
+  <p>The device must be able to compare actual states. Simply remembering the earlier yes/no answers would give it less information. Starting at 0 would also leave some rules indistinguishable, even with every past state available for comparison.</p>
+  <p>Changing the starting state restarts the experiment with the same rule. A new draw picks randomly from all 36 rules and may repeat a previous draw. Each deduction uses just the current run.</p>
+</details>
+<div class="readings"><button id="test">Check all 72 runs</button><span role="status" id="testLog"></span></div>
+<p class="limit">This demonstration tests a three-state model from the audit. Langan’s CTMU does not specify these tables or a physical device that performs this comparison.</p>
+</main>
+<footer>
+  <span><a href="https://github.com/talbert/ctmu-audit">CTMU Audit</a> · talbert and contributors, 2026</span>
+  <span>Code under MIT · Prose under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span>
+</footer>
+<script id="model">
+"use strict";
+const Observer = (() => {
+  const codes = [0, 1, 2];
+  const family = [];
+  // A table is a row-major list. Compare each subset with its product set.
+  for (let i = 0; i < 3 ** 9; i++) {
+    const t = Array.from(i.toString(3).padStart(9, "0"), Number);
+    if (t.some((v, k) => (v === k % 3) !== [1, 2, 3].includes(k))) continue;
+    let valid = true;
+    for (let mask = 1; mask < 8; mask++) {
+      const subset = codes.filter(x => mask & (1 << x));
+      let products = 0;
+      for (const a of subset) for (const x of subset) products |= 1 << t[3 * a + x];
+      if ((mask === products) !== (mask === 7)) valid = false;
+    }
+    if (valid) family.push(Object.freeze(t));
+  }
+  Object.freeze(family);
+
+  // Read only the transcript. Compare the new state with the one two moves back.
+  function action(bits) {
+    if (bits.length < 2) return 1;
+    if (bits.length === 2) return bits[1] ? 2 : 1;
+    if (bits.length === 3) return bits[1] && bits[2] ? 2 : 0;
+    if (bits.length === 4) return bits[1] ? 0 : 1;
+    throw new Error("No more moves");
+  }
+
+  function advance(table, path, a) {
+    const y = table[3 * a + path[path.length - 1]];
+    const match = path.length < 2 ? null : y === path[path.length - 2];
+    path.push(y);
+    return match;
+  }
+
+  function experiment(start, table) {
+    if (![1, 2].includes(start) || !family.includes(table)) throw new Error("Invalid setup");
+    const path = [start], bits = [], actions = [];
+    let remaining = family.map(t => ({t, path: [start]}));
+
+    function read() {
+      const count = remaining.length;
+      if (count === 0) throw new Error("Inconsistent record");
+      const ones = remaining.filter(c => c.t[0] === 1).length;
+      const twos = count - ones;
+      const answer = ones && twos ? null : ones ? 1 : 2;
+      return {start, bits: bits.slice(), actions: actions.slice(), count, ones, twos,
+              answer, next: answer === null ? action(bits) : null};
+    }
+
+    function next() {
+      const a = read().next;
+      if (a === null) throw new Error("Already solved");
+      const signal = advance(table, path, a);
+      bits.push(signal);
+      actions.push(a);
+      remaining = remaining.filter(c => advance(c.t, c.path, a) === signal);
+      return read();
+    }
+
+    function reveal() {
+      if (read().answer === null) throw new Error("Still two possible outcomes");
+      return {table, path: path.slice()};
+    }
+    return {read, next, reveal};
+  }
+
+  function verify() {
+    if (family.length !== 36 || new Set(family.map(t => t.join(""))).size !== 36)
+      throw new Error("Check the rule family");
+    const lengths = [0, 0, 0, 0, 0, 0];
+    for (const start of [1, 2]) for (const t of family) {
+      const run = experiment(start, t);
+      let v = run.read();
+      while (v.answer === null) v = run.next();
+      if (v.answer !== t[0] || v.bits.length > 5) throw new Error("Incorrect deduction");
+      lengths[v.bits.length]++;
+    }
+    return lengths;
+  }
+  return {family, experiment, verify};
+})();
+</script>
+<script>
+(() => {
+  const el = id => document.getElementById(id);
+  function put(id, text) { el(id).textContent = text; }
+  function row(id, cells) {
+    const tr = document.createElement("tr");
+    cells.forEach((s, i) => {
+      const cell = document.createElement(i ? "td" : "th");
+      if (!i) cell.scope = "row";
+      cell.textContent = s;
+      if (i === 3 && id === "log" && s !== "—") cell.className = s.startsWith("Yes") ? "match" : "different";
+      tr.append(cell);
+    });
+    el(id).append(tr);
+  }
+  let hidden, run;
+  const moves = ["start", "move 1", "move 2", "move 3"];
+  function showLog(v, path = null) {
+    el("log").replaceChildren();
+    v.bits.forEach((b, i) => {
+      let answer = b === null ? "—" : b ? "Yes" : "No";
+      if (path && i > 0) answer += " (" + path[i + 1] + (b ? " = " : " ≠ ") + path[i - 1] + ")";
+      row("log", [i + 1, v.actions[i], i ? moves[i - 1] : "—", answer]);
+    });
+  }
+  function render(v) {
+    const n = v.bits.length, last = v.bits[n - 1];
+    const solved = v.answer !== null;
+    put("progress", "Move " + n + " of up to 5");
+    put("count", v.count + (v.count === 1 ? " possible rule" : " possible rules"));
+    put("result", solved ? "0 · 0 = " + v.answer : "0 · 0 = 1 or 2");
+    put("ones", v.ones + (v.ones === 1 ? " rule gives 1" : " rules give 1"));
+    put("twos", v.twos + (v.twos === 1 ? " rule gives 2" : " rules give 2"));
+    el("share").style.width = 100 * v.ones / v.count + "%";
+    el("empty").hidden = n > 0;
+    showLog(v);
+    const report = n < 2 ? "" : (last ? "Yes. " : "No. ") + "Move " + n +
+      (last ? " matches " : " differs from ") + (n === 2 ? "the start. " : moves[n - 2] + ". ");
+    if (solved) {
+      put("reason", report + (v.count === 1 ? "Only one rule fits." : "All remaining rules agree on the answer."));
+      put("go", "Reveal rule and path");
+    } else {
+      put("reason", n === 0 ? "Begin at state " + v.start + ". The next state will stay hidden."
+        : n === 1 ? "Too soon to compare. The next move will be compared with the start."
+        : report + "Both answers are still possible.");
+      put("go", "Apply action " + v.next);
+    }
+  }
+
+  function reset(redraw) {
+    if (redraw) hidden = Observer.family[Math.floor(Math.random() * Observer.family.length)];
+    run = Observer.experiment(Number(el("start").value), hidden);
+    el("proof").hidden = true;
+    el("go").hidden = false;
+    el("table").replaceChildren();
+    put("trace", "");
+    put("check", "");
+    render(run.read());
+  }
+
+  el("go").addEventListener("click", () => {
+    if (run.read().answer === null) {
+      render(run.next());
+      return;
+    }
+    const {table, path} = run.reveal();
+    showLog(run.read(), path);
+    for (let a = 0; a < 3; a++) row("table", [a, ...table.slice(3 * a, 3 * a + 3)]);
+    put("trace", path.join(" → "));
+    put("check", "The highlighted entry gives " + table[0] + ". " +
+      (run.read().answer === table[0] ? "The deduction was correct." : "The deduction failed."));
+    el("go").hidden = true;
+    el("proof").hidden = false;
+    el("proof").focus();
+  });
+  el("test").addEventListener("click", () => {
+    try {
+      const hits = Observer.verify();
+      put("testLog", "All 72 correct. " + hits[3] + " took three moves, " +
+          hits[4] + " took four and " + hits[5] + " took five.");
+    } catch (error) {
+      put("testLog", "Verification failed. " + error.message);
+    }
+  });
+  el("start").addEventListener("change", () => reset(false));
+  el("reset").addEventListener("click", () => reset(true));
+  reset(true);
+})();
+</script>
+</body>
+</html>

@@ -1,8 +1,14 @@
 # CTMU Audit
 
-[Phase 12 report](CTMU-Identification.pdf) · [Phase 11 report](CTMU-Telic.pdf) · [Phase 10 report](CTMU-Explanation.pdf) · [Original report](CTMU-Findings.pdf) · [Verification log](verification.txt) · [Licenses](LICENSE.md)
+[Phase 13 report](CTMU-Observability.pdf) · [Phase 12 report](CTMU-Identification.pdf) · [Phase 11 report](CTMU-Telic.pdf) · [Phase 10 report](CTMU-Explanation.pdf) · [Original report](CTMU-Findings.pdf) · [Verification log](verification.txt) · [Licenses](LICENSE.md)
 
 This project examines arguments from Christopher Langan’s Cognitive-Theoretic Model of the Universe using Lean, Z3, cvc5 and SWI-Prolog. It draws on his publications and [Curt Jaimungal’s interview](https://www.youtube.com/watch?v=N-bRM1kYuNA). AI agents helped research, write and test the reconstructions.
+
+## What can an observer inside the system learn?
+
+**One question, repeated at most four times, can reveal the hidden result.** Start at a known 1 or 2. Each time you act, the system changes or keeps its state. From the second move onward ask whether you are back where you were two moves ago. With a choice of all three actions, five moves suffice to determine what action 0 would do to state 0 across all 36 rules. Start at 0 and ten pairs remain indistinguishable even with every within-run comparison. Adding the reciprocal self-test from phase 12 as a premise removes those ambiguities.
+
+[Download Observer.html](https://raw.githubusercontent.com/talbert/ctmu-audit/main/Observer.html) and open it locally to try the experiment. The [four-page report](CTMU-Observability.pdf) walks through two rules. The [technical study](studies/Observability.md) gives the decision procedure, optimal bounds and failure cases. The [source analysis](studies/ObserverSources.md) explains which capabilities still need physical justification.
 
 ## What does self-identification determine?
 
@@ -43,6 +49,7 @@ The numbers in the first column denote the research phases. C1 through C5 are th
 | 10 | [Explanatory adequacy](studies/Explanation.md), [selection](studies/Adequacy.lean), [prerequisites](studies/Support.lean), [symmetry](studies/Symmetry.lean), [self-application](studies/Identification.lean) | The whole can be adequate, indispensable or selected by a specific rule. The three claims require different evidence. |
 | 11 | [Telic recursion](studies/Telic.md), [domain generation](studies/TelicGeneration.lean), [feedback](studies/TelicEquilibrium.lean), [utility](studies/TelicUtility.lean) | Unique selection can coexist with incompatible generating rules. Explicit order assumptions guarantee an equilibrium and allow a test for uniqueness. |
 | 12 | [Self-identification](studies/IdentificationTests.md), [observations](studies/IdentityObservation.lean), [alternative assumptions](studies/IdentificationFork.lean), [typed models](studies/TypedIdentification.lean) | A reciprocal test permits both outcomes. With a fixed pairing of laws and states, restricting admissible codes to the exact image can force recovery. |
+| 13 | [Observability](studies/Observability.md), [general proof](studies/Observer.lean), [memory](studies/ObserverMemory.lean), [mutual events](studies/ObserverMutual.lean), [typed case](studies/ObserverTyped.lean) | Calibration, memory and permitted actions jointly determine which differences can be observed. |
 
 The [comparison with Scott](baseline/ScottA3.lean) is separate. With fixed domains, symmetric accessibility and A1, A2, A4 and A5 at every world, A3 and the necessary instantiation of Godlikeness are equivalent. The three-individual majority example shows the remaining four postulates allow the conclusion to fail. No premise migrates from Scott into the CTMU.
 
@@ -63,7 +70,9 @@ The complete run is in [verification.txt](verification.txt). The runner also acc
 
 **Reading the output.** In the challenge table, the three solver columns mean premises alone, premises plus the proposed conclusion, and premises plus its negation. A countermodel matters only if it satisfies the premises. UNSAT is restricted to the chosen encoding and bounds. Lean proves statements over the types specified in each file. The names in its axiom reports are logical dependencies. Philosophical premises are often ordinary theorem parameters and do not appear there.
 
-The independent review uses a distinct finite encoding. Its four questions, three internal grounds plus one excluded candidate, two sample times and all-pairs-between-distinct-terms test differ from the Lean examples. C3’s graph search counts support edges at a self-explaining node, whereas Lean stops reducing there. The arguments overlap without relying on identical witnesses. The eleven Python programs, Prolog examples and Lean proofs require no source downloads after installing the listed tools and dependencies.
+The independent review uses a distinct finite encoding. Its four questions, three internal grounds plus one excluded candidate, two sample times and all-pairs-between-distinct-terms test differ from the Lean examples. C3’s graph search counts support edges at a self-explaining node, whereas Lean stops reducing there. The arguments overlap without relying on identical witnesses. The thirteen Python programs, Prolog examples and Lean proofs require no source downloads after installing the listed tools and dependencies.
+
+Phase 13 adds 65 Lean theorem declarations. The [phase 13 commands](studies/Observability.md#reproduce) include [instrument comparisons](studies/observer_access.py) and an [independent strategy search](studies/observer_review.py). The [offline demonstration](Observer.html) has a separate JavaScript check. The [phase 12 snapshot](https://github.com/talbert/ctmu-audit/tree/bdedf0adbbba16222b8c1e6cf06750504e22d6cf) preserves its log.
 
 Phase 12 adds 74 Lean theorem declarations. The [phase 12 commands](studies/IdentificationTests.md#reproduce) include [structural checks](studies/identification_search.py) and [observation tests](studies/identity_probes.py). The [phase 11 snapshot](https://github.com/talbert/ctmu-audit/tree/5a0f319dbdfa571a17ea5f76d7ca4fb79d10116a) preserves its log.
 

@@ -111,6 +111,79 @@ swi(9,2,9,[])
 'CTMU.IdentityObservation.known_separates' depends on axioms: [propext]
 'CTMU.IdentityObservation.target_iff' depends on axioms: [propext]
 
+== studies/Observer.lean ==
+'CTMU.Observer.same_invariant' does not depend on any axioms
+'CTMU.Observer.preset_trace' depends on axioms: [propext]
+'CTMU.Observer.invariant_plan' does not depend on any axioms
+'CTMU.Observer.invariant_adaptive' depends on axioms: [propext]
+'CTMU.Observer.path_length' depends on axioms: [propext]
+'CTMU.Observer.replay' does not depend on any axioms
+'CTMU.Observer.fixed_witness' depends on axioms: [propext]
+'CTMU.Observer.same_iff_adaptive' depends on axioms: [propext]
+'CTMU.Observer.same_iff_invariant' depends on axioms: [propext]
+'CTMU.Observer.same_after' does not depend on any axioms
+'CTMU.Observer.symm' does not depend on any axioms
+'CTMU.Observer.trans' does not depend on any axioms
+'CTMU.Observer.renaming_same' depends on axioms: [propext]
+'CTMU.Observer.renaming_agree' depends on axioms: [propext]
+'CTMU.Observer.unique_renaming' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Observer.recover_named' depends on axioms: [Quot.sound]
+'CTMU.Observer.recover_display' depends on axioms: [Quot.sound]
+
+== studies/ObserverMemory.lean ==
+'CTMU.ObserverMemory.excludes01' depends on axioms: [propext]
+'CTMU.ObserverMemory.excludes12' depends on axioms: [propext]
+'CTMU.ObserverMemory.five_actions' depends on axioms: [propext]
+'CTMU.ObserverMemory.param' depends on axioms: [propext, Quot.sound]
+'CTMU.ObserverMemory.tree_iff' depends on axioms: [propext, Quot.sound]
+'CTMU.ObserverMemory.recover' depends on axioms: [propext, Quot.sound]
+'CTMU.ObserverMemory.admitted' depends on axioms: [propext]
+'CTMU.ObserverMemory.grows_full' does not depend on any axioms
+'CTMU.ObserverMemory.both_full' depends on axioms: [propext]
+'CTMU.ObserverMemory.states_only' depends on axioms: [propext]
+'CTMU.ObserverMemory.no_joint_map' depends on axioms: [propext]
+'CTMU.ObserverMemory.same_bits' depends on axioms: [propext, Quot.sound]
+'CTMU.ObserverMemory.swapped_runs' depends on axioms: [propext, Quot.sound]
+'CTMU.ObserverMemory.blind_zero' depends on axioms: [propext, Quot.sound]
+
+== studies/ObserverMutual.lean ==
+'CTMU.ObserverMutual.separate' does not depend on any axioms
+'CTMU.ObserverMutual.same_trajectory' does not depend on any axioms
+'CTMU.ObserverMutual.together' depends on axioms: [propext]
+'CTMU.ObserverMutual.both_change' depends on axioms: [propext]
+'CTMU.ObserverMutual.same_changes' depends on axioms: [propext]
+'CTMU.ObserverMutual.hypotheses' depends on axioms: [propext]
+'CTMU.ObserverMutual.flags' depends on axioms: [propext]
+'CTMU.ObserverMutual.unequal' depends on axioms: [propext]
+'CTMU.ObserverMutual.two_ticks' depends on axioms: [propext]
+'CTMU.ObserverMutual.distinguish_iff' depends on axioms: [propext]
+'CTMU.ObserverMutual.identical_iff' depends on axioms: [propext]
+
+== studies/ObserverTyped.lean ==
+'CTMU.ObserverTyped.on_code' depends on axioms: [propext]
+'CTMU.ObserverTyped.on_partner' depends on axioms: [propext]
+'CTMU.ObserverTyped.keeps_label' does not depend on any axioms
+'CTMU.ObserverTyped.exact_starts' depends on axioms: [propext]
+'CTMU.ObserverTyped.reaches_iff' depends on axioms: [propext]
+'CTMU.ObserverTyped.swap_twice' does not depend on any axioms
+'CTMU.ObserverTyped.swap_iff' does not depend on any axioms
+'CTMU.ObserverTyped.swap_roles' does not depend on any axioms
+'CTMU.ObserverTyped.conjugate' does not depend on any axioms
+'CTMU.ObserverTyped.different' depends on axioms: [propext]
+'CTMU.ObserverTyped.no_paired_renaming' depends on axioms: [propext]
+'CTMU.ObserverTyped.run_fixed' does not depend on any axioms
+'CTMU.ObserverTyped.see_swap' depends on axioms: [propext, Quot.sound]
+'CTMU.ObserverTyped.run_swap' depends on axioms: [propext, Quot.sound]
+'CTMU.ObserverTyped.one_step' depends on axioms: [propext]
+'CTMU.ObserverTyped.separates_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.ObserverTyped.only_paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.ObserverTyped.coarse_blind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.ObserverTyped.full_view' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.ObserverTyped.saved_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.ObserverTyped.probe_iff' depends on axioms: [propext]
+'CTMU.ObserverTyped.decoded_probe' does not depend on any axioms
+'CTMU.ObserverTyped.changed_probe' does not depend on any axioms
+
 == studies/Regress.lean ==
 'CTMU.C3.Scheme.progress_iff' does not depend on any axioms
 'CTMU.C3.Scheme.ends_are_self' does not depend on any axioms
@@ -572,6 +645,62 @@ Only reset 0: 24 classes, 10 mixed. Reciprocal subgroup: 15 classes, 1 mixed.
 Reusing output on original input distinguishes 36 of 36 tables.
 Four-code controls have the same two-bit data and distinct diagonals.
 
+== studies/observer_access.py ==
+Local. Classes/mixed from 0, 1, 2 and the collection of all three starts.
+read None            1/1 1/1 1/1 1/1
+read None + change   24/10 33/1 33/1 33/1
+read 0               24/10 33/1 33/1 33/1
+read 0 + change      24/10 33/1 33/1 33/1
+read 1               33/0 33/0 33/0 33/0
+read 1 + change      36/0 36/0 36/0 36/0
+read 2               36/0 36/0 36/0 36/0
+read 2 + change      36/0 36/0 36/0 36/0
+read all             36/0 36/0 36/0 36/0
+read all + change    36/0 36/0 36/0 36/0
+earlier              26/10 36/0 36/0 36/0
+recent+earlier       26/10 36/0 36/0 36/0
+history              26/10 36/0 36/0 36/0
+E and change         15/1 15/1 15/1 15/1
+E and two-back       16/0 16/0 16/0 16/0
+All repeats, actions (0,): [(1, 1), (1, 1), (1, 1)]
+All repeats, actions (1,): [(1, 1), (3, 2), (3, 2)]
+All repeats, actions (2,): [(3, 3), (3, 2), (3, 3)]
+All repeats, actions (0, 1): [(3, 2), (5, 1), (4, 1)]
+All repeats, actions (0, 2): [(6, 5), (10, 1), (11, 1)]
+All repeats, actions (1, 2): [(12, 10), (23, 10), (25, 10)]
+Mutual. Classes/mixed from (0,0), all unequal starts, all ordered starts.
+36 local             5/0 20/5 36/0
+36 joint             5/0 20/5 36/0
+36 local change      1/1 5/5 5/5
+36 both changes      1/1 5/5 5/5
+36 local repeats     3/2 20/5 25/7
+16 local             5/0 3/3 16/0
+16 joint             5/0 3/3 16/0
+16 local change      1/1 3/3 3/3
+16 both changes      1/1 3/3 3/3
+16 local repeats     3/2 3/3 8/5
+Controller start 1. Action count and number of tables: [(3, 12), (4, 7), (5, 17)]
+Controller start 2. Action count and number of tables: [(3, 6), (4, 6), (5, 24)]
+Controller succeeds from both named nonzero starts for 44/64 tables matching F.
+Bottom-up depths from 0, both: [None, None]
+Bottom-up depths from 1, both: [5, 9]
+Bottom-up depths from 2, both: [5, 9]
+Bottom-up depths with E, start 0, two-back alone or both: [6, 7]
+
+== studies/observer_review.py ==
+10 state-swap pairs block recovery from 0 or an unnamed nonzero start even with all within-run equality comparisons.
+Start 1, both bits: optimal worst-case depths 5 for entry (0,0), 9 for the table. Replayed on 36 tables.
+Start 1, one chosen bit: optimal worst-case depths 5 for entry (0,0), 9 for the table. Replayed on 36 tables.
+Start 1, two-back only: optimal worst-case depths 5 for entry (0,0), 10 for the table. Replayed on 36 tables.
+Start 1, both bits: a shortest fixed word for entry (0,0) is 1102020.
+Start 1, two-back only: a shortest fixed word for entry (0,0) is 2021102.
+Start 2, both bits: optimal worst-case depths 5 for entry (0,0), 9 for the table. Replayed on 36 tables.
+Start 2, one chosen bit: optimal worst-case depths 5 for entry (0,0), 9 for the table. Replayed on 36 tables.
+Start 2, two-back only: optimal worst-case depths 5 for entry (0,0), 9 for the table. Replayed on 36 tables.
+Start 2, both bits: a shortest fixed word for entry (0,0) is 102020.
+Start 2, two-back only: a shortest fixed word for entry (0,0) is 2210020.
+Start 0, E, two-back only: optimal worst-case depths 6 for entry (0,0), 7 for the table. Replayed on 16 tables.
+
 == Prolog demo and checks ==
 Same goal, different resources
   Pantry stocked. Plan [open_pantry,eat_at_home]. Effort 2.
@@ -587,4 +716,4 @@ Is a recognizing quantum conscious?
   omit the extra rule. Conscious? yes.
   require the extra rule. Conscious? yes.
 
-PASS. 24 Lean files, 11 Python programs and the Prolog checks.
+PASS. 28 Lean files, 13 Python programs and the Prolog checks.
