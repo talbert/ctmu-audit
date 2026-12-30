@@ -1,0 +1,266 @@
+Python 3.12.16 | z3-solver 5.5.0.0 | cvc5 1.5.0
+
+== Lean ==
+Lean (version 4.15.0, x86_64-unknown-linux-gnu, commit 11651562caae, Release)
+
+== SWI-Prolog ==
+swi(9,2,9,[])
+
+== studies/Distinctions.lean ==
+'CTMU.C2.Network.definitional_partner' does not depend on any axioms
+'CTMU.C2.Network.pairing_iff' does not depend on any axioms
+'CTMU.C2.Network.propagate' does not depend on any axioms
+'CTMU.C2.Network.coverage_iff' does not depend on any axioms
+'CTMU.C2.Network.covered_from_base' does not depend on any axioms
+'CTMU.C2.background' does not depend on any axioms
+'CTMU.C2.linked' does not depend on any axioms
+'CTMU.C2.gap' does not depend on any axioms
+'CTMU.C2.stability_without_composition' does not depend on any axioms
+'CTMU.C2.composition_without_coverage' does not depend on any axioms
+'CTMU.C2.complete_example' does not depend on any axioms
+'CTMU.C2.complete_without_base_paths' does not depend on any axioms
+'CTMU.C2.complete_not_fixed' does not depend on any axioms
+
+== studies/Ethics.lean ==
+'CTMU.Ethics.invalid_bundle' does not depend on any axioms
+'CTMU.Ethics.optimum_contains_loss' depends on axioms: [propext]
+
+== studies/Grounding.lean ==
+'CTMU.Grounding.grounded' does not depend on any axioms
+'CTMU.Grounding.bivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Grounding.bivalent_with_a_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+== studies/Regress.lean ==
+'CTMU.C3.Scheme.progress_iff' does not depend on any axioms
+'CTMU.C3.Scheme.ends_are_self' does not depend on any axioms
+'CTMU.C3.Scheme.progress_of_anchored' does not depend on any axioms
+'CTMU.C3.Scheme.anchored_iff' does not depend on any axioms
+'CTMU.C3.Scheme.no_infinite' does not depend on any axioms
+'CTMU.C3.Scheme.wf_of_rank' does not depend on any axioms
+'CTMU.C3.Scheme.wf_of_finite' does not depend on any axioms
+'CTMU.C3.ranked_example' does not depend on any axioms
+'CTMU.C3.wf_without_progress' does not depend on any axioms
+'CTMU.C3.open_tower' does not depend on any axioms
+'CTMU.C3.anchored_with_infinite_branch' does not depend on any axioms
+'CTMU.C3.finite_cycle' does not depend on any axioms
+
+== studies/Scale.lean ==
+'CTMU.Scale.increases' depends on axioms: [propext]
+'CTMU.Scale.slope_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Scale.equal_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Scale.schedules' does not depend on any axioms
+
+== studies/SelfModel.lean ==
+'CTMU.SelfModel.Machine.does_update' does not depend on any axioms
+'CTMU.SelfModel.Machine.exact_run' depends on axioms: [propext]
+'CTMU.SelfModel.Machine.information_iff' does not depend on any axioms
+'CTMU.SelfModel.Machine.readable' depends on axioms: [propext]
+'CTMU.SelfModel.component_control' does not depend on any axioms
+'CTMU.SelfModel.agreement' does not depend on any axioms
+'CTMU.SelfModel.limited_power' does not depend on any axioms
+'CTMU.SelfModel.full_power' does not depend on any axioms
+'CTMU.SelfModel.access_difference' depends on axioms: [propext]
+'CTMU.SelfModel.two_reads' does not depend on any axioms
+'CTMU.SelfModel.visible_constant' does not depend on any axioms
+'CTMU.SelfModel.persistent_blindspot' depends on axioms: [propext]
+'CTMU.SelfModel.forecast_used' does not depend on any axioms
+'CTMU.SelfModel.fixed_input' does not depend on any axioms
+'CTMU.SelfModel.policy_matters' does not depend on any axioms
+'CTMU.SelfModel.one_step_settles' does not depend on any axioms
+'CTMU.SelfModel.joint_information' does not depend on any axioms
+'CTMU.SelfModel.fixed_structure' depends on axioms: [propext]
+'CTMU.SelfModel.local_bridge' depends on axioms: [propext]
+
+== studies/Survival.lean ==
+'CTMU.Survival.no_site_no_recall' does not depend on any axioms
+'CTMU.Survival.shared_projection' does not depend on any axioms
+'CTMU.Survival.nonbranching' does not depend on any axioms
+'CTMU.Survival.unique_origin' does not depend on any axioms
+'CTMU.Survival.by_exclusion' does not depend on any axioms
+'CTMU.Survival.evidence_present' does not depend on any axioms
+'CTMU.Survival.straight_fits' does not depend on any axioms
+'CTMU.Survival.fresh_fits' does not depend on any axioms
+'CTMU.Survival.copied_history' does not depend on any axioms
+'CTMU.Survival.silent_tracking' does not depend on any axioms
+'CTMU.Survival.no_retrieval' does not depend on any axioms
+
+== studies/Ultimate.lean ==
+'CTMU.Ultimate.common_point' does not depend on any axioms
+'CTMU.Ultimate.existence_iff' does not depend on any axioms
+'CTMU.Ultimate.commute_iff' does not depend on any axioms
+'CTMU.Ultimate.forced_constant' does not depend on any axioms
+'CTMU.Ultimate.unique_commute_iff' does not depend on any axioms
+'CTMU.Ultimate.same_closure' does not depend on any axioms
+'CTMU.Ultimate.necessity_only' does not depend on any axioms
+
+== studies/Unity.lean ==
+'CTMU.Unity.duality' does not depend on any axioms
+'CTMU.Unity.reverses' does not depend on any axioms
+'CTMU.Unity.gluing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Unity.pairwise' does not depend on any axioms
+'CTMU.Unity.no_global' does not depend on any axioms
+
+== baseline/Closure.lean ==
+'CTMU.Pilot.Account.internal_of_no_gaps' does not depend on any axioms
+'CTMU.Pilot.Account.equivalence' does not depend on any axioms
+'CTMU.Pilot.closure_without_answer' does not depend on any axioms
+'CTMU.Pilot.answers_without_localization' does not depend on any axioms
+'CTMU.Pilot.part_suffices' does not depend on any axioms
+'CTMU.Pilot.whole_also_possible' does not depend on any axioms
+
+== baseline/Essence.lean ==
+'Essence.empty_essence' does not depend on any axioms
+'Essence.scott_blocks_empty' does not depend on any axioms
+'Essence.conditional_modal_collapse' does not depend on any axioms
+'Essence.manuscript_contradiction' does not depend on any axioms
+
+== baseline/Scott.lean ==
+'Scott.necessary_existence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scott.modal_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scott.one_world_model' does not depend on any axioms
+
+== baseline/ScottA3.lean ==
+'A3Test.a3_iff_possible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3Test.a3_iff_here' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3Test.a3_iff_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3Test.global_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3Test.majority_without_A3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3Test.other_interpretation' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+== baseline/earlier/CTMU.lean ==
+'CTMU.Planning.viable_iff_path' depends on axioms: [propext, Quot.sound]
+'CTMU.no_outside_influence' does not depend on any axioms
+'CTMU.internal_iff_some_explanation' does not depend on any axioms
+'CTMU.closure_leaves_explanation_open' does not depend on any axioms
+'CTMU.link_symmetric' does not depend on any axioms
+'CTMU.connection_without_reverse_cause' does not depend on any axioms
+'CTMU.generic_consciousness' does not depend on any axioms
+'CTMU.recognition_alone_insufficient' does not depend on any axioms
+'CTMU.Streams.pairwise_distinguishable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Streams.no_enumeration' does not depend on any axioms
+
+== studies/challenge.py ==
+Python 3.12.16 Z3 5.5.0
+Test                                                       base +    -
+    A: fixed 10. Times from 00, 01, 10, 11 = [2, 3, 0, 1].
+    B: fixed 10. Times from 00, 01, 10, 11 = [2, 1, 0, 1].
+C2  shared premises -> composition                         sat  sat  sat
+C2  shared + composition -> no gaps                        sat  sat  sat
+C2  shared + coverage -> no gaps                           sat  sat  sat
+C2  shared + composition + coverage -> no gaps             sat  sat  unsat
+C2  composition + coverage alone -> no gaps                sat  sat  unsat
+C2  no gaps -> coverage                                    sat  sat  unsat
+    Witness: all internal grounds answer 0 and 1. Links 0->1, 2<->3.
+C2  grounded derivations (all) -> no gaps                  sat  sat  unsat
+C2  grounded derivations (omit verified seeds) -> no gaps  sat  sat  sat
+C2  grounded derivations (omit progress) -> no gaps        sat  sat  sat
+C2  grounded derivations (omit licensed steps) -> no gaps  sat  sat  sat
+C2  grounded derivations (omit rank) -> no gaps            sat  sat  sat
+C2  grounded derivations (omit composition) -> no gaps     sat  sat  sat
+C3  progress -> all endpoints self-explain                 sat  sat  unsat
+C3  progress + distinct -> some self-explainer             sat  sat  sat
+    Witness: a three-cycle with no self-explanatory label.
+C3  progress + acyclic -> self-explaining endpoint         sat  sat  unsat
+C3  acyclic -> self-explaining endpoint                    sat  sat  sat
+C3  progress + acyclic -> all reach a self-explainer       sat  sat  unsat
+C3  all supported -> a closed supporting component         sat  sat  unsat
+C3  internal idempotent endomap -> whole fixed             sat  sat  sat
+
+== studies/choice.py ==
+Z3 5.5.0
+No local alternative at the second decision: sat
+  selected: law=0, r=(0, 1), a=(0, 1), goals=(1, 1), local=(6, 6), global=14
+  other law: law=1, r=(0, 1), a=(0, 0), goals=(0, 1), local=(1, 5), global=8
+  same-context alternate command: law=0, r=(0, 1), a=(0, 0), infeasible
+Two commands but no control over goal achievement: sat
+  selected: law=0, r=(0, 1), a=(0, 1), goals=(1, 1), local=(6, 6), global=14
+  other law: law=1, r=(0, 1), a=(0, 0), goals=(0, 1), local=(1, 5), global=8
+  same-context alternate command: law=0, r=(0, 1), a=(0, 0), goals=(1, 1), local=(6, 5), global=13
+Two commands with control over goal achievement: sat
+  selected: law=0, r=(0, 1), a=(0, 1), goals=(1, 1), local=(6, 6), global=14
+  other law: law=1, r=(0, 1), a=(0, 0), goals=(0, 1), local=(1, 5), global=8
+  same-context alternate command: law=0, r=(0, 1), a=(0, 0), goals=(1, 0), local=(6, 0), global=8
+A same-context alternative also globally maximizes utility: unsat
+Two global maxima and no local alternative at the second decision: sat
+  selected: law=0, r=(0, 1), a=(0, 1), goals=(1, 1), local=(6, 6), global=8
+  other law: law=1, r=(0, 1), a=(0, 0), goals=(0, 1), local=(1, 5), global=8
+  same-context alternate command: law=0, r=(0, 1), a=(0, 0), infeasible
+Two global maxima and local control at the second decision: sat
+  selected: law=0, r=(0, 1), a=(0, 1), goals=(1, 1), local=(6, 6), global=8
+  other law: law=1, r=(0, 1), a=(0, 0), goals=(0, 1), local=(1, 5), global=8
+  same-context alternate command: law=0, r=(0, 1), a=(0, 0), goals=(1, 0), local=(6, 0), global=3
+
+== baseline/check_map.py ==
+Causal closure=False, reference closure=False, no gaps=False: premises sat
+  Internal answer exists: sat; negation: sat
+    Countermodel: whole(inside=True, affects=False, answers=False), proper_part(inside=True, affects=False, answers=False), outsider_candidate(inside=False, affects=False, answers=False)
+  Whole itself answers (stronger optional reading): sat; negation: sat
+    Countermodel: whole(inside=True, affects=False, answers=False), proper_part(inside=True, affects=False, answers=False), outsider_candidate(inside=False, affects=False, answers=False)
+Causal closure=False, reference closure=False, no gaps=True: premises sat
+  Internal answer exists: sat; negation: sat
+    Countermodel: whole(inside=True, affects=False, answers=False), proper_part(inside=True, affects=False, answers=False), outsider_candidate(inside=False, affects=False, answers=True)
+  Whole itself answers (stronger optional reading): sat; negation: sat
+    Countermodel: whole(inside=True, affects=False, answers=False), proper_part(inside=True, affects=False, answers=True), outsider_candidate(inside=False, affects=False, answers=False)
+Causal closure=False, reference closure=True, no gaps=False: premises sat
+  Internal answer exists: sat; negation: sat
+    Countermodel: whole(inside=True, affects=False, answers=False), proper_part(inside=True, affects=False, answers=False), outsider_candidate(inside=False, affects=False, answers=False)
+  Whole itself answers (stronger optional reading): sat; negation: sat
+    Countermodel: whole(inside=True, affects=False, answers=False), proper_part(inside=True, affects=False, answers=False), outsider_candidate(inside=False, affects=False, answers=False)
+Causal closure=False, reference closure=True, no gaps=True: premises sat
+  Internal answer exists: sat; negation: unsat
+  Whole itself answers (stronger optional reading): sat; negation: sat
+    Countermodel: whole(inside=True, affects=False, answers=False), proper_part(inside=True, affects=False, answers=True), outsider_candidate(inside=False, affects=False, answers=False)
+Causal closure=True, reference closure=False, no gaps=False: premises sat
+  Internal answer exists: sat; negation: sat
+    Countermodel: whole(inside=True, affects=False, answers=False), proper_part(inside=True, affects=False, answers=False), outsider_candidate(inside=False, affects=False, answers=False)
+  Whole itself answers (stronger optional reading): sat; negation: sat
+    Countermodel: whole(inside=True, affects=False, answers=False), proper_part(inside=True, affects=False, answers=False), outsider_candidate(inside=False, affects=False, answers=False)
+Causal closure=True, reference closure=False, no gaps=True: premises sat
+  Internal answer exists: sat; negation: sat
+    Countermodel: whole(inside=True, affects=False, answers=False), proper_part(inside=True, affects=False, answers=False), outsider_candidate(inside=False, affects=False, answers=True)
+  Whole itself answers (stronger optional reading): sat; negation: sat
+    Countermodel: whole(inside=True, affects=False, answers=False), proper_part(inside=True, affects=False, answers=True), outsider_candidate(inside=False, affects=False, answers=False)
+Causal closure=True, reference closure=True, no gaps=False: premises sat
+  Internal answer exists: sat; negation: sat
+    Countermodel: whole(inside=True, affects=False, answers=False), proper_part(inside=True, affects=False, answers=False), outsider_candidate(inside=False, affects=False, answers=False)
+  Whole itself answers (stronger optional reading): sat; negation: sat
+    Countermodel: whole(inside=True, affects=False, answers=False), proper_part(inside=True, affects=False, answers=False), outsider_candidate(inside=False, affects=False, answers=False)
+Causal closure=True, reference closure=True, no gaps=True: premises sat
+  Internal answer exists: sat; negation: unsat
+  Whole itself answers (stronger optional reading): sat; negation: sat
+    Countermodel: whole(inside=True, affects=False, answers=False), proper_part(inside=True, affects=False, answers=True), outsider_candidate(inside=False, affects=False, answers=False)
+Verified all 8 premise sets and both readings in the three-ground model.
+
+== baseline/earlier/ctmu_premises.py ==
+cvc5 proposed (and (=> externalExplanation externalInfluence) someExplanation)
+Z3 confirmed the cvc5 condition is consistent and sufficient.
+A = Reality has some explanation.
+B = An external explanation implies external influence.
+C = External influence implies an external explanation.
+Extra premises | Possible values for an internal explanation
+none           | true or false
+A              | true or false
+B              | true or false
+C              | true or false
+A, B           | true only
+A, C           | true or false
+B, C           | true or false
+A, B, C        | true only
+Minimal sufficient subsets among these choices: [['A', 'B']]
+
+== Prolog demo and checks ==
+Same goal, different resources
+  Pantry stocked. Plan [open_pantry,eat_at_home]. Effort 2.
+  Pantry empty. Plan [walk_to_cafe,order_and_eat]. Effort 5.
+Closure and the extra rule that explanations exert influence
+  Active no, inactive no, outsider no. Internal explanation? no
+  Active yes, inactive no, outsider no. Internal explanation? yes
+Symmetric connection with one-way causation
+  A causes B? no. B causes A? yes.
+  A causes B? yes. B causes A? no.
+Is a recognizing quantum conscious?
+  omit the extra rule. Conscious? no.
+  omit the extra rule. Conscious? yes.
+  require the extra rule. Conscious? yes.
+
+PASS. 14 Lean files, four Python programs and the Prolog checks.

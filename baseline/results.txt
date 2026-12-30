@@ -1,0 +1,54 @@
+Lean (version 4.15.0, x86_64-unknown-linux-gnu, commit 11651562caae, Release)
+'CTMU.Pilot.Account.internal_of_no_gaps' does not depend on any axioms
+'CTMU.Pilot.Account.equivalence' does not depend on any axioms
+'CTMU.Pilot.closure_without_answer' does not depend on any axioms
+'CTMU.Pilot.answers_without_localization' does not depend on any axioms
+'CTMU.Pilot.part_suffices' does not depend on any axioms
+'CTMU.Pilot.whole_also_possible' does not depend on any axioms
+'Essence.empty_essence' does not depend on any axioms
+'Essence.scott_blocks_empty' does not depend on any axioms
+'Essence.conditional_modal_collapse' does not depend on any axioms
+'Essence.manuscript_contradiction' does not depend on any axioms
+'Scott.necessary_existence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scott.modal_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scott.one_world_model' does not depend on any axioms
+Z3 5.5.0
+Causal closure=False, reference closure=False, no gaps=False: premises sat
+  Internal answer exists: sat; negation: sat
+    Countermodel: whole(inside=True, affects=False, answers=False), proper_part(inside=True, affects=False, answers=False), outsider_candidate(inside=False, affects=False, answers=False)
+  Whole itself answers (stronger optional reading): sat; negation: sat
+    Countermodel: whole(inside=True, affects=False, answers=False), proper_part(inside=True, affects=False, answers=False), outsider_candidate(inside=False, affects=False, answers=False)
+Causal closure=False, reference closure=False, no gaps=True: premises sat
+  Internal answer exists: sat; negation: sat
+    Countermodel: whole(inside=True, affects=False, answers=False), proper_part(inside=True, affects=False, answers=False), outsider_candidate(inside=False, affects=False, answers=True)
+  Whole itself answers (stronger optional reading): sat; negation: sat
+    Countermodel: whole(inside=True, affects=False, answers=False), proper_part(inside=True, affects=False, answers=True), outsider_candidate(inside=False, affects=False, answers=False)
+Causal closure=False, reference closure=True, no gaps=False: premises sat
+  Internal answer exists: sat; negation: sat
+    Countermodel: whole(inside=True, affects=False, answers=False), proper_part(inside=True, affects=False, answers=False), outsider_candidate(inside=False, affects=False, answers=False)
+  Whole itself answers (stronger optional reading): sat; negation: sat
+    Countermodel: whole(inside=True, affects=False, answers=False), proper_part(inside=True, affects=False, answers=False), outsider_candidate(inside=False, affects=False, answers=False)
+Causal closure=False, reference closure=True, no gaps=True: premises sat
+  Internal answer exists: sat; negation: unsat
+  Whole itself answers (stronger optional reading): sat; negation: sat
+    Countermodel: whole(inside=True, affects=False, answers=False), proper_part(inside=True, affects=False, answers=True), outsider_candidate(inside=False, affects=False, answers=False)
+Causal closure=True, reference closure=False, no gaps=False: premises sat
+  Internal answer exists: sat; negation: sat
+    Countermodel: whole(inside=True, affects=False, answers=False), proper_part(inside=True, affects=False, answers=False), outsider_candidate(inside=False, affects=False, answers=False)
+  Whole itself answers (stronger optional reading): sat; negation: sat
+    Countermodel: whole(inside=True, affects=False, answers=False), proper_part(inside=True, affects=False, answers=False), outsider_candidate(inside=False, affects=False, answers=False)
+Causal closure=True, reference closure=False, no gaps=True: premises sat
+  Internal answer exists: sat; negation: sat
+    Countermodel: whole(inside=True, affects=False, answers=False), proper_part(inside=True, affects=False, answers=False), outsider_candidate(inside=False, affects=False, answers=True)
+  Whole itself answers (stronger optional reading): sat; negation: sat
+    Countermodel: whole(inside=True, affects=False, answers=False), proper_part(inside=True, affects=False, answers=True), outsider_candidate(inside=False, affects=False, answers=False)
+Causal closure=True, reference closure=True, no gaps=False: premises sat
+  Internal answer exists: sat; negation: sat
+    Countermodel: whole(inside=True, affects=False, answers=False), proper_part(inside=True, affects=False, answers=False), outsider_candidate(inside=False, affects=False, answers=False)
+  Whole itself answers (stronger optional reading): sat; negation: sat
+    Countermodel: whole(inside=True, affects=False, answers=False), proper_part(inside=True, affects=False, answers=False), outsider_candidate(inside=False, affects=False, answers=False)
+Causal closure=True, reference closure=True, no gaps=True: premises sat
+  Internal answer exists: sat; negation: unsat
+  Whole itself answers (stronger optional reading): sat; negation: sat
+    Countermodel: whole(inside=True, affects=False, answers=False), proper_part(inside=True, affects=False, answers=True), outsider_candidate(inside=False, affects=False, answers=False)
+Verified all 8 premise sets and both readings in the three-ground model.

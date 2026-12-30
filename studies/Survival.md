@@ -1,0 +1,11 @@
+# Who returns if the history survives?
+
+**A preserved record leaves individual survival undecided.** In the interview, Langan describes the possibility of another body and distinguishes global retention from retrieval [at 1:25:11–1:26:45](https://www.youtube.com/watch?v=N-bRM1kYuNA&t=5111s). He describes a shared higher identity and possible severance [at 2:18:56–2:20:31](https://www.youtube.com/watch?v=N-bRM1kYuNA&t=8336s), then discusses the site needed for memory [at 3:16:19–3:18:07](https://www.youtube.com/watch?v=N-bRM1kYuNA&t=11779s). The test respects his qualification about time by comparing two stages without assigning a duration between them.
+
+[Survival.lean](Survival.lean) separates individual identity, shared global identity, archived records and local recall. Its examples have two earlier people with distinct histories and two later bodies. Everyone shares the same global identity. Both histories remain archived. We assume that two distinct bodies at the same stage bear distinct individual identities, so one person cannot return in both. A theory allowing a person to branch would need another criterion of persistence.
+
+**The copying test.** Both later bodies recall exactly the first person's recorded history. The first person could correspond to either body, with the other person occupying the remaining body. Both assignments fit even if every later person must be a returnee. Without that assumption, two entirely new individuals fit the same records (`copied_history`). Matching recall is a test of what the evidence would establish. Langan need not identify people by memory.
+
+**What would fix the match?** Suppose independent evidence establishes that both later people have earlier identities in this group. A separate rule of continuity rules out the first person as the origin of the second body. The second person must then occupy that body. Nonbranching forces the first person into the remaining body. This proof works with no retrieved memories (`silent_tracking`). Remove the guarantee that the later people are returnees and the same evidence permits no survivors at all (`no_retrieval`).
+
+These are consistent assignments under explicit assumptions. The exercise supplies no transfer mechanism or empirical evidence for reincarnation. Lean 4.15.0 checked all eleven printed results without Lean axiom dependencies.

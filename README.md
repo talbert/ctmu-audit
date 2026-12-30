@@ -1,2 +1,53 @@
-# ctmu-audit
-Formal tests of arguments from Christopher Langan’s CTMU using Lean, Z3, cvc5 and SWI-Prolog.
+# CTMU Audit
+
+[Read the report](CTMU-Findings.pdf) · [Verification log](verification.txt) · [Licenses](LICENSE.md)
+
+This project examines arguments from Christopher Langan’s Cognitive-Theoretic Model of the Universe using Lean, Z3, cvc5 and SWI-Prolog. It draws on his publications and [Curt Jaimungal’s interview](https://www.youtube.com/watch?v=N-bRM1kYuNA). AI agents helped research, write and test the reconstructions.
+
+## Does a closed reality explain itself?
+
+**The tested arguments do not establish that it does.** Closure places restrictions on where an explanation could come from. Langan explicitly requires every meaningful question about essential structure to have an answer. That requirement establishes existence in the first reconstruction. Even a complete system of internal explanations can select a part when asked to explain the whole.
+
+The studies below give the precise readings, counterexamples and alternative assumptions. [sources.json](sources.json) lists source locations. The [later source notes](studies/later_sources.md) distinguish the research papers, author commentary and interviews. The four original pilot studies and prior exercises are in [baseline](baseline/README.md). Primary texts remain with their publishers.
+
+## Which claims did we test?
+
+The numbers in the first column denote the research phases. C1 through C5 are the argument identifiers carried forward from the pilot. Each test isolates one implication. Their assumptions differ. Their models are not one joint interpretation of the complete theory.
+
+| Phase | Claim and evidence | Main result |
+| --- | --- | --- |
+| 0 | [Primary sources](sources.json) and [claim map](studies/later_sources.md) | The interview is an entry point. The papers give stronger formulations. |
+| 1 | C1. [Causal and reference closure](baseline/Closure.lean), [premise tests](baseline/check_map.py) | The location of answers and their existence are separate issues. |
+| 2 | C2–C3. [Metaphysical Autology Principle and regress](studies/C2-C3.md), [review](studies/IndependentReview.md), [sufficient conditions](studies/Grounding.lean) | Transfer needs coverage. Progress needs a termination argument. Both can be formalized. |
+| 3 | [Representation and update](studies/SelfModel.lean), [explanation](studies/Operators.md) | Exact representation preserves finite updates. Actual processing needs an implementation. |
+| 4 | C4. [Mind Equals Reality, functional consciousness and experience](studies/Analyst.md) | Shared structure and local subjects do not settle whether the system has a unified felt perspective. |
+| 5 | [Multiplex Unity](studies/Unity.lean), [identity](studies/Survival.md) | Fixed agreeing local descriptions combine. Separate pairwise solutions can fail. |
+| 6 | [Law, utility and local choice](studies/Choice.md), [planning and causation](baseline/earlier/CTMU.lean) | Even two optimal histories can coexist with a locally forced command. Backward planning alone establishes no backward influence. |
+| 7 | C5. [Global operator and deity](studies/Operators.md), [fixed points](studies/Ultimate.lean) | Under the unique containment assumption, the proposed ultimate witness exists exactly when explanation fixes the whole. |
+| 8 | [Ethics](studies/Ethics.md), [survival](studies/Survival.md) | A preferred history can contain a cost. Preserving the record does not uniquely identify a survivor. |
+| 9 | [Cosmological scaling](studies/Scale.md) | One precise conditional prediction for finite increases. No numerical Λ inferred or observational data fitted. |
+
+The [comparison with Scott](baseline/ScottA3.lean) is separate. With fixed domains, symmetric accessibility and A1, A2, A4 and A5 at every world, A3 and the necessary instantiation of Godlikeness are equivalent. The three-individual majority example shows the remaining four postulates allow the conclusion to fail. No premise migrates from Scott into the CTMU.
+
+## Reproduce the evidence
+
+Run these commands at the repository root. This checkout includes the research files referred to in the report as CTMU-Research.zip.
+
+Tested with Python 3.12.16, Lean 4.15.0, Z3 5.5.0, cvc5 1.5.0 and SWI-Prolog 9.2.9. Install Lean and SWI-Prolog on the path. With elan the toolchain file selects the Lean release. No Mathlib or paper downloads are needed. The two Python packages are pinned to the tested builds for Linux x86-64. Other platforms or versions may need compatible wheels.
+
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+python verify.py
+```
+
+The complete run is in [verification.txt](verification.txt). The runner also accepts absolute executable paths via LEAN and SWIPL. To check the central Lean results by themselves, run `lean studies/Distinctions.lean` and `lean studies/Ultimate.lean`. For an interactive query, run `swipl -s baseline/earlier/ctmu.pl` and enter `meal(empty, Plan, Cost).`
+
+**Reading the output.** In the challenge table, the three solver columns mean premises alone, premises plus the proposed conclusion, and premises plus its negation. A countermodel matters only if it satisfies the premises. UNSAT is restricted to the chosen encoding and bounds. Lean proves statements over the types specified in each file. The names in its axiom reports are logical dependencies. Philosophical premises are often ordinary theorem parameters and do not appear there.
+
+The independent review uses a distinct finite encoding. Its four questions, three internal grounds plus one excluded candidate, two sample times and all-pairs-between-distinct-terms test differ from the Lean examples. C3’s graph search counts support edges at a self-explaining node, whereas Lean stops reducing there. The arguments overlap without relying on identical witnesses. The four Python programs, Prolog examples and Lean proofs are self-contained. [AGENTS.md](AGENTS.md) records how to continue.
+
+## Reuse
+
+The original code is available under MIT and the original prose and illustrations under CC BY-SA 4.0. See [LICENSE.md](LICENSE.md) for scope, attribution and third-party notices.
