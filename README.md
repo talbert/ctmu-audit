@@ -4,6 +4,8 @@
 
 This project examines arguments from Christopher Langan’s Cognitive-Theoretic Model of the Universe using Lean, Z3, cvc5 and SWI-Prolog. It draws on his publications and [Curt Jaimungal’s interview](https://www.youtube.com/watch?v=N-bRM1kYuNA). AI agents helped research, write and test the reconstructions.
 
+**[Audit goals and open questions](GOALS.md)** · [Phase template](PHASE_TEMPLATE.md) · [Instructions for continuing](AGENTS.md)
+
 ## What can an observer inside the system learn?
 
 **One question, repeated at most four times, can reveal the hidden result.** Start at a known 1 or 2. Each time you act, the system changes or keeps its state. From the second move onward ask whether you are back where you were two moves ago. With a choice of all three actions, five moves suffice to determine what action 0 would do to state 0 across all 36 rules. Start at 0 and ten pairs remain indistinguishable even with every within-run comparison. Adding the reciprocal self-test from phase 12 as a premise removes those ambiguities.

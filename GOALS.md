@@ -1,0 +1,43 @@
+# What the CTMU audit is trying to establish
+
+**Which of Christopher Langan’s conclusions follow from premises he independently defends?** Identify what he defines, what he assumes, what he derives and what evidence could distinguish his account from alternatives. Apply the same standard to a defense and a criticism.
+
+The central unresolved question is whether closure can support a derivation of self-explanation without already requiring an adequate explanation. Further claims about consciousness and God each need their own argument.
+
+## Before choosing the next experiment
+
+Name the passage, the inference and the current verdict. Finish these sentences before looking at new results.
+
+- If the proposed implication holds, our assessment of ___ changes because ___.
+- If a counterexample survives the strongest supported reading, our assessment of ___ changes because ___.
+
+If neither answer bears on a sourced claim, record the idea as exploratory and return to the missing argument. A new theorem, a larger model or another tool is useful when it resolves an ambiguity, tests an assumption or checks a consequential result independently. None by itself advances a verdict about the CTMU.
+
+## Questions to keep in view
+
+These are separate tests. Combining their conclusions requires compatible definitions, domains and premises. The links give the relevant readings and evidence.
+
+| Question | What the audit has established so far | What could change the assessment? |
+| --- | --- | --- |
+| [C1. Closure](baseline/README.md) | Confining possible grounds to reality leaves open whether a ground exists. | Derive existence for a question in scope without presupposing an answer. |
+| [C2–C3. Completeness and regress](studies/C2-C3.md) | Stable distinctions can coexist with a gap. Transferring an answer requires a sound path. Termination is a separate issue. | Justify the starting answers, coverage and stopping condition from the theory. |
+| [Self-explanation](studies/ExplanationSources.md) | [Phase 10](studies/Explanation.md) separates an adequate whole, an indispensable whole and a rule that selects the whole. | Show why the whole explains its own existence. If using E(L) = L, justify what E returns and why it counts as adequate. |
+| [C4. Consciousness](studies/Analyst.md) | The tested functional accounts of recognition leave a unified subjective perspective open. | Identify which sense of consciousness is claimed and justify any move from local processing to experience of the whole. |
+| [C5. God](studies/Operators.md) | Under unique containment, the proposed common fixed point exists exactly when E fixes the whole. That formal witness alone leaves divine attributes open. | Defend the fixed point independently and derive each attributed property, distinguishing a definition from an existence claim. |
+| [Choice and self-identification](studies/TelicSources.md) | [Phases 11](studies/Telic.md) and [12](studies/IdentificationTests.md) exhibit rules that agree on selection or recognition and disagree on self-application. | Find a textual reason to require the disputed result or to exclude the rivals. Check whether the new condition assumes that result. |
+| [Observable consequences](studies/ObserverSources.md) | [Phase 13](studies/Observability.md) identifies exactly what some finite observers can distinguish. The physical interpretation remains open. | Specify an accessible preparation, intervention and reading, then derive different predictions under competing accounts. |
+
+Follow the [phase index](README.md#which-claims-did-we-test) for other applications. Keep the [Gödel–Scott comparison](baseline/README.md#gödel-and-scott-as-a-comparison-case) separate. It calibrates how to test premises and contributes no premises to the CTMU.
+
+## Give four separate judgments
+
+1. **Source fidelity.** Which parts are stated by Langan, which are plausible interpretations and which did we add? Cite a page, equation or timestamp. Give the strongest supported rival reading.
+2. **Mathematical validity.** State the exact implication, domain and assumptions. Check consistency and seek a countermodel. Distinguish an unrestricted proof from a bounded search or an inconclusive run.
+3. **Philosophical justification.** Which premises have independent reasons? Remove or weaken each decisive premise. With the others fixed, try proving the premise back from the conclusion. Equivalence locates a burden of justification. It does not by itself establish circular reasoning.
+4. **Empirical adequacy.** Which accessible observation would favor one account over another? If the claim is purely logical, say so. If a physical claim lacks a measurement procedure or prediction, state exactly what is missing.
+
+## Example of the boundary
+
+In [phase 13](studies/Observability.md), five moves can settle one hidden entry among 36 tables under a particular preparation and comparison procedure. The [source analysis](studies/ObserverSources.md) supports investigating participant-directed measurement. The audit supplied the tables, calibration and detector. The result changed our assessment of the need to reuse an output as an action in that model. It left the case for cosmic self-explanation unchanged.
+
+Use the [phase template](PHASE_TEMPLATE.md) to record what changed. The current handoff lives in [AGENTS.md](AGENTS.md).
