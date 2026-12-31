@@ -1,10 +1,16 @@
 # CTMU Audit
 
-[Phase 26 report](CTMU-Enforcement.pdf) · [Phase 25 report](CTMU-Boundaries.pdf) · [Phase 24 report](CTMU-Value.pdf) · [Phase 23 report](CTMU-Authorship.pdf) · [Phase 22 report](CTMU-Foreknowledge.pdf) · [Phase 21 report](CTMU-Perspective.pdf) · [Phase 20 report](CTMU-Existence.pdf) · [Phase 19 report](CTMU-Invariance.pdf) · [Phase 18 report](CTMU-Life.pdf) · [Phase 17 report](CTMU-Utility.pdf) · [Phase 16 report](CTMU-Selection.pdf) · [Phase 15 report](CTMU-Denial.pdf) · [Phase 14 report](CTMU-Participation.pdf) · [Phase 13 report](CTMU-Observability.pdf) · [Phase 12 report](CTMU-Identification.pdf) · [Phase 11 report](CTMU-Telic.pdf) · [Phase 10 report](CTMU-Explanation.pdf) · [Original report](CTMU-Findings.pdf) · [Verification log](verification.txt) · [Licenses](LICENSE.md)
+[Phase 27 report](CTMU-Reflection.pdf) · [Phase 26 report](CTMU-Enforcement.pdf) · [Phase 25 report](CTMU-Boundaries.pdf) · [Phase 24 report](CTMU-Value.pdf) · [Phase 23 report](CTMU-Authorship.pdf) · [Phase 22 report](CTMU-Foreknowledge.pdf) · [Phase 21 report](CTMU-Perspective.pdf) · [Phase 20 report](CTMU-Existence.pdf) · [Phase 19 report](CTMU-Invariance.pdf) · [Phase 18 report](CTMU-Life.pdf) · [Phase 17 report](CTMU-Utility.pdf) · [Phase 16 report](CTMU-Selection.pdf) · [Phase 15 report](CTMU-Denial.pdf) · [Phase 14 report](CTMU-Participation.pdf) · [Phase 13 report](CTMU-Observability.pdf) · [Phase 12 report](CTMU-Identification.pdf) · [Phase 11 report](CTMU-Telic.pdf) · [Phase 10 report](CTMU-Explanation.pdf) · [Original report](CTMU-Findings.pdf) · [Verification log](verification.txt) · [Licenses](LICENSE.md)
 
 This project examines arguments from Christopher Langan’s Cognitive-Theoretic Model of the Universe using Lean, Z3, cvc5 and SWI-Prolog. It draws on his publications and [Curt Jaimungal’s interview](https://www.youtube.com/watch?v=N-bRM1kYuNA). AI agents helped research, write and test the reconstructions.
 
 **[Audit goals and open questions](GOALS.md)** · [Phase template](PHASE_TEMPLATE.md) · [Instructions for continuing](AGENTS.md)
+
+## Can a system answer questions about itself?
+
+[Phase 27](studies/Reflection.md) tests Langan’s reply about generating new axioms. Ask a system **“Will you go on forever without answering YES to this question?”** Any YES would make the claim false. If the system issues only correct affirmations, the claim is therefore true and goes unconfirmed.
+
+Allow revisions and a surprising answer works. Start with YES. Once a YES has been observed, switch to NO forever. The first answer is wrong about the system itself. The final answer is right. The [four-page report](CTMU-Reflection.pdf) explains the proof, what changes for questions about convergence, and why a universe that knows its own state might never require this kind of certificate.
 
 ## Does one rule need one enforcer?
 
@@ -143,6 +149,7 @@ The numbers in the first column denote the research phases. C1 through C5 are th
 | 24 | [Value and self-causation](studies/Value.md), [proof](studies/Value.lean) | A gain without losses forces agreement under responsive rankings. Even successful calibration leaves the cause of the whole process open. |
 | 25 | [Stable distinctions and causal regress](studies/Boundaries.md), [proof](studies/Boundaries.lean) | A recurrent rule need never recur as the same causal individual. Universal reach plus an incoming cause forces a loop through the operator. |
 | 26 | [Who enforces the rule?](studies/Enforcement.md), [proof](studies/Enforcement.lean) | Some tasks require joint information. A shared record can make the check possible while leaving its production unexplained. |
+| 27 | [Self-knowledge and growing theories](studies/Reflection.md), [proof](studies/Reflection.lean) | A revising observer can get every silence question right in the limit, even its own. Sound irreversible answers face a sharper limit. |
 
 The [comparison with Scott](baseline/ScottA3.lean) is separate. With fixed domains, symmetric accessibility and A1, A2, A4 and A5 at every world, A3 and the necessary instantiation of Godlikeness are equivalent. The three-individual majority example shows the remaining four postulates allow the conclusion to fail. No premise migrates from Scott into the CTMU.
 
@@ -163,7 +170,9 @@ The complete run is in [verification.txt](verification.txt). The runner also acc
 
 **Reading the output.** In the challenge table, the three solver columns mean premises alone, premises plus the proposed conclusion, and premises plus its negation. A countermodel matters only if it satisfies the premises. UNSAT is restricted to the chosen encoding and bounds. Lean proves statements over the types specified in each file. The names in its axiom reports are logical dependencies. Philosophical premises are often ordinary theorem parameters and do not appear there.
 
-The independent review uses a distinct finite encoding. Its four questions, three internal grounds plus one excluded candidate, two sample times and all-pairs-between-distinct-terms test differ from the Lean examples. C3’s graph search counts support edges at a self-explaining node, whereas Lean stops reducing there. The arguments overlap without relying on identical witnesses. The twenty-six Python programs, Prolog examples and Lean proofs require no source downloads after installing the listed tools and dependencies.
+The independent review uses a distinct finite encoding. Its four questions, three internal grounds plus one excluded candidate, two sample times and all-pairs-between-distinct-terms test differ from the Lean examples. C3’s graph search counts support edges at a self-explaining node, whereas Lean stops reducing there. The arguments overlap without relying on identical witnesses. The twenty-seven Python programs, Prolog examples and Lean proofs require no source downloads after installing the listed tools and dependencies.
+
+Phase 27 adds 21 Lean theorem declarations. The [phase 27 commands](studies/Reflection.md#reproduce) include [checks](studies/reflection_check.py) of square relations through size four and 4,096 pairs of ultimately periodic histories. The [phase 26 snapshot](https://github.com/talbert/ctmu-audit/tree/0b24953eb9378f65964c556aebd4b27b32011756) preserves its log.
 
 Phase 26 adds 16 Lean theorem declarations. The [phase 26 commands](studies/Enforcement.md#reproduce) include an [enumeration](studies/enforcement_check.py) of 3,600 combinations of site views and rules. The [phase 25 snapshot](https://github.com/talbert/ctmu-audit/tree/b217bb51b25c3e08d8ee8ddad3c70370e652af12) preserves its log.
 

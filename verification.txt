@@ -376,6 +376,29 @@ swi(9,2,9,[])
 'CTMU.Priority.shared_role' depends on axioms: [propext]
 'CTMU.Priority.separated_case' depends on axioms: [propext]
 
+== studies/Reflection.lean ==
+'Reflection.omitted' does not depend on any axioms
+'Reflection.gap' does not depend on any axioms
+'Reflection.supplied' does not depend on any axioms
+'Reflection.stacked_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reflection.collective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reflection.restricted' does not depend on any axioms
+'Reflection.earlier' depends on axioms: [propext]
+'Reflection.later' depends on axioms: [propext]
+'Reflection.unanswered' does not depend on any axioms
+'Reflection.growing' does not depend on any axioms
+'Reflection.higher' does not depend on any axioms
+'Reflection.settles_yes' depends on axioms: [propext]
+'Reflection.settles_no' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reflection.certificate_iff' does not depend on any axioms
+'Reflection.no_cutoff' does not depend on any axioms
+'Reflection.all_cutoffs' does not depend on any axioms
+'Reflection.shift' does not depend on any axioms
+'Reflection.self_delay' depends on axioms: [propext]
+'Reflection.preserves' does not depend on any axioms
+'Reflection.monitor' depends on axioms: [propext]
+'Reflection.converges' depends on axioms: [propext, Classical.choice, Quot.sound]
+
 == studies/Regress.lean ==
 'CTMU.C3.Scheme.progress_iff' does not depend on any axioms
 'CTMU.C3.Scheme.ends_are_self' does not depend on any axioms
@@ -1017,6 +1040,14 @@ Local pairs surviving supplier pruning: 4 3 2 1 | sensitive links: LS SL SS
 Pairs realizing all rules directly, directly with neither view injective, with two values: 35 6 113
 64 coordinate pairs. Minimum shared values for parity (3 separate bits) and equality (two ternary views): 4 3
 
+== studies/reflection_check.py ==
+Square relations covering all targets by intersections, sizes 1-4: [1, 2, 6, 24]
+64 encodings. Silent, steady YES, steady NO, oscillating: 4 15 15 34
+All earlier cutoffs correct at stages 0-8. Delayed monitor converged on all traces. Encodings with a mistaken provisional YES: 60
+One self-trace, YES then NO forever. Matching encodings: 3
+4096 pairs. Exact silence certificates, correct settled answers: 480 960
+Pairs matching emission, matching settled YES: 3616 2626 | correct under corresponding match: 0, 0
+
 == Prolog demo and checks ==
 Same goal, different resources
   Pantry stocked. Plan [open_pantry,eat_at_home]. Effort 2.
@@ -1032,4 +1063,4 @@ Is a recognizing quantum conscious?
   omit the extra rule. Conscious? yes.
   require the extra rule. Conscious? yes.
 
-PASS. 48 Lean files, 26 Python programs and the Prolog checks.
+PASS. 49 Lean files, 27 Python programs and the Prolog checks.
