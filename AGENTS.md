@@ -8,11 +8,13 @@ Name a sourced claim and explain how each possible outcome could change the curr
 
 Read the relevant source notes and prior study. Reproduce the baseline with `python verify.py` using the setup in the README. Choose tools for the inference under test. The verification log identifies which tools ran. Isabelle/HOL, Alloy, TLA+, clingo and probabilistic model checkers remain options for independent work. Distinguish external references from tools run on this repository.
 
-## Proposed next investigation after phase 25
+## Proposed next investigation after phase 26
 
-**Does universal conformity imply one active enforcer?** [Phase 25](studies/Boundaries.md) distinguishes a common rule, an enduring operator and a return to the same causal individual. It grants a shared syntax. A single operator reaching every other individual lies on a causal loop exactly when it has an incoming cause. The missing argument is why stable recognition requires that operator.
+**Can an expanding language recognize the truths it needs?** Compare [2017, E.2, p. 322](https://cosmosandhistory.org/index.php/journal/article/download/618/1040/2741#page=10), [2018, pp. 217 and 225](https://cosmosandhistory.org/index.php/journal/article/download/740/1214/3174#page=11), [2020, p. 478](https://cosmosandhistory.org/index.php/journal/article/download/867/1477/3748#page=13) and [the interview at 3:25:34](https://www.youtube.com/watch?v=N-bRM1kYuNA&t=12334s). Grant that new axioms may be generated and self-negation restricted. Separate truth in a metalanguage, recognition by a represented process and an adequate explanation. Check whether the text requires the diagonal questions before applying a limit. Stop if stronger truth coverage is an added premise.
 
-Compare Langan’s [2017 active reading and E.2, pp. 317 and 321–322](https://cosmosandhistory.org/index.php/journal/article/download/618/1040/2741#page=5), [Cheating the Millennium, note 38](https://megafoundation.substack.com/p/cheating-the-millennium-the-mounting), [2019, pp. 289–290](https://cosmosandhistory.org/index.php/journal/article/download/788/1422/3615#page=25) and [2020, E.11, p. 483](https://cosmosandhistory.org/index.php/journal/article/download/867/1477/3748#page=18). Check for an independent argument excluding distributed compliance. Keep a joint constraint separate from productive influence in both directions. If one coordinator is part of the assumed ontology or depends on explanatory completeness, record the dependency with [Phase 20](studies/Existence.md) and stop. More networks with repeating rules will not answer this question.
+[Phase 26](studies/Enforcement.md) shows exactly when independent checks suffice and what a shared record can buy. Some tasks require coordination. A common record can contain the entire solution. The existence of one agent influencing all its suppliers remains a separate premise. Reopen only for an argument making that agency necessary.
+
+[Phase 25](studies/Boundaries.md) distinguishes recurring rules from recurring causes. If one causal individual influences all others and itself has a cause, it lies on a causal loop.
 
 [Phase 24](studies/Value.md) grants internal evaluation and distinguishes order among events from a cause for the process existing. More rankings cannot supply that cause.
 

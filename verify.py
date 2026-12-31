@@ -58,6 +58,7 @@ def main():
         "studies/authorship_check.py",
         "studies/value_check.py",
         "studies/boundaries_check.py",
+        "studies/enforcement_check.py",
     )
     for path in programs:
         run([sys.executable, path], path)

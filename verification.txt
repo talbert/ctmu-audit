@@ -108,6 +108,24 @@ swi(9,2,9,[])
 'CTMU.C2.complete_without_base_paths' does not depend on any axioms
 'CTMU.C2.complete_not_fixed' does not depend on any axioms
 
+== studies/Enforcement.lean ==
+'Enforcement.uniform_iff' does not depend on any axioms
+'Enforcement.tagged' does not depend on any axioms
+'Enforcement.uniform_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Enforcement.exact_iff' does not depend on any axioms
+'Enforcement.all_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Enforcement.coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Enforcement.cover_iff' depends on axioms: [Classical.choice]
+'Enforcement.shared_iff' does not depend on any axioms
+'Enforcement.all_shared' does not depend on any axioms
+'Enforcement.separate' does not depend on any axioms
+'Enforcement.collapse' does not depend on any axioms
+'Enforcement.broadcast_iff' does not depend on any axioms
+'Enforcement.no_direct_agreement' does not depend on any axioms
+'Enforcement.record_size' depends on axioms: [Classical.choice]
+'Enforcement.either_sends' does not depend on any axioms
+'Enforcement.distributed' depends on axioms: [propext, Classical.choice, Quot.sound]
+
 == studies/Ethics.lean ==
 'CTMU.Ethics.invalid_bundle' does not depend on any axioms
 'CTMU.Ethics.optimum_contains_loss' depends on axioms: [propext]
@@ -994,6 +1012,11 @@ Binary cases separating all three roles at depths 0 through 4: 0 1788 1896 1896 
 Two-way role graphs on four occurrences, acyclic, all copies supplied, all supplied with a cycle: 225 48 81 81
 Local pairs surviving supplier pruning: 4 3 2 1 | sensitive links: LS SL SS
 
+== studies/enforcement_check.py ==
+225 ordered pairs of views x 16 rules. Direct, two values: 2326 2614
+Pairs realizing all rules directly, directly with neither view injective, with two values: 35 6 113
+64 coordinate pairs. Minimum shared values for parity (3 separate bits) and equality (two ternary views): 4 3
+
 == Prolog demo and checks ==
 Same goal, different resources
   Pantry stocked. Plan [open_pantry,eat_at_home]. Effort 2.
@@ -1009,4 +1032,4 @@ Is a recognizing quantum conscious?
   omit the extra rule. Conscious? yes.
   require the extra rule. Conscious? yes.
 
-PASS. 47 Lean files, 25 Python programs and the Prolog checks.
+PASS. 48 Lean files, 26 Python programs and the Prolog checks.
