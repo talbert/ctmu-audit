@@ -1,10 +1,16 @@
 # CTMU Audit
 
-[Phase 23 report](CTMU-Authorship.pdf) · [Phase 22 report](CTMU-Foreknowledge.pdf) · [Phase 21 report](CTMU-Perspective.pdf) · [Phase 20 report](CTMU-Existence.pdf) · [Phase 19 report](CTMU-Invariance.pdf) · [Phase 18 report](CTMU-Life.pdf) · [Phase 17 report](CTMU-Utility.pdf) · [Phase 16 report](CTMU-Selection.pdf) · [Phase 15 report](CTMU-Denial.pdf) · [Phase 14 report](CTMU-Participation.pdf) · [Phase 13 report](CTMU-Observability.pdf) · [Phase 12 report](CTMU-Identification.pdf) · [Phase 11 report](CTMU-Telic.pdf) · [Phase 10 report](CTMU-Explanation.pdf) · [Original report](CTMU-Findings.pdf) · [Verification log](verification.txt) · [Licenses](LICENSE.md)
+[Phase 24 report](CTMU-Value.pdf) · [Phase 23 report](CTMU-Authorship.pdf) · [Phase 22 report](CTMU-Foreknowledge.pdf) · [Phase 21 report](CTMU-Perspective.pdf) · [Phase 20 report](CTMU-Existence.pdf) · [Phase 19 report](CTMU-Invariance.pdf) · [Phase 18 report](CTMU-Life.pdf) · [Phase 17 report](CTMU-Utility.pdf) · [Phase 16 report](CTMU-Selection.pdf) · [Phase 15 report](CTMU-Denial.pdf) · [Phase 14 report](CTMU-Participation.pdf) · [Phase 13 report](CTMU-Observability.pdf) · [Phase 12 report](CTMU-Identification.pdf) · [Phase 11 report](CTMU-Telic.pdf) · [Phase 10 report](CTMU-Explanation.pdf) · [Original report](CTMU-Findings.pdf) · [Verification log](verification.txt) · [Licenses](LICENSE.md)
 
 This project examines arguments from Christopher Langan’s Cognitive-Theoretic Model of the Universe using Lean, Z3, cvc5 and SWI-Prolog. It draws on his publications and [Curt Jaimungal’s interview](https://www.youtube.com/watch?v=N-bRM1kYuNA). AI agents helped research, write and test the reconstructions.
 
 **[Audit goals and open questions](GOALS.md)** · [Phase template](PHASE_TEMPLATE.md) · [Instructions for continuing](AGENTS.md)
+
+## Does meaningful choice require a self-causing world?
+
+[Phase 24](studies/Value.md) grants a free and worthwhile choice. The world can matter by making that choice possible. Langan’s example of pursuing wealth shows why a gain for the chooser can still come at a cost to others. The [four-page report](CTMU-Value.pdf) explains when the overall verdict follows without settling tradeoffs.
+
+**Even a world that evaluates itself leaves a question open.** Why would the lack of a cause for the whole process imply disorder in its individual events?
 
 ## Who exercises the veto?
 
@@ -122,6 +128,7 @@ The numbers in the first column denote the research phases. C1 through C5 are th
 | 21 | [Global and local perspectives](studies/Perspective.md), [access proof](studies/Perspective.lean) | Faithful translation of distinguishing questions suffices for global access. A shared grammar alone leaves the extent of access and unity of experience open. |
 | 22 | [Self-reading and foreknowledge](studies/Foreknowledge.md), [consistency proof](studies/Foreknowledge.lean) | A hidden earlier answer can depend on a later choice. Providing for each act separately is weaker than accommodating every response rule. |
 | 23 | [Personal agency and veto](studies/Authorship.md), [proof](studies/Authorship.lean) | The same effective veto can follow different orders of goal selection. Separating them requires a justified change to the selection process or other evidence of direction. |
+| 24 | [Value and self-causation](studies/Value.md), [proof](studies/Value.lean) | A gain without losses forces agreement under responsive rankings. Even successful calibration leaves the cause of the whole process open. |
 
 The [comparison with Scott](baseline/ScottA3.lean) is separate. With fixed domains, symmetric accessibility and A1, A2, A4 and A5 at every world, A3 and the necessary instantiation of Godlikeness are equivalent. The three-individual majority example shows the remaining four postulates allow the conclusion to fail. No premise migrates from Scott into the CTMU.
 
@@ -142,7 +149,9 @@ The complete run is in [verification.txt](verification.txt). The runner also acc
 
 **Reading the output.** In the challenge table, the three solver columns mean premises alone, premises plus the proposed conclusion, and premises plus its negation. A countermodel matters only if it satisfies the premises. UNSAT is restricted to the chosen encoding and bounds. Lean proves statements over the types specified in each file. The names in its axiom reports are logical dependencies. Philosophical premises are often ordinary theorem parameters and do not appear there.
 
-The independent review uses a distinct finite encoding. Its four questions, three internal grounds plus one excluded candidate, two sample times and all-pairs-between-distinct-terms test differ from the Lean examples. C3’s graph search counts support edges at a self-explaining node, whereas Lean stops reducing there. The arguments overlap without relying on identical witnesses. The twenty-three Python programs, Prolog examples and Lean proofs require no source downloads after installing the listed tools and dependencies.
+The independent review uses a distinct finite encoding. Its four questions, three internal grounds plus one excluded candidate, two sample times and all-pairs-between-distinct-terms test differ from the Lean examples. C3’s graph search counts support edges at a self-explaining node, whereas Lean stops reducing there. The arguments overlap without relying on identical witnesses. The twenty-four Python programs, Prolog examples and Lean proofs require no source downloads after installing the listed tools and dependencies.
+
+Phase 24 adds four Lean theorem declarations. The [phase 24 commands](studies/Value.md#reproduce) include an [independent check](studies/value_check.py) of 197 rankings. The [phase 23 snapshot](https://github.com/talbert/ctmu-audit/tree/42aa7c647be67ec3eaf697383d6257a922eae258) preserves its log.
 
 Phase 23 adds six Lean theorem declarations. The [phase 23 commands](studies/Authorship.md#reproduce) include an [independent check](studies/authorship_check.py) of all 511 nonempty relations on three instructions and three goals. The [phase 22 snapshot](https://github.com/talbert/ctmu-audit/tree/04339cc45721cac3f2588bc6d22198a2721395ec) preserves its log.
 

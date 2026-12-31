@@ -574,6 +574,12 @@ swi(9,2,9,[])
 'CTMU.Utility.prefer_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CTMU.Utility.joint_examples' depends on axioms: [propext, Classical.choice, Quot.sound]
 
+== studies/Value.lean ==
+'Value.unanimous_weak' does not depend on any axioms
+'Value.unanimous_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Value.conflict' does not depend on any axioms
+'Value.necessary_improvement' depends on axioms: [propext, Classical.choice, Quot.sound]
+
 == baseline/Closure.lean ==
 'CTMU.Pilot.Account.internal_of_no_gaps' does not depend on any axioms
 'CTMU.Pilot.Account.equivalence' does not depend on any axioms
@@ -959,6 +965,11 @@ Unique goal per supported instruction, of which goal varies: 63 42
 Relation/readout pairs, nonconstant on support, distinguishing: 4088 2646 2268
 Nonconstant readouts masking a goal difference, distinct relations: 252 90
 
+== studies/value_check.py ==
+Total preorders respecting improvements without losses: 197
+Counts by number of ranks (5 through 9): 1 14 56 84 42
+Ordered pairs with unanimous gain, loss, tie, or all three possible: 27 27 9 18
+
 == Prolog demo and checks ==
 Same goal, different resources
   Pantry stocked. Plan [open_pantry,eat_at_home]. Effort 2.
@@ -974,4 +985,4 @@ Is a recognizing quantum conscious?
   omit the extra rule. Conscious? yes.
   require the extra rule. Conscious? yes.
 
-PASS. 45 Lean files, 23 Python programs and the Prolog checks.
+PASS. 46 Lean files, 24 Python programs and the Prolog checks.
