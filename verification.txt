@@ -32,6 +32,24 @@ swi(9,2,9,[])
 'Authorship.prescribed_goal' does not depend on any axioms
 'Authorship.effective_gate' does not depend on any axioms
 
+== studies/Boundaries.lean ==
+'Boundaries.join' does not depend on any axioms
+'Boundaries.active_return' does not depend on any axioms
+'Boundaries.supplies_layer' does not depend on any axioms
+'Boundaries.no_start' does not depend on any axioms
+'Boundaries.depth' depends on axioms: [propext, Quot.sound]
+'Boundaries.no_return' depends on axioms: [propext, Quot.sound]
+'Boundaries.same_tests' depends on axioms: [propext]
+'Boundaries.lift_path' does not depend on any axioms
+'Boundaries.finite_return' depends on axioms: [propext]
+'Boundaries.cycle_of_finite_role' depends on axioms: [propext]
+'Boundaries.unique_of_reset' does not depend on any axioms
+'Boundaries.stable_iff' does not depend on any axioms
+'Boundaries.sensitivity' depends on axioms: [propext]
+'Boundaries.site_open' depends on axioms: [propext, Quot.sound]
+'Boundaries.distance_exact' depends on axioms: [propext, Quot.sound]
+'Boundaries.identifiable' depends on axioms: [propext, Quot.sound]
+
 == studies/CausalDeficit.lean ==
 'CTMU.CausalDeficit.replaceable' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CTMU.CausalDeficit.interchangeable' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -970,6 +988,12 @@ Total preorders respecting improvements without losses: 197
 Counts by number of ranks (5 through 9): 1 14 56 84 42
 Ordered pairs with unanimous gain, loss, tie, or all three possible: 27 27 9 18
 
+== studies/boundaries_check.py ==
+Graphs, binary labelings per graph, additional unique labeling: 343 8 1
+Binary cases separating all three roles at depths 0 through 4: 0 1788 1896 1896 1896
+Two-way role graphs on four occurrences, acyclic, all copies supplied, all supplied with a cycle: 225 48 81 81
+Local pairs surviving supplier pruning: 4 3 2 1 | sensitive links: LS SL SS
+
 == Prolog demo and checks ==
 Same goal, different resources
   Pantry stocked. Plan [open_pantry,eat_at_home]. Effort 2.
@@ -985,4 +1009,4 @@ Is a recognizing quantum conscious?
   omit the extra rule. Conscious? yes.
   require the extra rule. Conscious? yes.
 
-PASS. 46 Lean files, 24 Python programs and the Prolog checks.
+PASS. 47 Lean files, 25 Python programs and the Prolog checks.

@@ -1,10 +1,16 @@
 # CTMU Audit
 
-[Phase 24 report](CTMU-Value.pdf) · [Phase 23 report](CTMU-Authorship.pdf) · [Phase 22 report](CTMU-Foreknowledge.pdf) · [Phase 21 report](CTMU-Perspective.pdf) · [Phase 20 report](CTMU-Existence.pdf) · [Phase 19 report](CTMU-Invariance.pdf) · [Phase 18 report](CTMU-Life.pdf) · [Phase 17 report](CTMU-Utility.pdf) · [Phase 16 report](CTMU-Selection.pdf) · [Phase 15 report](CTMU-Denial.pdf) · [Phase 14 report](CTMU-Participation.pdf) · [Phase 13 report](CTMU-Observability.pdf) · [Phase 12 report](CTMU-Identification.pdf) · [Phase 11 report](CTMU-Telic.pdf) · [Phase 10 report](CTMU-Explanation.pdf) · [Original report](CTMU-Findings.pdf) · [Verification log](verification.txt) · [Licenses](LICENSE.md)
+[Phase 25 report](CTMU-Boundaries.pdf) · [Phase 24 report](CTMU-Value.pdf) · [Phase 23 report](CTMU-Authorship.pdf) · [Phase 22 report](CTMU-Foreknowledge.pdf) · [Phase 21 report](CTMU-Perspective.pdf) · [Phase 20 report](CTMU-Existence.pdf) · [Phase 19 report](CTMU-Invariance.pdf) · [Phase 18 report](CTMU-Life.pdf) · [Phase 17 report](CTMU-Utility.pdf) · [Phase 16 report](CTMU-Selection.pdf) · [Phase 15 report](CTMU-Denial.pdf) · [Phase 14 report](CTMU-Participation.pdf) · [Phase 13 report](CTMU-Observability.pdf) · [Phase 12 report](CTMU-Identification.pdf) · [Phase 11 report](CTMU-Telic.pdf) · [Phase 10 report](CTMU-Explanation.pdf) · [Original report](CTMU-Findings.pdf) · [Verification log](verification.txt) · [Licenses](LICENSE.md)
 
 This project examines arguments from Christopher Langan’s Cognitive-Theoretic Model of the Universe using Lean, Z3, cvc5 and SWI-Prolog. It draws on his publications and [Curt Jaimungal’s interview](https://www.youtube.com/watch?v=N-bRM1kYuNA). AI agents helped research, write and test the reconstructions.
 
 **[Audit goals and open questions](GOALS.md)** · [Phase template](PHASE_TEMPLATE.md) · [Instructions for continuing](AGENTS.md)
+
+## Does an endless chain of causes erase stable distinctions?
+
+[Phase 25](studies/Boundaries.md) tests Langan’s argument that an open regress would make perception impossible. The same rule can recur at every step while each step leads to a different cause. Even a uniquely fixed pattern in which every occurrence is distinguishable can have this structure.
+
+One active operator would make a difference. If it influences everything else and has a cause, the operator must lie on a causal loop. The [four-page report](CTMU-Boundaries.pdf) explains why a shared rule for recognizing differences leaves the existence of that operator open.
 
 ## Does meaningful choice require a self-causing world?
 
@@ -129,6 +135,7 @@ The numbers in the first column denote the research phases. C1 through C5 are th
 | 22 | [Self-reading and foreknowledge](studies/Foreknowledge.md), [consistency proof](studies/Foreknowledge.lean) | A hidden earlier answer can depend on a later choice. Providing for each act separately is weaker than accommodating every response rule. |
 | 23 | [Personal agency and veto](studies/Authorship.md), [proof](studies/Authorship.lean) | The same effective veto can follow different orders of goal selection. Separating them requires a justified change to the selection process or other evidence of direction. |
 | 24 | [Value and self-causation](studies/Value.md), [proof](studies/Value.lean) | A gain without losses forces agreement under responsive rankings. Even successful calibration leaves the cause of the whole process open. |
+| 25 | [Stable distinctions and causal regress](studies/Boundaries.md), [proof](studies/Boundaries.lean) | A recurrent rule need never recur as the same causal individual. Universal reach plus an incoming cause forces a loop through the operator. |
 
 The [comparison with Scott](baseline/ScottA3.lean) is separate. With fixed domains, symmetric accessibility and A1, A2, A4 and A5 at every world, A3 and the necessary instantiation of Godlikeness are equivalent. The three-individual majority example shows the remaining four postulates allow the conclusion to fail. No premise migrates from Scott into the CTMU.
 
@@ -149,7 +156,9 @@ The complete run is in [verification.txt](verification.txt). The runner also acc
 
 **Reading the output.** In the challenge table, the three solver columns mean premises alone, premises plus the proposed conclusion, and premises plus its negation. A countermodel matters only if it satisfies the premises. UNSAT is restricted to the chosen encoding and bounds. Lean proves statements over the types specified in each file. The names in its axiom reports are logical dependencies. Philosophical premises are often ordinary theorem parameters and do not appear there.
 
-The independent review uses a distinct finite encoding. Its four questions, three internal grounds plus one excluded candidate, two sample times and all-pairs-between-distinct-terms test differ from the Lean examples. C3’s graph search counts support edges at a self-explaining node, whereas Lean stops reducing there. The arguments overlap without relying on identical witnesses. The twenty-four Python programs, Prolog examples and Lean proofs require no source downloads after installing the listed tools and dependencies.
+The independent review uses a distinct finite encoding. Its four questions, three internal grounds plus one excluded candidate, two sample times and all-pairs-between-distinct-terms test differ from the Lean examples. C3’s graph search counts support edges at a self-explaining node, whereas Lean stops reducing there. The arguments overlap without relying on identical witnesses. The twenty-five Python programs, Prolog examples and Lean proofs require no source downloads after installing the listed tools and dependencies.
+
+Phase 25 adds 16 Lean theorem declarations. The [phase 25 commands](studies/Boundaries.md#reproduce) include [finite checks](studies/boundaries_check.py) of 3,087 comparisons, 225 networks and a four-input update. The [phase 24 snapshot](https://github.com/talbert/ctmu-audit/tree/cbc9104d5d0e003a08e9d28e11566d1c41d65a7d) preserves its log.
 
 Phase 24 adds four Lean theorem declarations. The [phase 24 commands](studies/Value.md#reproduce) include an [independent check](studies/value_check.py) of 197 rankings. The [phase 23 snapshot](https://github.com/talbert/ctmu-audit/tree/42aa7c647be67ec3eaf697383d6257a922eae258) preserves its log.
 
