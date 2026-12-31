@@ -86,6 +86,20 @@ swi(9,2,9,[])
 'CTMU.Ethics.invalid_bundle' does not depend on any axioms
 'CTMU.Ethics.optimum_contains_loss' depends on axioms: [propext]
 
+== studies/Existence.lean ==
+'CTMU.Existence.least' does not depend on any axioms
+'CTMU.Existence.greatest' does not depend on any axioms
+'CTMU.Existence.forced_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Existence.possible_iff' depends on axioms: [propext]
+'CTMU.Existence.entry_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Existence.coverage_iff' does not depend on any axioms
+'CTMU.Existence.sufficient_iff' does not depend on any axioms
+'CTMU.Existence.together_iff' does not depend on any axioms
+'CTMU.Existence.joint_mono' does not depend on any axioms
+'CTMU.Existence.joint_full' does not depend on any axioms
+'CTMU.Existence.joint_partial' does not depend on any axioms
+'CTMU.Existence.unlock' does not depend on any axioms
+
 == studies/Feedback.lean ==
 'CTMU.Feedback.response_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CTMU.Feedback.unique_action' does not depend on any axioms
@@ -895,6 +909,10 @@ Joint gap at inactive row (0,0,0), weak and strong: 5488 0
 Input cases, initially single, reducible multiple, forced multiple: 2484 1008 1290 186
 Relations admitting simultaneous equivariant selection: 694
 
+== studies/existence_check.py ==
+Systems, target impossible, optional, forced: 8000 683 6634 683
+Full coverage possible, same split: 6859 0 6225 634
+
 == Prolog demo and checks ==
 Same goal, different resources
   Pantry stocked. Plan [open_pantry,eat_at_home]. Effort 2.
@@ -910,4 +928,4 @@ Is a recognizing quantum conscious?
   omit the extra rule. Conscious? yes.
   require the extra rule. Conscious? yes.
 
-PASS. 41 Lean files, 19 Python programs and the Prolog checks.
+PASS. 42 Lean files, 20 Python programs and the Prolog checks.
