@@ -24,6 +24,17 @@ swi(9,2,9,[])
 'CTMU.Adequacy.Examples.whole_without_upward' depends on axioms: [propext, Quot.sound]
 'CTMU.Adequacy.Examples.forced_without_transitivity' depends on axioms: [propext, Classical.choice, Quot.sound]
 
+== studies/CausalDeficit.lean ==
+'CTMU.CausalDeficit.replaceable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.CausalDeficit.interchangeable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.CausalDeficit.weak_somewhere_iff' does not depend on any axioms
+'CTMU.CausalDeficit.weak_can_omit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.CausalDeficit.resolves_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.CausalDeficit.forced_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.CausalDeficit.secondary_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.CausalDeficit.single_channel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.CausalDeficit.separate_gaps' does not depend on any axioms
+
 == studies/Constitution.lean ==
 'CTMU.Constitution.truth_transfer' does not depend on any axioms
 'CTMU.Constitution.transfer_iff' does not depend on any axioms
@@ -67,6 +78,13 @@ swi(9,2,9,[])
 == studies/Ethics.lean ==
 'CTMU.Ethics.invalid_bundle' does not depend on any axioms
 'CTMU.Ethics.optimum_contains_loss' depends on axioms: [propext]
+
+== studies/Feedback.lean ==
+'CTMU.Feedback.response_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Feedback.unique_action' does not depend on any axioms
+'CTMU.Feedback.single_views_fail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Feedback.instruction_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Feedback.reaches_and_holds' does not depend on any axioms
 
 == studies/Generation.lean ==
 'CTMU.Generation.finite_coverage' depends on axioms: [propext, Quot.sound]
@@ -846,6 +864,14 @@ n | orders | systems | coherent | inconsistent | fits | possible top | sole | fo
 3 | 13 | 729 | 178 | 551 | 442 | 366 | 162 | 210 | 75
 All four path tests and all null extensions passed.
 
+== studies/life_check.py ==
+Exact response among 16 action tables (neither, x, z, both): 2 4 4 16
+Tables requiring both inputs: 10
+Among 2048 (outcome table, row) cases, P,T jointly but neither alone: 576
+Rows with a joint gap: 1024
+(Outcome table, active subset) pairs, weak, strong: 65536 38416 10000
+Joint gap at inactive row (0,0,0), weak and strong: 5488 0
+
 == Prolog demo and checks ==
 Same goal, different resources
   Pantry stocked. Plan [open_pantry,eat_at_home]. Effort 2.
@@ -861,4 +887,4 @@ Is a recognizing quantum conscious?
   omit the extra rule. Conscious? yes.
   require the extra rule. Conscious? yes.
 
-PASS. 37 Lean files, 17 Python programs and the Prolog checks.
+PASS. 39 Lean files, 18 Python programs and the Prolog checks.

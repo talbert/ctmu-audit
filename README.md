@@ -1,10 +1,16 @@
 # CTMU Audit
 
-[Phase 17 report](CTMU-Utility.pdf) · [Phase 16 report](CTMU-Selection.pdf) · [Phase 15 report](CTMU-Denial.pdf) · [Phase 14 report](CTMU-Participation.pdf) · [Phase 13 report](CTMU-Observability.pdf) · [Phase 12 report](CTMU-Identification.pdf) · [Phase 11 report](CTMU-Telic.pdf) · [Phase 10 report](CTMU-Explanation.pdf) · [Original report](CTMU-Findings.pdf) · [Verification log](verification.txt) · [Licenses](LICENSE.md)
+[Phase 18 report](CTMU-Life.pdf) · [Phase 17 report](CTMU-Utility.pdf) · [Phase 16 report](CTMU-Selection.pdf) · [Phase 15 report](CTMU-Denial.pdf) · [Phase 14 report](CTMU-Participation.pdf) · [Phase 13 report](CTMU-Observability.pdf) · [Phase 12 report](CTMU-Identification.pdf) · [Phase 11 report](CTMU-Telic.pdf) · [Phase 10 report](CTMU-Explanation.pdf) · [Original report](CTMU-Findings.pdf) · [Verification log](verification.txt) · [Licenses](LICENSE.md)
 
 This project examines arguments from Christopher Langan’s Cognitive-Theoretic Model of the Universe using Lean, Z3, cvc5 and SWI-Prolog. It draws on his publications and [Curt Jaimungal’s interview](https://www.youtube.com/watch?v=N-bRM1kYuNA). AI agents helped research, write and test the reconstructions.
 
 **[Audit goals and open questions](GOALS.md)** · [Phase template](PHASE_TEMPLATE.md) · [Instructions for continuing](AGENTS.md)
+
+## Does a valuable universe need intelligent life?
+
+**Langan requires local agents in his account of reality. Can we derive that requirement?** [Phase 18](studies/Life.md) grants a universe that exists, has value and configures itself. The [four-page report](CTMU-Life.pdf) explains when such a system would need an extra source of information and what remains to be shown about intelligence.
+
+A global rule and a local state can each leave a result undecided while the two together settle it. If a gap remains, a particular class of sources becomes indispensable under our assumptions exactly when all other sources together fail to distinguish a rival outcome. Even then, a record that copies the result passes this information test. Establishing what caused the outcome takes further evidence.
 
 ## Can value explain why anything exists?
 
@@ -80,6 +86,7 @@ The numbers in the first column denote the research phases. C1 through C5 are th
 | 15 | [Intelligible denial and explanation](studies/Denial.md), [necessary rules](studies/Denial.lean), [mutual definitions](studies/Constitution.lean) | A challenge establishes its prerequisites where it occurs. Mutual dependence can settle a relation while leaving the existence of an active instance open. |
 | 16 | [Selection of existence](studies/Selection.md), [causal closure](studies/Selection.lean), [generation](studies/Generation.lean), [absolute priority](studies/Priority.lean) | Closure locates any selector. A regress can be forced to reach a self-causing item under extra assumptions. Identifying that item with the whole requires a separate argument. |
 | 17 | [Intrinsic utility](studies/Utility.md), [constraints on ranking](studies/Utility.lean), [nonactualization](studies/Nonactualization.lean) | A path with a strict improvement excludes a candidate from the top. Ranking all forms leaves open how they compare to no actualization and whether selection occurs. |
+| 18 | [Intelligent life](studies/Life.md), [feedback](studies/Feedback.lean), [causal deficits](studies/CausalDeficit.lean) | An information gap can require a secondary contribution under explicit assumptions. The step to an intelligent organism needs a separate argument. |
 
 The [comparison with Scott](baseline/ScottA3.lean) is separate. With fixed domains, symmetric accessibility and A1, A2, A4 and A5 at every world, A3 and the necessary instantiation of Godlikeness are equivalent. The three-individual majority example shows the remaining four postulates allow the conclusion to fail. No premise migrates from Scott into the CTMU.
 
@@ -100,7 +107,9 @@ The complete run is in [verification.txt](verification.txt). The runner also acc
 
 **Reading the output.** In the challenge table, the three solver columns mean premises alone, premises plus the proposed conclusion, and premises plus its negation. A countermodel matters only if it satisfies the premises. UNSAT is restricted to the chosen encoding and bounds. Lean proves statements over the types specified in each file. The names in its axiom reports are logical dependencies. Philosophical premises are often ordinary theorem parameters and do not appear there.
 
-The independent review uses a distinct finite encoding. Its four questions, three internal grounds plus one excluded candidate, two sample times and all-pairs-between-distinct-terms test differ from the Lean examples. C3’s graph search counts support edges at a self-explaining node, whereas Lean stops reducing there. The arguments overlap without relying on identical witnesses. The seventeen Python programs, Prolog examples and Lean proofs require no source downloads after installing the listed tools and dependencies.
+The independent review uses a distinct finite encoding. Its four questions, three internal grounds plus one excluded candidate, two sample times and all-pairs-between-distinct-terms test differ from the Lean examples. C3’s graph search counts support edges at a self-explaining node, whereas Lean stops reducing there. The arguments overlap without relying on identical witnesses. The eighteen Python programs, Prolog examples and Lean proofs require no source downloads after installing the listed tools and dependencies.
+
+Phase 18 adds 14 Lean theorem declarations. The [phase 18 commands](studies/Life.md#reproduce) include a [finite check](studies/life_check.py) of 16 action tables and 65,536 combinations of outcomes and active signals. The [phase 17 snapshot](https://github.com/talbert/ctmu-audit/tree/9d091a002c952c33043e1c4a17d95c8b8a702146) preserves its log.
 
 Phase 17 adds 22 Lean theorem declarations. The [phase 17 commands](studies/Utility.md#reproduce) include a [finite check](studies/utility_check.py) of all 739 comparison systems on one to three forms and 91 ways to extend rankings with a null option. The [phase 16 snapshot](https://github.com/talbert/ctmu-audit/tree/7cfb8cd32bc3e5621081af1d1453908173c52d56) preserves its log.
 
