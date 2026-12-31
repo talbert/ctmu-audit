@@ -48,6 +48,13 @@ swi(9,2,9,[])
 'CTMU.Constitution.two_flips' depends on axioms: [propext, Quot.sound]
 'CTMU.Constitution.one_flip' depends on axioms: [propext, Quot.sound]
 
+== studies/Continuations.lean ==
+'CTMU.Continuations.alternatives_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Continuations.forget_law' does not depend on any axioms
+'CTMU.Continuations.range_forces_some_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Continuations.every_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Continuations.varying_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+
 == studies/Denial.lean ==
 'CTMU.Denial.actual_rule' does not depend on any axioms
 'CTMU.Denial.local_denial' does not depend on any axioms
@@ -162,6 +169,17 @@ swi(9,2,9,[])
 'CTMU.IdentityObservation.realizes_known' depends on axioms: [propext]
 'CTMU.IdentityObservation.known_separates' depends on axioms: [propext]
 'CTMU.IdentityObservation.target_iff' depends on axioms: [propext]
+
+== studies/Invariance.lean ==
+'CTMU.Invariance.lift_history' does not depend on any axioms
+'CTMU.Invariance.moved' does not depend on any axioms
+'CTMU.Invariance.transport' does not depend on any axioms
+'CTMU.Invariance.narrow_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Invariance.narrow_preserved' does not depend on any axioms
+'CTMU.Invariance.robust_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Invariance.reachable' does not depend on any axioms
+'CTMU.Invariance.anchor_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Invariance.selector_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 
 == studies/MeasurementRecords.lean ==
 'CTMU.MeasurementRecords.records_iff' depends on axioms: [propext]
@@ -872,6 +890,11 @@ Rows with a joint gap: 1024
 (Outcome table, active subset) pairs, weak, strong: 65536 38416 10000
 Joint gap at inactive row (0,0,0), weak and strong: 5488 0
 
+== studies/invariance_check.py ==
+36 generator pairs. Invariant total relations, nested refinements: 828 9324
+Input cases, initially single, reducible multiple, forced multiple: 2484 1008 1290 186
+Relations admitting simultaneous equivariant selection: 694
+
 == Prolog demo and checks ==
 Same goal, different resources
   Pantry stocked. Plan [open_pantry,eat_at_home]. Effort 2.
@@ -887,4 +910,4 @@ Is a recognizing quantum conscious?
   omit the extra rule. Conscious? yes.
   require the extra rule. Conscious? yes.
 
-PASS. 39 Lean files, 18 Python programs and the Prolog checks.
+PASS. 41 Lean files, 19 Python programs and the Prolog checks.
