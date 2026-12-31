@@ -61,6 +61,21 @@ swi(9,2,9,[])
 'CTMU.CausalDeficit.single_channel' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CTMU.CausalDeficit.separate_gaps' does not depend on any axioms
 
+== studies/Compensation.lean ==
+'Compensation.Frame.covers_iff' does not depend on any axioms
+'Compensation.Frame.robust_iff' does not depend on any axioms
+'Compensation.Frame.restore_best' does not depend on any axioms
+'Compensation.Frame.mutual_iff' does not depend on any axioms
+'Compensation.Frame.lost_goal' does not depend on any axioms
+'Compensation.Frame.no_cover' does not depend on any axioms
+'Compensation.Frame.protected_interest' does not depend on any axioms
+'Compensation.ceiling' depends on axioms: [propext]
+'Compensation.strict_everywhere' depends on axioms: [propext]
+'Compensation.repairable' depends on axioms: [propext]
+'Compensation.no_peak' depends on axioms: [propext]
+'Compensation.floor_without_recovery' does not depend on any axioms
+'Compensation.redistribution' does not depend on any axioms
+
 == studies/Constitution.lean ==
 'CTMU.Constitution.truth_transfer' does not depend on any axioms
 'CTMU.Constitution.transfer_iff' does not depend on any axioms
@@ -1073,6 +1088,14 @@ Ties strict on every proper block with all histories feasible: 260
 Strict singleton ties retaining feasibility, optimality of all swaps: 4774 0
 Within one, strict on all proper blocks. Multiple admitted, enlarged: 784 520
 
+== studies/compensation_check.py ==
+chain ordered pairs, upward goals: 3969 4
+B covers A, mutual, shared greatest, mutual without greatest: 2874 1779 1779 0
+A strictly better on nonempty overlap, with full reuse, with mutual coverage: 657 279 138
+diamond ordered pairs, upward goals: 15376 6
+B covers A, mutual, shared greatest, mutual without greatest: 9735 4816 4492 324
+A strictly better on nonempty overlap, with full reuse, with mutual coverage: 2015 875 288
+
 == Prolog demo and checks ==
 Same goal, different resources
   Pantry stocked. Plan [open_pantry,eat_at_home]. Effort 2.
@@ -1088,4 +1111,4 @@ Is a recognizing quantum conscious?
   omit the extra rule. Conscious? yes.
   require the extra rule. Conscious? yes.
 
-PASS. 50 Lean files, 28 Python programs and the Prolog checks.
+PASS. 51 Lean files, 29 Python programs and the Prolog checks.

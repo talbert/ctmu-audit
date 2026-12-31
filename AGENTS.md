@@ -8,11 +8,13 @@ Name a sourced claim and explain how each possible outcome could change the curr
 
 Read the relevant source notes and prior study. Reproduce the baseline with `python verify.py` using the setup in the README. Choose tools for the inference under test. The verification log identifies which tools ran. Isabelle/HOL, Alloy, TLA+, clingo and probabilistic model checkers remain options for independent work. Distinguish external references from tools run on this repository.
 
-## Proposed next investigation after phase 28
+## Proposed next investigation after phase 29
 
-**Highest-value question.** Does compensation for a local failure preserve a minimum condition, or can it recover everything attainable had the failure been avoided? Compare the [attributed Q and A, PDF pp. 178–184](https://chrislangan.ai/wp-content/uploads/2026/07/the-portable-chris-langan.pdf#page=178), the wealth example in The Art of Knowing, printed pp. 65–67, and the 2002 paper, pp. 36 and 44. Distinguish individual costs from loss after the whole has responded. Stop if the question reduces to an earlier test of feasibility or ranking.
+**Stop here unless new evidence changes the question.** [Phase 29](studies/Compensation.md) gives the exact condition for preserving attainable goals even when the rest of reality responds differently to each act. If a best outcome is attained, mutual coverage is equivalent to every act allowing a best outcome. A guaranteed floor permits loss. Restoring a sum can leave an individual permanently worse off.
 
-[Phase 28](studies/Contrast.md) grants strict reasons for all proper parts given the rest. They leave the entire contrast open, even with one common ranking. Check whether any stronger obligation applies to contingent acts. An argument from identity must show why one unresolved contrast would destroy identity.
+**Highest-value question.** What is the baseline for a necessary net loss in [the wealth example, printed p. 66](https://ndl.ethernet.edu.et/bitstream/123456789/14086/1/208.Christopher%20Michael%20Langan.pdf#page=76)? Look for a comparison between complete histories including all compensatory responses, versus a cost assessed at the point of action. Compare [the attributed account of compensation, PDF p. 184](https://chrislangan.ai/wp-content/uploads/2026/07/the-portable-chris-langan.pdf#page=184). The original exchange remains unverified. Without a defended comparison, more utility scales cannot answer this. Keep an optimum within changed constraints separate from the opportunity that was lost.
+
+[Phase 28](studies/Contrast.md) grants strict reasons for all proper parts given the rest. They leave the entire contrast open even with one common ranking. Reopen only for a reason why one unresolved contrast would destroy identity, or a source imposing a stronger obligation on contingent acts.
 
 [Phase 27](studies/Reflection.md) distinguishes comprehensiveness, complete state knowledge, internal certification and eventual accuracy. Reopen only if a source fixes which questions require which form of answer. Avoid more liar variants.
 
