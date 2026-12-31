@@ -8,11 +8,13 @@ Name a sourced claim and explain how each possible outcome could change the curr
 
 Read the relevant source notes and prior study. Reproduce the baseline with `python verify.py` using the setup in the README. Choose tools for the inference under test. The verification log identifies which tools ran. Isabelle/HOL, Alloy, TLA+, clingo and probabilistic model checkers remain options for independent work. Distinguish external references from tools run on this repository.
 
-## Proposed next investigation after phase 13
+## Proposed next investigation after phase 14
 
-Read [the observer study](studies/Observability.md) and [its sources](studies/ObserverSources.md). The 36 deterministic tables, the detector and the calibration were audit choices. First establish what Langan's account requires of a participant when outcomes are open. A new simulation alone cannot settle that question.
+[Phase 14](studies/Participation.md) found no distinctive prediction in the cited passages for the spin protocols tested. Stop extending the observer examples unless a source constrains a physical intervention or record. Reconsider PRISM or Storm if a specific probability or transition law can distinguish the alternatives and the calculation warrants it.
 
-What can participants infer when the same action can have several outcomes? Start with Langan’s 2019 Quantum Metamechanics pp. 287–289 and 293–294, the 2020 Reality Self-Simulation paper pp. 483–485, and the 2002 paper pp. 46–48. Establish the best source-based account of which choices are controlled by participants and which are left open. Distinguish possible records, guaranteed identification in one run, and statistically distinguishable distributions. State any assumptions about repeated trials, probabilities and measurement disturbance. Check the deterministic limit against phase 13. Look for a concrete physical preparation and a prediction that differs from a named alternative. If the texts leave the mapping open, document the missing step. Keep the finite examples separate from claims about the full theory.
+Return to [explanatory adequacy](studies/Explanation.md) and [the primary passages](studies/ExplanationSources.md). Can an argument that every intelligible denial depends on shared rules justify the claim that reality explains its own existence? Start with the 2017 paper, pp. 321–322 (E.2) and pp. 324–327 (E.4–E.6), and the 2002 paper, pp. 20–21 and 55, notes 33 and 35. Check the interview at 1:42:55–1:43:12 against the papers.
+
+Separate the necessity of some rules for making a denial, the necessity of the particular structure Langan proposes and the adequacy of that structure as an explanation. Preserve the change in the meaning of L between E.2 and E.4. Look for an independently defended step that excludes an intelligible system with an unexplained fact. If a proposed premise already demands an answer to every essential question, compare it with the target before extending the formal model. State how any new result would go beyond phases 2 and 10.
 
 ## Work allocation
 

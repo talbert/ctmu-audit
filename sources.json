@@ -45,13 +45,17 @@
     "key": "qmm",
     "title": "Introduction to Quantum Metamechanics",
     "link": "https://cosmosandhistory.org/index.php/journal/article/download/788/1422/3615",
-    "page": "Printed pp. 279–280, 282–289, 293–294, 297–300"
+    "page": "Printed pp. 279–281 (especially postulates 3–5), 282–289, 292–294 (Stapp and Langan’s mapping), 297–300",
+    "year": 2019,
+    "author": "Christopher Langan"
   },
   {
     "key": "rss",
     "title": "The Reality Self-Simulation Principle",
     "link": "https://cosmosandhistory.org/index.php/journal/article/download/867/1477/3748",
-    "page": "Printed pp. 471–474, 475–477, 478–485 (especially E.12 and sections VI–VII)"
+    "page": "Printed pp. 471–474, 475–477, 478–485 (especially E.12 and sections VI–VII)",
+    "year": 2020,
+    "author": "Christopher Langan"
   },
   {
     "key": "faq",
@@ -75,7 +79,7 @@
     "key": "collected",
     "title": "The Portable Chris Langan",
     "link": "https://chrislangan.ai/wp-content/uploads/2026/07/the-portable-chris-langan.pdf",
-    "page": "Physics and Metaphysics, Spacetime Requantization and the Cosmological Constant and Appendix B. Also PDF pp. 134, 151 and 185–186 on self-evaluation and utility. The compilation has not been verified as a facsimile of Noesis-E 1(3)."
+    "page": "Physics and Metaphysics, Spacetime Requantization and the Cosmological Constant and Appendix B. Also PDF pp. 134, 151 and 185–186 on self-evaluation and utility. The compilation has not been verified as a facsimile of Noesis-E 1(3). Phase 14 also uses PDF p. 285 (reply to RFV) and pp. 383–384 (reply to charlie, Comment #3) as attributed commentary. Original exchanges unverified."
   },
   {
     "key": "riess",
@@ -120,5 +124,21 @@
     "author": "Robert M. Hierons, Guy-Vincent Jourdan, Hasan Ural and Husnu Yenigun",
     "link": "https://v-lib-bura1.brunel.ac.uk/bitstream/2438/4120/1/Fulltext.pdf",
     "page": "Definition 3.1. Background on the decision tree model for adaptive testing."
+  },
+  {
+    "key": "sternGerlach",
+    "title": "Quantum Theory I, Lecture 1",
+    "author": "MIT OpenCourseWare, 8.321",
+    "year": 2017,
+    "link": "https://ocw.mit.edu/courses/8-321-quantum-theory-i-fall-2017/d08f5dcf8551694381fe47bc9787bb49_MIT8_321F17_lec1.pdf",
+    "page": "Section 1.1, sequential Stern–Gerlach filters. Physical benchmark for phase 14."
+  },
+  {
+    "key": "binaryBounds",
+    "title": "Probabilities of Causation: Bounds and Identification",
+    "author": "Jin Tian and Judea Pearl",
+    "year": 2000,
+    "link": "https://bpb-us-w2.wpmucdn.com/u.osu.edu/dist/7/36891/files/2021/12/TianPearl2000ProbabilitiesOfCausation.pdf",
+    "page": "Section 3.2.2, Eq. (14). Background on bounds for one direction of change under two interventions."
   }
 ]

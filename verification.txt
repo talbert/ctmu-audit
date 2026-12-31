@@ -111,6 +111,12 @@ swi(9,2,9,[])
 'CTMU.IdentityObservation.known_separates' depends on axioms: [propext]
 'CTMU.IdentityObservation.target_iff' depends on axioms: [propext]
 
+== studies/MeasurementRecords.lean ==
+'CTMU.MeasurementRecords.records_iff' depends on axioms: [propext]
+'CTMU.MeasurementRecords.decision_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.MeasurementRecords.fresh_match' depends on axioms: [propext]
+'CTMU.MeasurementRecords.open_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+
 == studies/Observer.lean ==
 'CTMU.Observer.same_invariant' does not depend on any axioms
 'CTMU.Observer.preset_trace' depends on axioms: [propext]
@@ -183,6 +189,18 @@ swi(9,2,9,[])
 'CTMU.ObserverTyped.probe_iff' depends on axioms: [propext]
 'CTMU.ObserverTyped.decoded_probe' does not depend on any axioms
 'CTMU.ObserverTyped.changed_probe' does not depend on any axioms
+
+== studies/Participation.lean ==
+'CTMU.Participation.balance' depends on axioms: [propext, Quot.sound]
+'CTMU.Participation.total' depends on axioms: [propext, Quot.sound]
+'CTMU.Participation.rival_iff' depends on axioms: [propext, Quot.sound]
+'CTMU.Participation.singleton_limit' depends on axioms: [propext, Quot.sound]
+'CTMU.Participation.monotone_effect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Participation.change_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Participation.realize_changes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Participation.both_inputs' does not depend on any axioms
+'CTMU.Participation.fair_match' does not depend on any axioms
+'CTMU.Participation.unequal_weights' depends on axioms: [propext, Quot.sound]
 
 == studies/Regress.lean ==
 'CTMU.C3.Scheme.progress_iff' does not depend on any axioms
@@ -701,6 +719,16 @@ Start 2, both bits: a shortest fixed word for entry (0,0) is 102020.
 Start 2, two-back only: a shortest fixed word for entry (0,0) is 2210020.
 Start 0, E, two-back only: optimal worst-case depths 6 for entry (0,0), 7 for the table. Replayed on 16 tables.
 
+== studies/participation.py ==
+P(H=1)=1/2. Of 12 locally sensitive tables, 2 match a global-only law at both choices. Across choices, 10 differ in support, 2 are disjoint.
+P(H=1)=1/4. Of 12 locally sensitive tables, 0 match a global-only law at both choices. Across choices, 10 differ in support, 2 are disjoint.
+Fresh fair H gives identical laws for all 8 two-step plans. Reusing H at choices 0 then 1 gives opposite vs equal bits.
+A choice-dependent hidden mix reproduces the skewed XOR marginals.
+Conditional probabilities 1/4 and 3/4 also give the same fair records.
+An added hidden influence matches both benchmarks for all 8 two-step plans.
+Ideal z on +x. P(up)=1/2. Immediate z repeat agrees with probability 1, fresh +x with probability 1/2.
+Phase 13 deterministic limit. 36 tables x 2 starts, disjoint records for opposite answers within five actions.
+
 == Prolog demo and checks ==
 Same goal, different resources
   Pantry stocked. Plan [open_pantry,eat_at_home]. Effort 2.
@@ -716,4 +744,4 @@ Is a recognizing quantum conscious?
   omit the extra rule. Conscious? yes.
   require the extra rule. Conscious? yes.
 
-PASS. 28 Lean files, 13 Python programs and the Prolog checks.
+PASS. 30 Lean files, 14 Python programs and the Prolog checks.

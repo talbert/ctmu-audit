@@ -1,10 +1,16 @@
 # CTMU Audit
 
-[Phase 13 report](CTMU-Observability.pdf) · [Phase 12 report](CTMU-Identification.pdf) · [Phase 11 report](CTMU-Telic.pdf) · [Phase 10 report](CTMU-Explanation.pdf) · [Original report](CTMU-Findings.pdf) · [Verification log](verification.txt) · [Licenses](LICENSE.md)
+[Phase 14 report](CTMU-Participation.pdf) · [Phase 13 report](CTMU-Observability.pdf) · [Phase 12 report](CTMU-Identification.pdf) · [Phase 11 report](CTMU-Telic.pdf) · [Phase 10 report](CTMU-Explanation.pdf) · [Original report](CTMU-Findings.pdf) · [Verification log](verification.txt) · [Licenses](LICENSE.md)
 
 This project examines arguments from Christopher Langan’s Cognitive-Theoretic Model of the Universe using Lean, Z3, cvc5 and SWI-Prolog. It draws on his publications and [Curt Jaimungal’s interview](https://www.youtube.com/watch?v=N-bRM1kYuNA). AI agents helped research, write and test the reconstructions.
 
 **[Audit goals and open questions](GOALS.md)** · [Phase template](PHASE_TEMPLATE.md) · [Instructions for continuing](AGENTS.md)
+
+## Could a participant change the answer without changing the odds?
+
+**Yes, in a controlled comparison.** Imagine a hidden fair coin. One rule always reports its result. A second rule lets the participant choose whether to reverse it. Reversing changes the answer for either face. With a fresh hidden coin each time, every accessible sequence of answers still has the same probability under both rules, even if earlier answers guide later choices.
+
+Langan includes the Born rule among the quantum postulates and attributes a role in collapse to the participant. We found no additional prediction in the cited passages for the spin experiment we tested. The [four-page report](CTMU-Participation.pdf) explains why. The [technical study and sources](studies/Participation.md) also test what happens if the outcome remains uncertain even after both inputs are fixed.
 
 ## What can an observer inside the system learn?
 
@@ -52,6 +58,7 @@ The numbers in the first column denote the research phases. C1 through C5 are th
 | 11 | [Telic recursion](studies/Telic.md), [domain generation](studies/TelicGeneration.lean), [feedback](studies/TelicEquilibrium.lean), [utility](studies/TelicUtility.lean) | Unique selection can coexist with incompatible generating rules. Explicit order assumptions guarantee an equilibrium and allow a test for uniqueness. |
 | 12 | [Self-identification](studies/IdentificationTests.md), [observations](studies/IdentityObservation.lean), [alternative assumptions](studies/IdentificationFork.lean), [typed models](studies/TypedIdentification.lean) | A reciprocal test permits both outcomes. With a fixed pairing of laws and states, restricting admissible codes to the exact image can force recovery. |
 | 13 | [Observability](studies/Observability.md), [general proof](studies/Observer.lean), [memory](studies/ObserverMemory.lean), [mutual events](studies/ObserverMutual.lean), [typed case](studies/ObserverTyped.lean) | Calibration, memory and permitted actions jointly determine which differences can be observed. |
+| 14 | [Participation in measurement](studies/Participation.md), [single-event bounds](studies/Participation.lean), [adaptive records](studies/MeasurementRecords.lean) | At equal 50/50 odds, the fraction of answers that would change at fixed hidden conditions can range from none to all. The observed odds alone cannot identify that fraction. |
 
 The [comparison with Scott](baseline/ScottA3.lean) is separate. With fixed domains, symmetric accessibility and A1, A2, A4 and A5 at every world, A3 and the necessary instantiation of Godlikeness are equivalent. The three-individual majority example shows the remaining four postulates allow the conclusion to fail. No premise migrates from Scott into the CTMU.
 
@@ -72,7 +79,9 @@ The complete run is in [verification.txt](verification.txt). The runner also acc
 
 **Reading the output.** In the challenge table, the three solver columns mean premises alone, premises plus the proposed conclusion, and premises plus its negation. A countermodel matters only if it satisfies the premises. UNSAT is restricted to the chosen encoding and bounds. Lean proves statements over the types specified in each file. The names in its axiom reports are logical dependencies. Philosophical premises are often ordinary theorem parameters and do not appear there.
 
-The independent review uses a distinct finite encoding. Its four questions, three internal grounds plus one excluded candidate, two sample times and all-pairs-between-distinct-terms test differ from the Lean examples. C3’s graph search counts support edges at a self-explaining node, whereas Lean stops reducing there. The arguments overlap without relying on identical witnesses. The thirteen Python programs, Prolog examples and Lean proofs require no source downloads after installing the listed tools and dependencies.
+The independent review uses a distinct finite encoding. Its four questions, three internal grounds plus one excluded candidate, two sample times and all-pairs-between-distinct-terms test differ from the Lean examples. C3’s graph search counts support edges at a self-explaining node, whereas Lean stops reducing there. The arguments overlap without relying on identical witnesses. The fourteen Python programs, Prolog examples and Lean proofs require no source downloads after installing the listed tools and dependencies.
+
+Phase 14 adds 14 Lean theorem declarations. The [phase 14 commands](studies/Participation.md#reproduce) include [exact checks](studies/participation.py) of 16 binary rules, ideal spin probabilities and the phase 13 deterministic limit. The [phase 13 snapshot](https://github.com/talbert/ctmu-audit/tree/54a764c7b035c15d4c824c6e1b6f25e3aea4ca52) preserves its log.
 
 Phase 13 adds 65 Lean theorem declarations. The [phase 13 commands](studies/Observability.md#reproduce) include [instrument comparisons](studies/observer_access.py) and an [independent strategy search](studies/observer_review.py). The [offline demonstration](Observer.html) has a separate JavaScript check. The [phase 12 snapshot](https://github.com/talbert/ctmu-audit/tree/bdedf0adbbba16222b8c1e6cf06750504e22d6cf) preserves its log.
 
