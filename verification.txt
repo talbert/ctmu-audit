@@ -107,6 +107,16 @@ swi(9,2,9,[])
 'CTMU.Feedback.instruction_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CTMU.Feedback.reaches_and_holds' does not depend on any axioms
 
+== studies/Foreknowledge.lean ==
+'Foreknowledge.robust_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foreknowledge.separate_insufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foreknowledge.no_visible_forecast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foreknowledge.filling_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foreknowledge.unique_filling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foreknowledge.preserve_iff' does not depend on any axioms
+'Foreknowledge.preserved_fits' does not depend on any axioms
+'Foreknowledge.label_fixes' does not depend on any axioms
+
 == studies/Generation.lean ==
 'CTMU.Generation.finite_coverage' depends on axioms: [propext, Quot.sound]
 'CTMU.Generation.common_iff' depends on axioms: [propext, Quot.sound]
@@ -928,6 +938,13 @@ Full coverage possible, same split: 6859 0 6225 634
 Ordered triples, transparent, both locals strictly restricted: 3375 404 299
 Of those restricted, joint recovers whole, whole has extra information: 120 179
 
+== studies/foreknowledge_check.py ==
+Relations, each choice possible, full row, all policies feasible, choice only: 512 343 169 169 174
+Table triples with 0, 1, 2, 3 consistent fillings: 2880 13959 2808 36
+Adding initial filling, retained trace, unique but lost, multiple but retained: 32805 16740 7668
+Target and observation pairs consistent for every policy: 261
+Adding initial filling, every policy retains trace, universal but loses trace: 567 216
+
 == Prolog demo and checks ==
 Same goal, different resources
   Pantry stocked. Plan [open_pantry,eat_at_home]. Effort 2.
@@ -943,4 +960,4 @@ Is a recognizing quantum conscious?
   omit the extra rule. Conscious? yes.
   require the extra rule. Conscious? yes.
 
-PASS. 43 Lean files, 21 Python programs and the Prolog checks.
+PASS. 44 Lean files, 22 Python programs and the Prolog checks.
