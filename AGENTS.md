@@ -8,13 +8,15 @@ Name a sourced claim and explain how each possible outcome could change the curr
 
 Read the relevant source notes and prior study. Reproduce the baseline with `python verify.py` using the setup in the README. Choose tools for the inference under test. The verification log identifies which tools ran. Isabelle/HOL, Alloy, TLA+, clingo and probabilistic model checkers remain options for independent work. Distinguish external references from tools run on this repository.
 
-## Proposed next investigation after phase 14
+## Proposed next investigation after phase 15
 
-[Phase 14](studies/Participation.md) found no distinctive prediction in the cited passages for the spin protocols tested. Stop extending the observer examples unless a source constrains a physical intervention or record. Reconsider PRISM or Storm if a specific probability or transition law can distinguish the alternatives and the calculation warrants it.
+[Phase 15](studies/Denial.md) found that an act of denial can establish its own prerequisites. We found no independent step from using a rule to explaining its existence. A circular definition can determine a unique solution. Its success still depends on the equations and allowed alternatives.
 
-Return to [explanatory adequacy](studies/Explanation.md) and [the primary passages](studies/ExplanationSources.md). Can an argument that every intelligible denial depends on shared rules justify the claim that reality explains its own existence? Start with the 2017 paper, pp. 321–322 (E.2) and pp. 324–327 (E.4–E.6), and the 2002 paper, pp. 20–21 and 55, notes 33 and 35. Check the interview at 1:42:55–1:43:12 against the papers.
+Test the argument in the 2002 paper, p. 42, opening of *Introduction to SCSPL*. Langan explicitly argues that a passive reality would need an outside active principle. Why would the absence of an internal selector entail an external one? Compare pp. 35–38, 45–46 and p. 55 note 35, the [selection sources](studies/TelicSources.md), and the [interview at 1:08:28](https://www.youtube.com/watch?v=N-bRM1kYuNA&t=4108s).
 
-Separate the necessity of some rules for making a denial, the necessity of the particular structure Langan proposes and the adequacy of that structure as an explanation. Preserve the change in the meaning of L between E.2 and E.4. Look for an independently defended step that excludes an intelligible system with an unexplained fact. If a proposed premise already demands an answer to every essential question, compare it with the target before extending the formal model. State how any new result would go beyond phases 2 and 10.
+Separate a distinction holding, someone recognizing it, an act selecting what exists, and that act being identical to reality. Ask whether an internally active system could discriminate possibilities while its own existence remains unselected. Check the strongest reading in which making the distinction constitutes existence. Locate the justification if every distinction must have a maker. Does it already require the selection it is meant to explain?
+
+[Phase 11](studies/Telic.md) tested what follows once a generating operation is supplied. Go beyond it only if a source constrains why there must be such an operation or how its domain arises. If a further model merely changes sample functions, document the missing argument and stop. Keep the [phase 14](studies/Participation.md) measurement work closed unless a source distinguishes physical predictions. Reconsider PRISM or Storm only if precise probabilistic assumptions and the calculation warrant it.
 
 ## Work allocation
 

@@ -24,6 +24,31 @@ swi(9,2,9,[])
 'CTMU.Adequacy.Examples.whole_without_upward' depends on axioms: [propext, Quot.sound]
 'CTMU.Adequacy.Examples.forced_without_transitivity' depends on axioms: [propext, Classical.choice, Quot.sound]
 
+== studies/Constitution.lean ==
+'CTMU.Constitution.truth_transfer' does not depend on any axioms
+'CTMU.Constitution.transfer_iff' does not depend on any axioms
+'CTMU.Constitution.formulation_cost' does not depend on any axioms
+'CTMU.Constitution.round_trip' does not depend on any axioms
+'CTMU.Constitution.dormant_iff' does not depend on any axioms
+'CTMU.Constitution.both_active_iff' does not depend on any axioms
+'CTMU.Constitution.both_needed' depends on axioms: [propext]
+'CTMU.Constitution.formulation_example' depends on axioms: [propext]
+'CTMU.Constitution.two_live' depends on axioms: [propext]
+'CTMU.Constitution.two_flips' depends on axioms: [propext, Quot.sound]
+'CTMU.Constitution.one_flip' depends on axioms: [propext, Quot.sound]
+
+== studies/Denial.lean ==
+'CTMU.Denial.actual_rule' does not depend on any axioms
+'CTMU.Denial.local_denial' does not depend on any axioms
+'CTMU.Denial.no_true_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Denial.consistent' does not depend on any axioms
+'CTMU.Denial.least' does not depend on any axioms
+'CTMU.Denial.forced_iff' does not depend on any axioms
+'CTMU.Denial.every_challenge' does not depend on any axioms
+'CTMU.Denial.different_rules' does not depend on any axioms
+'CTMU.Denial.shared_example' depends on axioms: [propext]
+'CTMU.Denial.extra_step' depends on axioms: [propext]
+
 == studies/Distinctions.lean ==
 'CTMU.C2.Network.definitional_partner' does not depend on any axioms
 'CTMU.C2.Network.pairing_iff' does not depend on any axioms
@@ -729,6 +754,15 @@ An added hidden influence matches both benchmarks for all 8 two-step plans.
 Ideal z on +x. P(up)=1/2. Immediate z repeat agrees with probability 1, fresh +x with probability 1/2.
 Phase 13 deterministic limit. 36 tables x 2 starts, disjoint records for opposite answers within five actions.
 
+== studies/denial_check.py ==
+Only the two response constraints together force coordination. They leave (0,0) and (1,1) possible.
+Copying in both directions allows (0,0), (1,1) and (2,2). Reversing only G leaves (1,1) as the unique solution.
+Direct and round-trip solutions agree for 729 law pairs. 81 admit (1,1).
+Among these, 9 admit (0,0), 17 admit exactly one role active, 55 force both active.
+47 force (1,1). 9 still allow another active pair given D.
+Both maps nonconstant and (1,1) allowed: 64 pairs, 38 force both active, 30 force (1,1), 9 allow another active pair given D.
+Both maps bijective and (1,1) allowed: 4 pairs, 2 force both active, 2 force (1,1), 1 allow another active pair given D.
+
 == Prolog demo and checks ==
 Same goal, different resources
   Pantry stocked. Plan [open_pantry,eat_at_home]. Effort 2.
@@ -744,4 +778,4 @@ Is a recognizing quantum conscious?
   omit the extra rule. Conscious? yes.
   require the extra rule. Conscious? yes.
 
-PASS. 30 Lean files, 14 Python programs and the Prolog checks.
+PASS. 32 Lean files, 15 Python programs and the Prolog checks.
