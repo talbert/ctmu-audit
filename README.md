@@ -1,10 +1,16 @@
 # CTMU Audit
 
-[Phase 16 report](CTMU-Selection.pdf) · [Phase 15 report](CTMU-Denial.pdf) · [Phase 14 report](CTMU-Participation.pdf) · [Phase 13 report](CTMU-Observability.pdf) · [Phase 12 report](CTMU-Identification.pdf) · [Phase 11 report](CTMU-Telic.pdf) · [Phase 10 report](CTMU-Explanation.pdf) · [Original report](CTMU-Findings.pdf) · [Verification log](verification.txt) · [Licenses](LICENSE.md)
+[Phase 17 report](CTMU-Utility.pdf) · [Phase 16 report](CTMU-Selection.pdf) · [Phase 15 report](CTMU-Denial.pdf) · [Phase 14 report](CTMU-Participation.pdf) · [Phase 13 report](CTMU-Observability.pdf) · [Phase 12 report](CTMU-Identification.pdf) · [Phase 11 report](CTMU-Telic.pdf) · [Phase 10 report](CTMU-Explanation.pdf) · [Original report](CTMU-Findings.pdf) · [Verification log](verification.txt) · [Licenses](LICENSE.md)
 
 This project examines arguments from Christopher Langan’s Cognitive-Theoretic Model of the Universe using Lean, Z3, cvc5 and SWI-Prolog. It draws on his publications and [Curt Jaimungal’s interview](https://www.youtube.com/watch?v=N-bRM1kYuNA). AI agents helped research, write and test the reconstructions.
 
 **[Audit goals and open questions](GOALS.md)** · [Phase template](PHASE_TEMPLATE.md) · [Instructions for continuing](AGENTS.md)
+
+## Can value explain why anything exists?
+
+**Knowing which possible universe would be best still leaves open why any universe exists.** In [phase 17](studies/Utility.md), we grant a complete ranking of possible forms. If we add the option that nothing takes form, it can win, lose or tie for first without changing a single comparison between the forms. Even a uniquely best option can go unchosen.
+
+Langan also treats self-actualization as necessary. On that reading, purpose could explain what the process is for. The case for necessity still needs its own defense. The [four-page report](CTMU-Utility.pdf) also shows how a system that sets its own standard can rule out some outcomes.
 
 ## Does reality have to select itself?
 
@@ -73,6 +79,7 @@ The numbers in the first column denote the research phases. C1 through C5 are th
 | 14 | [Participation in measurement](studies/Participation.md), [single-event bounds](studies/Participation.lean), [adaptive records](studies/MeasurementRecords.lean) | At equal 50/50 odds, the fraction of answers that would change at fixed hidden conditions can range from none to all. The observed odds alone cannot identify that fraction. |
 | 15 | [Intelligible denial and explanation](studies/Denial.md), [necessary rules](studies/Denial.lean), [mutual definitions](studies/Constitution.lean) | A challenge establishes its prerequisites where it occurs. Mutual dependence can settle a relation while leaving the existence of an active instance open. |
 | 16 | [Selection of existence](studies/Selection.md), [causal closure](studies/Selection.lean), [generation](studies/Generation.lean), [absolute priority](studies/Priority.lean) | Closure locates any selector. A regress can be forced to reach a self-causing item under extra assumptions. Identifying that item with the whole requires a separate argument. |
+| 17 | [Intrinsic utility](studies/Utility.md), [constraints on ranking](studies/Utility.lean), [nonactualization](studies/Nonactualization.lean) | A path with a strict improvement excludes a candidate from the top. Ranking all forms leaves open how they compare to no actualization and whether selection occurs. |
 
 The [comparison with Scott](baseline/ScottA3.lean) is separate. With fixed domains, symmetric accessibility and A1, A2, A4 and A5 at every world, A3 and the necessary instantiation of Godlikeness are equivalent. The three-individual majority example shows the remaining four postulates allow the conclusion to fail. No premise migrates from Scott into the CTMU.
 
@@ -93,7 +100,9 @@ The complete run is in [verification.txt](verification.txt). The runner also acc
 
 **Reading the output.** In the challenge table, the three solver columns mean premises alone, premises plus the proposed conclusion, and premises plus its negation. A countermodel matters only if it satisfies the premises. UNSAT is restricted to the chosen encoding and bounds. Lean proves statements over the types specified in each file. The names in its axiom reports are logical dependencies. Philosophical premises are often ordinary theorem parameters and do not appear there.
 
-The independent review uses a distinct finite encoding. Its four questions, three internal grounds plus one excluded candidate, two sample times and all-pairs-between-distinct-terms test differ from the Lean examples. C3’s graph search counts support edges at a self-explaining node, whereas Lean stops reducing there. The arguments overlap without relying on identical witnesses. The sixteen Python programs, Prolog examples and Lean proofs require no source downloads after installing the listed tools and dependencies.
+The independent review uses a distinct finite encoding. Its four questions, three internal grounds plus one excluded candidate, two sample times and all-pairs-between-distinct-terms test differ from the Lean examples. C3’s graph search counts support edges at a self-explaining node, whereas Lean stops reducing there. The arguments overlap without relying on identical witnesses. The seventeen Python programs, Prolog examples and Lean proofs require no source downloads after installing the listed tools and dependencies.
+
+Phase 17 adds 22 Lean theorem declarations. The [phase 17 commands](studies/Utility.md#reproduce) include a [finite check](studies/utility_check.py) of all 739 comparison systems on one to three forms and 91 ways to extend rankings with a null option. The [phase 16 snapshot](https://github.com/talbert/ctmu-audit/tree/7cfb8cd32bc3e5621081af1d1453908173c52d56) preserves its log.
 
 Phase 16 adds 34 Lean theorem declarations. The [phase 16 commands](studies/Selection.md#reproduce) include an [exhaustive check](studies/selection_check.py) of 23,212 finite generation graphs with a designated seed and the stated restrictions. The [phase 15 snapshot](https://github.com/talbert/ctmu-audit/tree/f12d93f4beb70f131b3e5eb3589ea09f11ebdb45) preserves its log.
 
