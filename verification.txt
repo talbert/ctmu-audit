@@ -81,6 +81,24 @@ swi(9,2,9,[])
 'CTMU.Continuations.every_result' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CTMU.Continuations.varying_law' depends on axioms: [propext, Classical.choice, Quot.sound]
 
+== studies/Contrast.lean ==
+'Contrast.strict_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contrast.unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contrast.flipAgree' does not depend on any axioms
+'Contrast.block_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contrast.proper_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contrast.reversal' does not depend on any axioms
+'Contrast.independent_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contrast.rewarded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contrast.top_reward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contrast.fit_proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contrast.fit_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contrast.changes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contrast.supported_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contrast.fixes_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contrast.well_founded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contrast.fixed_local' does not depend on any axioms
+
 == studies/Denial.lean ==
 'CTMU.Denial.actual_rule' does not depend on any axioms
 'CTMU.Denial.local_denial' does not depend on any axioms
@@ -1048,6 +1066,13 @@ One self-trace, YES then NO forever. Matching encodings: 3
 4096 pairs. Exact silence certificates, correct settled answers: 480 960
 Pairs matching emission, matching settled YES: 3616 2626 | correct under corresponding match: 0, 0
 
+== studies/contrast_check.py ==
+Menus, unique optimum, multiple optima: 65535 18528 47007
+Strict on all singletons, all proper blocks: 33636 21704
+Ties strict on every proper block with all histories feasible: 260
+Strict singleton ties retaining feasibility, optimality of all swaps: 4774 0
+Within one, strict on all proper blocks. Multiple admitted, enlarged: 784 520
+
 == Prolog demo and checks ==
 Same goal, different resources
   Pantry stocked. Plan [open_pantry,eat_at_home]. Effort 2.
@@ -1063,4 +1088,4 @@ Is a recognizing quantum conscious?
   omit the extra rule. Conscious? yes.
   require the extra rule. Conscious? yes.
 
-PASS. 49 Lean files, 27 Python programs and the Prolog checks.
+PASS. 50 Lean files, 28 Python programs and the Prolog checks.

@@ -60,6 +60,7 @@ def main():
         "studies/boundaries_check.py",
         "studies/enforcement_check.py",
         "studies/reflection_check.py",
+        "studies/contrast_check.py",
     )
     for path in programs:
         run([sys.executable, path], path)
