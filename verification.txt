@@ -24,6 +24,14 @@ swi(9,2,9,[])
 'CTMU.Adequacy.Examples.whole_without_upward' depends on axioms: [propext, Quot.sound]
 'CTMU.Adequacy.Examples.forced_without_transitivity' depends on axioms: [propext, Classical.choice, Quot.sound]
 
+== studies/Authorship.lean ==
+'Authorship.same_records' does not depend on any axioms
+'Authorship.clamp_agreement_iff' does not depend on any axioms
+'Authorship.retained_constraint' does not depend on any axioms
+'Authorship.distinguishing_report_iff' does not depend on any axioms
+'Authorship.prescribed_goal' does not depend on any axioms
+'Authorship.effective_gate' does not depend on any axioms
+
 == studies/CausalDeficit.lean ==
 'CTMU.CausalDeficit.replaceable' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CTMU.CausalDeficit.interchangeable' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -945,6 +953,12 @@ Adding initial filling, retained trace, unique but lost, multiple but retained: 
 Target and observation pairs consistent for every policy: 261
 Adding initial filling, every policy retains trace, universal but loses trace: 567 216
 
+== studies/authorship_check.py ==
+Nonempty relations, rectangles, supported instruction trials: 511 49 1344
+Unique goal per supported instruction, of which goal varies: 63 42
+Relation/readout pairs, nonconstant on support, distinguishing: 4088 2646 2268
+Nonconstant readouts masking a goal difference, distinct relations: 252 90
+
 == Prolog demo and checks ==
 Same goal, different resources
   Pantry stocked. Plan [open_pantry,eat_at_home]. Effort 2.
@@ -960,4 +974,4 @@ Is a recognizing quantum conscious?
   omit the extra rule. Conscious? yes.
   require the extra rule. Conscious? yes.
 
-PASS. 44 Lean files, 22 Python programs and the Prolog checks.
+PASS. 45 Lean files, 23 Python programs and the Prolog checks.

@@ -55,6 +55,7 @@ def main():
         "studies/existence_check.py",
         "studies/perspective_check.py",
         "studies/foreknowledge_check.py",
+        "studies/authorship_check.py",
     )
     for path in programs:
         run([sys.executable, path], path)
