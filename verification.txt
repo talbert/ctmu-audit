@@ -300,6 +300,17 @@ swi(9,2,9,[])
 'CTMU.Participation.fair_match' does not depend on any axioms
 'CTMU.Participation.unequal_weights' depends on axioms: [propext, Quot.sound]
 
+== studies/Perspective.lean ==
+'Perspective.covers_iff' does not depend on any axioms
+'Perspective.transparent_iff' depends on axioms: [Quot.sound]
+'Perspective.translated_answer' does not depend on any axioms
+'Perspective.semantic_access' does not depend on any axioms
+'Perspective.redundant_extension' does not depend on any axioms
+'Perspective.common_iff' does not depend on any axioms
+'Perspective.separates_iff' does not depend on any axioms
+'Perspective.joint_common_iff' depends on axioms: [Quot.sound]
+'Perspective.global_common_iff' does not depend on any axioms
+
 == studies/Priority.lean ==
 'CTMU.Priority.profile_iff' does not depend on any axioms
 'CTMU.Priority.selector_profile' does not depend on any axioms
@@ -913,6 +924,10 @@ Relations admitting simultaneous equivariant selection: 694
 Systems, target impossible, optional, forced: 8000 683 6634 683
 Full coverage possible, same split: 6859 0 6225 634
 
+== studies/perspective_check.py ==
+Ordered triples, transparent, both locals strictly restricted: 3375 404 299
+Of those restricted, joint recovers whole, whole has extra information: 120 179
+
 == Prolog demo and checks ==
 Same goal, different resources
   Pantry stocked. Plan [open_pantry,eat_at_home]. Effort 2.
@@ -928,4 +943,4 @@ Is a recognizing quantum conscious?
   omit the extra rule. Conscious? yes.
   require the extra rule. Conscious? yes.
 
-PASS. 42 Lean files, 20 Python programs and the Prolog checks.
+PASS. 43 Lean files, 21 Python programs and the Prolog checks.

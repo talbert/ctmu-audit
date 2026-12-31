@@ -53,6 +53,7 @@ def main():
         "studies/life_check.py",
         "studies/invariance_check.py",
         "studies/existence_check.py",
+        "studies/perspective_check.py",
     )
     for path in programs:
         run([sys.executable, path], path)

@@ -1,10 +1,16 @@
 # CTMU Audit
 
-[Phase 20 report](CTMU-Existence.pdf) · [Phase 19 report](CTMU-Invariance.pdf) · [Phase 18 report](CTMU-Life.pdf) · [Phase 17 report](CTMU-Utility.pdf) · [Phase 16 report](CTMU-Selection.pdf) · [Phase 15 report](CTMU-Denial.pdf) · [Phase 14 report](CTMU-Participation.pdf) · [Phase 13 report](CTMU-Observability.pdf) · [Phase 12 report](CTMU-Identification.pdf) · [Phase 11 report](CTMU-Telic.pdf) · [Phase 10 report](CTMU-Explanation.pdf) · [Original report](CTMU-Findings.pdf) · [Verification log](verification.txt) · [Licenses](LICENSE.md)
+[Phase 21 report](CTMU-Perspective.pdf) · [Phase 20 report](CTMU-Existence.pdf) · [Phase 19 report](CTMU-Invariance.pdf) · [Phase 18 report](CTMU-Life.pdf) · [Phase 17 report](CTMU-Utility.pdf) · [Phase 16 report](CTMU-Selection.pdf) · [Phase 15 report](CTMU-Denial.pdf) · [Phase 14 report](CTMU-Participation.pdf) · [Phase 13 report](CTMU-Observability.pdf) · [Phase 12 report](CTMU-Identification.pdf) · [Phase 11 report](CTMU-Telic.pdf) · [Phase 10 report](CTMU-Explanation.pdf) · [Original report](CTMU-Findings.pdf) · [Verification log](verification.txt) · [Licenses](LICENSE.md)
 
 This project examines arguments from Christopher Langan’s Cognitive-Theoretic Model of the Universe using Lean, Z3, cvc5 and SWI-Prolog. It draws on his publications and [Curt Jaimungal’s interview](https://www.youtube.com/watch?v=N-bRM1kYuNA). AI agents helped research, write and test the reconstructions.
 
 **[Audit goals and open questions](GOALS.md)** · [Phase template](PHASE_TEMPLATE.md) · [Instructions for continuing](AGENTS.md)
+
+## Whose experiences does the whole have?
+
+[Phase 21](studies/Perspective.md) takes Langan’s account of consciousness from the top down. He starts with felt qualities as evidence and describes a whole whose self-modeling capacity is inherited in restricted forms.
+
+**The whole can preserve what everyone sees while each person sees only part.** This follows if translation into the global language preserves the answers to questions that distinguish each person’s states. Preserving the truth that Alice feels pain still leaves a question about who else feels it. The [four-page report](CTMU-Perspective.pdf) separates access from a single experiencing subject.
 
 ## Does reality’s activity explain its existence?
 
@@ -101,6 +107,7 @@ The numbers in the first column denote the research phases. C1 through C5 are th
 | 18 | [Intelligent life](studies/Life.md), [feedback](studies/Feedback.lean), [causal deficits](studies/CausalDeficit.lean) | An information gap can require a secondary contribution under explicit assumptions. The step to an intelligent organism needs a separate argument. |
 | 19 | [Invariance](studies/Invariance.md), [symmetry](studies/Invariance.lean), [complete histories](studies/Continuations.lean) | Symmetry forces alternatives under every total symmetric refinement exactly when each eligible result can change while the input stays fixed. |
 | 20 | [Cumulative case for self-explanation](studies/Existence.md), [answer dependencies](studies/Existence.lean) | Compatible individual possibilities combine under monotone rules. A complete circular account can be available without being required. |
+| 21 | [Global and local perspectives](studies/Perspective.md), [access proof](studies/Perspective.lean) | Faithful translation of distinguishing questions suffices for global access. A shared grammar alone leaves the extent of access and unity of experience open. |
 
 The [comparison with Scott](baseline/ScottA3.lean) is separate. With fixed domains, symmetric accessibility and A1, A2, A4 and A5 at every world, A3 and the necessary instantiation of Godlikeness are equivalent. The three-individual majority example shows the remaining four postulates allow the conclusion to fail. No premise migrates from Scott into the CTMU.
 
@@ -121,7 +128,9 @@ The complete run is in [verification.txt](verification.txt). The runner also acc
 
 **Reading the output.** In the challenge table, the three solver columns mean premises alone, premises plus the proposed conclusion, and premises plus its negation. A countermodel matters only if it satisfies the premises. UNSAT is restricted to the chosen encoding and bounds. Lean proves statements over the types specified in each file. The names in its axiom reports are logical dependencies. Philosophical premises are often ordinary theorem parameters and do not appear there.
 
-The independent review uses a distinct finite encoding. Its four questions, three internal grounds plus one excluded candidate, two sample times and all-pairs-between-distinct-terms test differ from the Lean examples. C3’s graph search counts support edges at a self-explaining node, whereas Lean stops reducing there. The arguments overlap without relying on identical witnesses. The twenty Python programs, Prolog examples and Lean proofs require no source downloads after installing the listed tools and dependencies.
+The independent review uses a distinct finite encoding. Its four questions, three internal grounds plus one excluded candidate, two sample times and all-pairs-between-distinct-terms test differ from the Lean examples. C3’s graph search counts support edges at a self-explaining node, whereas Lean stops reducing there. The arguments overlap without relying on identical witnesses. The twenty-one Python programs, Prolog examples and Lean proofs require no source downloads after installing the listed tools and dependencies.
+
+Phase 21 adds nine Lean theorem declarations. The [phase 21 commands](studies/Perspective.md#reproduce) include a [finite check](studies/perspective_check.py) of 3,375 triples of views on four histories. The [phase 20 snapshot](https://github.com/talbert/ctmu-audit/tree/735c43a1e77b28920b97844f331ef760415bd61d) preserves its log.
 
 Phase 20 adds 12 Lean theorem declarations. The [phase 20 commands](studies/Existence.md#reproduce) include a [finite check](studies/existence_check.py) of all 8,000 monotone systems on three questions. The [phase 19 snapshot](https://github.com/talbert/ctmu-audit/tree/26dce0ca50973bcccec692868939f9992af6ca46) preserves its log.
 
