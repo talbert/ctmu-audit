@@ -12,7 +12,7 @@
     "key": "metaphysics2017",
     "year": 2017,
     "title": "An Introduction to Mathematical Metaphysics",
-    "page": "318–319, 321–327, especially E.1–E.6",
+    "page": "316–319 (especially p. 317 on active and passive readings), 321–327, especially E.1–E.6",
     "link": "https://cosmosandhistory.org/index.php/journal/article/view/618",
     "pdf": "https://cosmosandhistory.org/index.php/journal/article/download/618/1040/2741",
     "author": "Christopher Langan"
@@ -116,7 +116,7 @@
     "title": "FAQs About Reality, Book Two (excerpt)",
     "author": "Christopher Langan",
     "link": "https://megafoundation.substack.com/p/faqs-about-reality-chris-langans-ba6",
-    "page": "The One True Ontology (May 2, 2019), opening argument and closing objection to brute existence, and Is Reality Arbitrary? (July 28, 2019), opening proof. Consulted in the 2025 republication."
+    "page": "The One True Ontology (May 2, 2019), opening argument, active self-identification and closing objection to brute existence, and Is Reality Arbitrary? (July 28, 2019), opening proof. Consulted in the 2025 republication."
   },
   {
     "key": "adaptiveTesting",
@@ -140,5 +140,19 @@
     "year": 2000,
     "link": "https://bpb-us-w2.wpmucdn.com/u.osu.edu/dist/7/36891/files/2021/12/TianPearl2000ProbabilitiesOfCausation.pdf",
     "page": "Section 3.2.2, Eq. (14). Background on bounds for one direction of change under two interventions."
+  },
+  {
+    "key": "cheating",
+    "title": "Cheating the Millennium: The Mounting Explanatory Debts of Scientific Naturalism",
+    "author": "Christopher Langan",
+    "link": "https://megafoundation.substack.com/p/cheating-the-millennium-the-mounting",
+    "page": "The Containment Problem (opening definitions and concluding argument), The Utility (Selection) Problem and endnotes 23–32. Numbering from the January 1, 2025 republication, which dates the essay to 2003."
+  },
+  {
+    "key": "hawking",
+    "title": "How Not to Hawk Hawking",
+    "author": "Christopher Langan",
+    "link": "https://chrislangan.substack.com/p/how-not-to-hawk-hawking",
+    "page": "August 31, 2022. Third paragraph after the Hawking quotation, beginning “As it turns out”, on the possibility of a framework without a precursor."
   }
 ]

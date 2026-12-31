@@ -49,6 +49,7 @@ def main():
         "studies/identification_search.py", "studies/identity_probes.py",
         "studies/observer_access.py", "studies/observer_review.py",
         "studies/participation.py", "studies/denial_check.py",
+        "studies/selection_check.py",
     )
     for path in programs:
         run([sys.executable, path], path)

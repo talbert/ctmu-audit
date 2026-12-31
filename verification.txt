@@ -68,6 +68,15 @@ swi(9,2,9,[])
 'CTMU.Ethics.invalid_bundle' does not depend on any axioms
 'CTMU.Ethics.optimum_contains_loss' depends on axioms: [propext]
 
+== studies/Generation.lean ==
+'CTMU.Generation.finite_coverage' depends on axioms: [propext, Quot.sound]
+'CTMU.Generation.common_iff' depends on axioms: [propext, Quot.sound]
+'CTMU.Generation.infinite_limit' depends on axioms: [propext, Quot.sound]
+'CTMU.Generation.seed_iff' does not depend on any axioms
+'CTMU.Generation.path_trans' does not depend on any axioms
+'CTMU.Generation.cut_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Generation.no_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+
 == studies/Grounding.lean ==
 'CTMU.Grounding.grounded' does not depend on any axioms
 'CTMU.Grounding.bivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -227,6 +236,17 @@ swi(9,2,9,[])
 'CTMU.Participation.fair_match' does not depend on any axioms
 'CTMU.Participation.unequal_weights' depends on axioms: [propext, Quot.sound]
 
+== studies/Priority.lean ==
+'CTMU.Priority.profile_iff' does not depend on any axioms
+'CTMU.Priority.selector_profile' does not depend on any axioms
+'CTMU.Priority.each_is_whole' does not depend on any axioms
+'CTMU.Priority.uniform_iff' does not depend on any axioms
+'CTMU.Priority.whole_selects' does not depend on any axioms
+'CTMU.Priority.each_iff_unique' does not depend on any axioms
+'CTMU.Priority.distinct_act' depends on axioms: [propext]
+'CTMU.Priority.shared_role' depends on axioms: [propext]
+'CTMU.Priority.separated_case' depends on axioms: [propext]
+
 == studies/Regress.lean ==
 'CTMU.C3.Scheme.progress_iff' does not depend on any axioms
 'CTMU.C3.Scheme.ends_are_self' does not depend on any axioms
@@ -246,6 +266,26 @@ swi(9,2,9,[])
 'CTMU.Scale.slope_test' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CTMU.Scale.equal_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CTMU.Scale.schedules' does not depend on any axioms
+
+== studies/Selection.lean ==
+'CTMU.Selection.recipient' does not depend on any axioms
+'CTMU.Selection.passivity_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Selection.closed_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Selection.excluded_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Selection.conditional' does not depend on any axioms
+'CTMU.Selection.mixed' does not depend on any axioms
+'CTMU.Selection.stays_inside' does not depend on any axioms
+'CTMU.Selection.regress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Selection.internal_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Selection.weak_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Selection.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Selection.segment' does not depend on any axioms
+'CTMU.Selection.feedback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Selection.alternating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CTMU.Selection.uncaused' depends on axioms: [propext]
+'CTMU.Selection.infinite' does not depend on any axioms
+'CTMU.Selection.proper_source' does not depend on any axioms
+'CTMU.Selection.outsider' does not depend on any axioms
 
 == studies/SelfModel.lean ==
 'CTMU.SelfModel.Machine.does_update' does not depend on any axioms
@@ -763,6 +803,15 @@ Among these, 9 admit (0,0), 17 admit exactly one role active, 55 force both acti
 Both maps nonconstant and (1,1) allowed: 64 pairs, 38 force both active, 30 force (1,1), 9 allow another active pair given D.
 Both maps bijective and (1,1) allowed: 4 pairs, 2 force both active, 2 force (1,1), 1 allow another active pair given D.
 
+== studies/selection_check.py ==
+Positive paths. A source reaches every item, including itself.
+n | valid | source | seed source | all loops | source | seed source
+1 | 1 | 1 | 1 | 1 | 1 | 1
+2 | 5 | 4 | 3 | 4 | 3 | 2
+3 | 161 | 143 | 105 | 64 | 51 | 32
+4 | 23045 | 21786 | 16875 | 4096 | 3614 | 2432
+All three ancestry and cut equivalences passed.
+
 == Prolog demo and checks ==
 Same goal, different resources
   Pantry stocked. Plan [open_pantry,eat_at_home]. Effort 2.
@@ -778,4 +827,4 @@ Is a recognizing quantum conscious?
   omit the extra rule. Conscious? yes.
   require the extra rule. Conscious? yes.
 
-PASS. 32 Lean files, 15 Python programs and the Prolog checks.
+PASS. 35 Lean files, 16 Python programs and the Prolog checks.

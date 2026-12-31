@@ -8,15 +8,15 @@ Name a sourced claim and explain how each possible outcome could change the curr
 
 Read the relevant source notes and prior study. Reproduce the baseline with `python verify.py` using the setup in the README. Choose tools for the inference under test. The verification log identifies which tools ran. Isabelle/HOL, Alloy, TLA+, clingo and probabilistic model checkers remain options for independent work. Distinguish external references from tools run on this repository.
 
-## Proposed next investigation after phase 15
+## Proposed next investigation after phase 16
 
-[Phase 15](studies/Denial.md) found that an act of denial can establish its own prerequisites. We found no independent step from using a rule to explaining its existence. A circular definition can determine a unique solution. Its success still depends on the equations and allowed alternatives.
+[Phase 16](studies/Selection.md) found that under closure, the claim that passivity requires an outside selector already commits one to internal selection. Excluding gaps and endless changes yields a self-causing item under one interpretation. Neither that result nor shared priority identifies the selecting act with the whole. Do not extend the generation graphs unless a source links reach to production of the system and laws.
 
-Test the argument in the 2002 paper, p. 42, opening of *Introduction to SCSPL*. Langan explicitly argues that a passive reality would need an outside active principle. Why would the absence of an internal selector entail an external one? Compare pp. 35–38, 45–46 and p. 55 note 35, the [selection sources](studies/TelicSources.md), and the [interview at 1:08:28](https://www.youtube.com/watch?v=N-bRM1kYuNA&t=4108s).
+Investigate whether intrinsic utility can explain why self-configuration occurs. Start with Langan’s [*Cheating the Millennium*](https://megafoundation.substack.com/p/cheating-the-millennium-the-mounting), *The Utility (Selection) Problem* and notes 29, 31 and 32 in the 2025 republication. Compare the 2002 paper pp. 35–38 and 44–46 and [the source notes](studies/TelicSources.md). Keep occurrence, choice among possible forms and subsequent adaptation separate.
 
-Separate a distinction holding, someone recognizing it, an act selecting what exists, and that act being identical to reality. Ask whether an internally active system could discriminate possibilities while its own existence remains unselected. Check the strongest reading in which making the distinction constitutes existence. Locate the justification if every distinction must have a maker. Does it already require the selection it is meant to explain?
+Can the stated goal or criterion rule out any otherwise admissible outcome independently of what obtains? Can it favor any actualization over none, and does the source even treat nonactualization as an available option? Give the functional reading of purpose a fair test without assuming human preferences. Distinguish a scale specified independently, a scale jointly constrained with the outcome and a scale assigned after the fact.
 
-[Phase 11](studies/Telic.md) tested what follows once a generating operation is supplied. Go beyond it only if a source constrains why there must be such an operation or how its domain arises. If a further model merely changes sample functions, document the missing argument and stop. Keep the [phase 14](studies/Participation.md) measurement work closed unless a source distinguishes physical predictions. Reconsider PRISM or Storm only if precise probabilistic assumptions and the calculation warrant it.
+[Phase 11](studies/Telic.md) supplied a fit measure and studied the recovery of a generating rule. Avoid another arbitrary scoring experiment. If the source supplies no restrictions that could distinguish the readings, record the missing premise and stop. Keep [phase 14](studies/Participation.md) closed unless a source distinguishes physical predictions. Reconsider PRISM or Storm only when concrete probabilistic assumptions and the calculation warrant it.
 
 ## Work allocation
 
